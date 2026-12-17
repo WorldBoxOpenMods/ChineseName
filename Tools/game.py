@@ -48,7 +48,11 @@ def main():
     dev = importlib.util.module_from_spec(spec)
     # Import the reference tooling without placing caches in the adjacent repository.
     sys.dont_write_bytecode = True
-    spec.loader.exec_module(dev)
+    sys.path.insert(0, str(Path(spec.origin).parent))
+    try:
+        spec.loader.exec_module(dev)
+    finally:
+        sys.path.pop(0)
     cultiway_entries = dev.MOD_ENTRIES
     cultiway = args.reference.resolve()
 
@@ -64,6 +68,7 @@ def main():
 
     class Environment(dev.Environment):
         def __init__(self):
+            self.platform = dev.select_platform(sys.platform)
             self.worktree = REPO
             self.root = args.root.expanduser().resolve()
             self.name = args.name
@@ -83,11 +88,11 @@ def main():
 
         def check_process(self, state):
             launch = state.get("launch")
-            if not launch or dev.process_identity(launch["pid"]) is None:
+            if not launch or self.platform.process_identity(launch["pid"]) is None:
                 return False
             process = Path("/proc") / str(launch["pid"])
             marker = ("CHINESENAME_DEV_RUN=" + launch["id"]).encode()
-            if (dev.process_identity(launch["pid"]) != launch["processStart"] or
+            if (self.platform.process_identity(launch["pid"]) != launch["processStart"] or
                     (process / "exe").resolve() != self.game / "worldbox" or
                     marker not in (process / "environ").read_bytes().split(b"\0")):
                 raise dev.DevError("The recorded process does not belong to this environment")
@@ -128,29 +133,29 @@ def main():
             if args.cultiway != "alone":
                 for name in ENTRIES:
                     if (REPO / name).exists():
-                        dev.copy_path(REPO / name, mods / MOD / name)
+                        self.copy_path(REPO / name, mods / MOD / name)
             if args.cultiway:
                 for name in cultiway_entries:
                     if (cultiway / name).exists():
-                        dev.copy_path(cultiway / name, mods / "Cultiway" / name)
+                        self.copy_path(cultiway / name, mods / "Cultiway" / name)
                 if dev.mod_inputs(mods / "Cultiway") != cultiway_inputs or dev.mod_inputs(cultiway) != cultiway_inputs:
                     raise dev.DevError("Cultiway inputs changed while staging the run")
             for name in names:
-                dev.copy_path(toolbox / name, mods / "DebugToolbox" / name)
+                self.copy_path(toolbox / name, mods / "DebugToolbox" / name)
             if args.spell_example:
-                dev.copy_path(EXAMPLE, mods / "SpellNamesExample")
+                self.copy_path(EXAMPLE, mods / "SpellNamesExample")
                 if dev.mod_inputs(mods / "SpellNamesExample") != example:
                     raise dev.DevError("Spell example inputs changed while staging the run")
             if args.culture_exonyms:
-                dev.copy_path(EXONYMS, mods / "CultureExonyms")
+                self.copy_path(EXONYMS, mods / "CultureExonyms")
                 if dev.mod_inputs(mods / "CultureExonyms") != exonyms or dev.mod_inputs(EXONYMS) != exonyms:
                     raise dev.DevError("Culture exonym inputs changed while staging the run")
             if args.history_events:
-                dev.copy_path(HISTORY, mods / "HistoryEvents")
+                self.copy_path(HISTORY, mods / "HistoryEvents")
                 if dev.mod_inputs(mods / "HistoryEvents") != history or dev.mod_inputs(HISTORY) != history:
                     raise dev.DevError("History event inputs changed while staging the run")
             if args.surname_branches:
-                dev.copy_path(SURNAME_BRANCHES, mods / "SurnameBranches")
+                self.copy_path(SURNAME_BRANCHES, mods / "SurnameBranches")
                 if dev.mod_inputs(mods / "SurnameBranches") != branches or dev.mod_inputs(SURNAME_BRANCHES) != branches:
                     raise dev.DevError("Surname branch inputs changed while staging the run")
             if args.cultiway != "alone" and (dev.mod_inputs(mods / MOD) != before or dev.mod_inputs(REPO) != before):
@@ -171,7 +176,9 @@ def main():
 
         def child_environment(self, state):
             env = super().child_environment(state)
-            env = {key: value for key, value in env.items() if not key.startswith("CULTIWAY_")}
+            # The shared platform verifies this launch marker when stopping the game.
+            env = {key: value for key, value in env.items()
+                   if not key.startswith("CULTIWAY_") or key == "CULTIWAY_DEV_RUN"}
             run = self.directory / "runs" / state["launch"]["id"]
             return dict(env, CHINESENAME_DEV_RUN=state["launch"]["id"],
                         CHINESENAME_DEV_OUTPUT=str(run / "output"),

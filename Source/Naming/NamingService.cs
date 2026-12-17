@@ -20,9 +20,9 @@ public sealed class NamingService
     private Dictionary<string, NamingPack> _packs = new(StringComparer.Ordinal);
     private readonly Dictionary<string, Func<NameRequest, IEnumerable<Word>>> _providers = new(StringComparer.Ordinal);
     private readonly HashSet<string> _modDefaults = new(StringComparer.Ordinal);
-    private readonly LinkedList<(string Type, long? Culture, long? Language)> _recent = new();
-    private readonly Dictionary<(string Type, long? Culture, long? Language),
-        (LinkedListNode<(string Type, long? Culture, long? Language)> Node, EffectiveNames Names)> _resolved = new();
+    private readonly LinkedList<(string Type, long? Culture, long? Language, string InitialPack)> _recent = new();
+    private readonly Dictionary<(string Type, long? Culture, long? Language, string InitialPack),
+        (LinkedListNode<(string Type, long? Culture, long? Language, string InitialPack)> Node, EffectiveNames Names)> _resolved = new();
     private readonly string _defaultPack;
     private WorldNaming _world = new();
     internal Func<NameType, NameRequest, WorldNaming, EffectiveNames, Rule[], IEnumerable<NamingCandidate>> GameCandidates { get; set; }
@@ -570,8 +570,8 @@ public sealed class NamingService
     private EffectiveNames Resolve(NameType type, NameRequest request, WorldNaming world)
     {
         if (world != _world) return Configuration.Resolve(type, request.Culture, request.Language, world,
-            _packs, _defaultPack, _modDefaults, arrangementCodec: ArrangementCodec);
-        var key = (type.Id, request.Culture, request.Language);
+            _packs, _defaultPack, _modDefaults, arrangementCodec: ArrangementCodec, initialCulturePack: request.InitialCulturePack);
+        var key = (type.Id, request.Culture, request.Language, request.InitialCulturePack);
         if (_resolved.TryGetValue(key, out var cached))
         {
             if (cached.Node != _recent.Last)
@@ -582,7 +582,7 @@ public sealed class NamingService
             return cached.Names;
         }
         var effective = Configuration.Resolve(type, request.Culture, request.Language, world, _packs, _defaultPack, _modDefaults,
-            arrangementCodec: ArrangementCodec);
+            arrangementCodec: ArrangementCodec, initialCulturePack: request.InitialCulturePack);
         if (_resolved.Count >= ResolutionCacheLimit)
         {
             _resolved.Remove(_recent.First.Value);
@@ -598,7 +598,7 @@ public sealed class NamingService
         _recent.Clear();
     }
 
-    private void InvalidateResolved(Func<(string Type, long? Culture, long? Language), bool> matches)
+    private void InvalidateResolved(Func<(string Type, long? Culture, long? Language, string InitialPack), bool> matches)
     {
         for (var node = _recent.First; node != null;)
         {
@@ -626,8 +626,9 @@ public sealed class NamingService
         Configuration.EvolveCulture(culture, world, _types.Values, _packs, _defaultPack, _modDefaults, seed, landform, species);
 
     internal bool EvolveLanguage(LanguageNaming language, WorldNaming world, ulong seed, bool split,
-        ISet<string> preferredPools = null, long? culture = null, string landform = null) =>
-        Configuration.EvolveLanguage(language, world, _packs, _defaultPack, _modDefaults, seed, split, preferredPools, culture, landform);
+        ISet<string> preferredPools = null, long? culture = null, string landform = null, string initialCulturePack = null) =>
+        Configuration.EvolveLanguage(language, world, _packs, _defaultPack, _modDefaults, seed, split, preferredPools, culture, landform,
+            initialCulturePack);
 
     internal Dictionary<string, string[]> WordGroups(WorldNaming world, LanguageNaming language, long? culture = null) =>
         Configuration.AvailableWordGroups(world, language, _packs, _defaultPack, _modDefaults, culture);

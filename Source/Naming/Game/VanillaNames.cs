@@ -130,7 +130,9 @@ internal static class VanillaNames
         culture ??= actor?.culture?.id;
         language ??= actor?.language?.id;
         WorldNamingInputs.AddInputs(type, subject, actor, culture, language, tile, inputs);
-        return new NameRequest(type, seed, culture, language, inputs, fixedParts);
+        var request = new NameRequest(type, seed, culture, language, inputs, fixedParts);
+        return culture.HasValue || NamingApi.Current.WorldScoped(type)
+            ? request : request.WithInitialCulturePack(SubspeciesNaming.InitialPack(actor));
     }
 
     internal static string Generate(string type, Actor source, long seed, ActorSex sex = ActorSex.None, string kind = null,

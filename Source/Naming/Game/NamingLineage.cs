@@ -36,12 +36,12 @@ internal static class NamingLineage
     [HarmonyPatch(typeof(Culture), nameof(Culture.createCulture))]
     internal static class HumanCultureFounding
     {
-        private static void Postfix(Culture __instance, Actor pActor)
+        private static void Prefix(Culture __instance, Actor pActor)
         {
             if (pActor.asset.id != "human" || pActor.hasCulture()) return;
             var world = WorldNamingStore.LineageWorld();
             if (world == null || world.Cultures.ContainsKey(__instance.id)) return;
-            string pack = NamingApi.Current.PickHumanCulturePack(world, Seed(__instance.id));
+            string pack = SubspeciesNaming.InitialPack(pActor);
             if (pack == null) return;
             var settings = new CultureNaming { Pack = pack };
             // 原版旧地图只保留已有文化的存量排列，新文化继续用抽中的预设。
@@ -97,7 +97,8 @@ internal static class NamingLineage
             var service = NamingApi.Current;
             var preferred = NativeOnomastics.CulturePools(service, pActor);
             bool diversified = service.EvolveLanguage(language, world, Seed(__instance.id), parent != null, preferred,
-                pActor?.culture?.id, GeographicNaming.At(pActor?.current_tile)?.Landform);
+                pActor?.culture?.id, GeographicNaming.At(pActor?.current_tile)?.Landform,
+                SubspeciesNaming.InitialPack(pActor));
             if (parent == null && !diversified) return;
             language.BiasOrigin ??= parent?.id;
             WorldNamingStore.SetLanguage(__instance.id, language, parent?.id);

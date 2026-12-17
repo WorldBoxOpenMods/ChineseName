@@ -657,6 +657,28 @@ Check(bundled.HumanCultureDefault && namingSets.Count(pack => pack.HumanCultureD
 founding.EnabledPacks.Remove(regionalVocabulary);
 Check(Enumerable.Range(0, 96).All(seed => catalog.PickHumanCulturePack(founding, (ulong)seed) == bundled.Id),
     "A style with a missing dependency should be excluded from human founding.");
+var initialWorld = NamingJson.Copy(regionNames);
+initialWorld.Cultures[19] = new CultureNaming { Pack = korean };
+catalog.SetWorld(initialWorld);
+var initialBritish = new NameRequest("worldbox:person", 13, inputs: identity).WithInitialCulturePack(british);
+var initialKorean = new NameRequest("worldbox:person", 13, inputs: identity).WithInitialCulturePack(korean);
+var britishNames = catalog.Inspect(initialBritish, null);
+Check(britishNames.ArrangementBasis == british && catalog.Inspect(initialKorean, null).ArrangementBasis == korean &&
+    ReferenceEquals(britishNames, catalog.Inspect(initialBritish, null)) &&
+    catalog.Inspect(new NameRequest("worldbox:person", 13, inputs: identity), null).ArrangementBasis == bundled.Id,
+    "Uncultured naming must cache each initial preset separately from other presets and the world default.");
+Check(catalog.Inspect(initialBritish.WithSeed(17).WithParentSurnames("林", null), null).ArrangementBasis == british &&
+    initialBritish.WithPreparedInputs(catalog, identity).InitialCulturePack == british,
+    "Seed changes, parental surnames and prepared contexts must retain the initial preset.");
+Check(catalog.Inspect(new NameRequest("worldbox:person", 13, culture: 19, inputs: identity)
+        .WithInitialCulturePack(british), null).ArrangementBasis == korean &&
+    catalog.Preview(initialBritish, initialWorld).Text == catalog.Generate(initialBritish).Text &&
+    catalog.GetWorld().CulturePack == initialWorld.CulturePack && catalog.GetWorld().Cultures.Count == initialWorld.Cultures.Count,
+    "A real culture must take precedence without adding artificial cultures or changing the world's default.");
+var missingInitial = initialBritish.WithInitialCulturePack("tests:missing-initial-pack");
+Check(catalog.Inspect(missingInitial, null).ArrangementBasis == bundled.Id,
+    "Unavailable initial packs must fall back to the existing world rules.");
+catalog.SetWorld(new WorldNaming());
 foreach (var (set, source, given, surname, original, localized) in new[] {
     (british, "british", "John", "Smith", "John Smith", "约翰·史密斯"),
     (korean, "korean", "민준", "김", "김민준", "金敏俊")

@@ -241,7 +241,7 @@ internal static partial class Configuration
         CultureNaming cultureSettings = null;
         if (culture.HasValue) world.Cultures.TryGetValue(culture.Value, out cultureSettings);
         var active = ResolveCulturePacks(packs, world, cultureSettings, fallback, defaults, diagnostics, out var snapshot);
-        var basis = SelectCulturePack(active, diagnostics, world, culture, fallback);
+        var basis = SelectCulturePack(active, diagnostics, world, cultureSettings, fallback);
         var selected = SelectLanguagePack(active, diagnostics, world, settings, basis, fallback);
         return WordGroupDefinitions(active, selected, fallback, snapshot).ToArray();
     }
@@ -257,13 +257,14 @@ internal static partial class Configuration
                 StringComparer.Ordinal);
     internal static bool EvolveLanguage(LanguageNaming language, WorldNaming world,
         IReadOnlyDictionary<string, NamingPack> packs, string fallback, IEnumerable<string> defaults, ulong seed, bool split,
-        ISet<string> preferredPools = null, long? culture = null, string landform = null)
+        ISet<string> preferredPools = null, long? culture = null, string landform = null, string initialCulturePack = null)
     {
         var diagnostics = new List<string>();
         CultureNaming cultureSettings = null;
         if (culture.HasValue) world.Cultures.TryGetValue(culture.Value, out cultureSettings);
+        else if (initialCulturePack != null) cultureSettings = new CultureNaming { Pack = initialCulturePack };
         var active = ResolveCulturePacks(packs, world, cultureSettings, fallback, defaults, diagnostics, out var snapshot);
-        var basis = SelectCulturePack(active, diagnostics, world, culture, fallback);
+        var basis = SelectCulturePack(active, diagnostics, world, cultureSettings, fallback);
         var selected = SelectLanguagePack(active, diagnostics, world, language, basis, fallback);
         var pools = active.Values.SelectMany(pack => pack.Pools.Keys.Concat(pack.PoolPatches.Select(patch => patch.Pool)))
             .ToHashSet(StringComparer.Ordinal);

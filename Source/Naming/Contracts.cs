@@ -100,6 +100,15 @@ public sealed class NameRequest
     internal string MotherSurname { get; private set; }
     internal NamingService ContextOwner { get; private set; }
     internal Func<string, int> SurnameUsage { get; private set; }
+    internal string InitialCulturePack { get; private set; }
+
+    internal NameRequest WithInitialCulturePack(string pack) =>
+        Culture.HasValue || pack == null ? this : new NameRequest(this, Seed)
+        {
+            FatherSurname = FatherSurname,
+            MotherSurname = MotherSurname,
+            InitialCulturePack = pack
+        };
 
     /// <summary>Provide known parental surnames for candidates that use surname inheritance.</summary>
     public NameRequest WithParentSurnames(string father, string mother)
@@ -133,6 +142,7 @@ public sealed class NameRequest
         Writing = source.Writing;
         ContextOwner = source.ContextOwner;
         SurnameUsage = source.SurnameUsage;
+        InitialCulturePack = source.InitialCulturePack;
     }
 
     internal NameRequest WithPreparedInputs(NamingService service, IReadOnlyDictionary<string, object> inputs) =>
@@ -141,7 +151,8 @@ public sealed class NameRequest
             FatherSurname = FatherSurname,
             MotherSurname = MotherSurname,
             ContextOwner = service,
-            SurnameUsage = SurnameUsage
+            SurnameUsage = SurnameUsage,
+            InitialCulturePack = InitialCulturePack
         };
 
     internal string ResolveSurname(SurnameOrder order)

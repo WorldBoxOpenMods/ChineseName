@@ -555,16 +555,17 @@ internal static partial class Configuration
 
     internal static EffectiveNames Resolve(NameType type, long? culture, long? language, WorldNaming world,
         IReadOnlyDictionary<string, NamingPack> packs, string defaultPack, IEnumerable<string> modDefaults,
-        bool baseVocabulary = false, ArrangementCodec arrangementCodec = null)
+        bool baseVocabulary = false, ArrangementCodec arrangementCodec = null, string initialCulturePack = null)
     {
         arrangementCodec ??= ArrangementCodec.ShortCodes;
         var diagnostics = new List<string>();
         CultureNaming cultureEdit = null;
         LanguageNaming languageEdit = null;
         if (culture.HasValue) world.Cultures.TryGetValue(culture.Value, out cultureEdit);
+        else if (initialCulturePack != null) cultureEdit = new CultureNaming { Pack = initialCulturePack };
         if (language.HasValue) world.Languages.TryGetValue(language.Value, out languageEdit);
         var active = ResolveCulturePacks(packs, world, cultureEdit, defaultPack, modDefaults, diagnostics, out var snapshot);
-        var culturePack = SelectCulturePack(active, diagnostics, world, culture, defaultPack);
+        var culturePack = SelectCulturePack(active, diagnostics, world, cultureEdit, defaultPack);
         var languagePack = SelectLanguagePack(active, diagnostics, world, languageEdit, culturePack, defaultPack);
         var rules = ResolveRules(type, active, culturePack, defaultPack, cultureEdit, world.PackPriorities, diagnostics, snapshot, out var ruleSources);
         IReadOnlyDictionary<string, string> ArrangementParts(string owner)
@@ -735,10 +736,8 @@ internal static partial class Configuration
     }
 
     private static string SelectCulturePack(Dictionary<string, NamingPack> active, List<string> diagnostics,
-        WorldNaming world, long? culture, string fallback)
+        WorldNaming world, CultureNaming settings, string fallback)
     {
-        CultureNaming settings = null;
-        if (culture.HasValue) world.Cultures.TryGetValue(culture.Value, out settings);
         return Select(active, diagnostics, settings?.Pack, world.CulturePack, fallback);
     }
 

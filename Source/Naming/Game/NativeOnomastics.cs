@@ -316,14 +316,15 @@ internal static class NativeOnomastics
                 if (index != 0 && world.Cultures.TryGetValue(culture.id, out var settings) &&
                     DefaultCandidate(type, request, effective, culture, EditedDefault(settings, type.Id, effective, rule)) is { } edited)
                     yield return edited;
-                if (Meta(type.Id) != null || rule.UseNativeWordGroups || rule.NativeCards != null)
-                {
-                    var packaged = rule.NativeCards;
-                    var cards = packaged ?? NativeNamingArrangement.ForRule(type.Id, rule);
-                    yield return CardCandidate(type, request, effective, cards, rule, () =>
-                        packaged != null ? ReadLayout(type.Id, packaged) : ProjectRule(type.Id, effective, rule),
-                        inheritance: rule.Inheritance);
-                }
+            }
+            if ((cultureCards || request.InitialCulturePack != null) &&
+                (Meta(type.Id) != null || rule.UseNativeWordGroups || rule.NativeCards != null))
+            {
+                var packaged = rule.NativeCards;
+                var cards = packaged ?? NativeNamingArrangement.ForRule(type.Id, rule);
+                yield return CardCandidate(type, request, effective, cards, rule, () =>
+                    packaged != null ? ReadLayout(type.Id, packaged) : ProjectRule(type.Id, effective, rule),
+                    inheritance: rule.Inheritance);
             }
             yield return NameEngine.RuleCandidate(rule, index, rules.Length);
         }

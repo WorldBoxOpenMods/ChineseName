@@ -1,0 +1,139 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using Chinese_Name.Naming;
+using Chinese_Name.Naming.Game;
+using UnityEngine;
+
+const string initialKey = "chinesename.initial-culture-pack.v1", surnameKey = "chinesename.surname.v1";
+void Check(bool ok, string message) { if (!ok) throw new InvalidOperationException(message); }
+string Initial(Actor actor) { actor.subspecies.data.get(initialKey, out string value); return value; }
+string Surname(Actor actor) { actor.data.get(surnameKey, out string value); return value; }
+var world = World.world;
+var service = NamingApi.Current;
+
+// Install the same optional packs included by Tools/package.py in a release.
+string examples = Path.Combine(Path.GetDirectoryName(Application.dataPath), "Mods/ChineseName/Examples/Packages");
+foreach (string file in Directory.GetFiles(examples, "*.naming.json"))
+    File.Copy(file, Path.Combine(WorldNamingStore.PackageDirectory, Path.GetFileName(file)), true);
+Check(WorldNamingStore.ReloadPacks().Count == 0, "Could not load the bundled naming packs.");
+world.generateNewMap();
+for (int frame = 0; frame < 1000 && SmoothLoader.isLoading(); frame++) await Game.NextFrame();
+Check(!SmoothLoader.isLoading(), "The test world did not finish loading.");
+Config.paused = true;
+var options = service.GetWorld();
+options.EnabledPacks.AddRange(Directory.GetFiles(examples, "*.naming.json")
+    .Select(file => NamingJson.Read<NamingPack>(File.ReadAllText(file)).Id)
+    .Except(options.EnabledPacks));
+WorldNamingStore.Apply(options);
+
+var tile = world.tiles_list.First(cell => cell.Type.ground && cell.x > 20 && cell.y > 20 &&
+    cell.x < MapBox.width - 20 && cell.y < MapBox.height - 20 && cell.zone.city == null);
+Actor Spawn(WorldTile location) => world.units.spawnNewUnitByPlayer("human", location,
+    pMiracleSpawn: true, pSpawnHeight: 0);
+var founder = Spawn(tile);
+world.units.checkLists();
+var nearby = world.tiles_list.First(cell => cell.Type.ground && cell != tile && Toolbox.DistTile(tile, cell) < 3);
+var neighbour = Spawn(nearby);
+world.units.checkLists();
+Check(founder.culture == null && neighbour.culture == null && founder.subspecies == neighbour.subspecies,
+    "Adjacent player spawns did not share an uncultured subspecies.");
+string founderName = founder.getName(), neighbourName = neighbour.getName();
+string preset = Initial(founder), founderSurname = Surname(founder), neighbourSurname = Surname(neighbour);
+Check(preset != null && Initial(neighbour) == preset && service.GetPackage(preset).HumanCultureDefault,
+    "Adjacent uncultured spawns did not share an eligible initial preset.");
+
+// Use the full normal founding entry, including country/city names created before the culture.
+var foundingTile = world.tiles_list.FirstOrDefault(cell => cell.Type.ground && cell.zone.city == null &&
+    cell.zone.isGoodForNewCity(founder));
+Check(foundingTile != null, "No location supports founding a civilization.");
+founder.setCurrentTilePosition(foundingTile);
+Check(founder.buildCityAndStartCivilization(), "Normal civilization founding failed.");
+var culture = founder.culture;
+var language = founder.language;
+Check(culture != null && language != null && service.GetWorld().Cultures[culture.id].Pack == preset,
+    "The new culture did not adopt its founder's subspecies preset.");
+Check(founder.getName() == founderName && Surname(founder) == founderSurname,
+    "Founding changed the founder's established identity.");
+Check(culture.data.creator_name == founderName && language.data.creator_name == founderName &&
+    founder.city.data.founder_name == founderName && founder.clan.data.founder_actor_name == founderName,
+    "The founding objects recorded inconsistent creator names.");
+
+string earlyCountry = founder.kingdom.name, earlyCity = founder.city.name, earlyLanguage = language.name;
+var preCulture = service.GetWorld();
+preCulture.CulturePack = preset;
+foreach (var row in new[] {
+    (Type: "worldbox:kingdom", Text: earlyCountry, Seed: founder.kingdom.id),
+    (Type: "worldbox:city", Text: earlyCity, Seed: founder.city.id),
+    (Type: "worldbox:language", Text: earlyLanguage, Seed: language.id)
+})
+{
+    var request = new NameRequest(row.Type, unchecked((ulong)(row.Seed + world.map_stats.life_dna)),
+        inputs: new Dictionary<string, object> { ["kind"] = "sapient", ["species"] = "human", ["culture-species"] = "human" });
+    Check(service.Preview(request, preCulture).Text == row.Text,
+        "The early " + row.Type + " name did not use the initial preset: " + row.Text);
+}
+
+// A later cultural edit must override the subspecies' original style, including language-specific words.
+string adopted = preset == "chinesename:world-british-set" ? "chinesename:world-korean-set" : "chinesename:world-british-set";
+string region = adopted == "chinesename:world-british-set" ? "british" : "korean";
+var edited = service.GetWorld();
+edited.Cultures[culture.id] = new CultureNaming { Pack = adopted };
+var lexicon = service.GetPackage("chinesename:world-styles-lexicon");
+var vocabulary = edited.Languages[language.id] = new LanguageNaming();
+foreach (string role in new[] { "given", "surname" })
+{
+    string pool = lexicon.Id + "." + region + "." + role;
+    string selected = lexicon.Pools[pool].Keys.OrderBy(id => id, StringComparer.Ordinal).First();
+    vocabulary.Pools[pool] = new PoolEdit { ExcludeIds = lexicon.Pools[pool].Keys.Where(id => id != selected).ToList() };
+}
+WorldNamingStore.Apply(edited);
+world.units.checkLists();
+var inherited = Spawn(founder.current_tile);
+world.units.checkLists();
+Check(inherited.subspecies == founder.subspecies && inherited.culture == culture && inherited.language == language,
+    "A player spawn did not inherit the linked actor's subspecies, culture and language.");
+string inheritedName = inherited.getName();
+var inheritedRequest = new NameRequest("worldbox:person",
+    unchecked((ulong)(world.map_stats.life_dna + inherited.getID() * 543)), culture.id, language.id,
+    new Dictionary<string, object> { ["kind"] = "sapient", ["species"] = "human", ["culture-species"] = "human",
+        ["sex"] = inherited.isSexMale() ? "male" : "female" });
+Check(service.Generate(inheritedRequest).Text == inheritedName && Initial(inherited) == preset,
+    "The linked culture's edited preset and language vocabulary did not override the initial preset.");
+
+// Explicitly placing the same subspecies elsewhere leaves it uncultured, ready for an independent culture.
+var remoteTile = world.tiles_list.First(cell => cell.Type.ground && cell.zone.city == null &&
+    Toolbox.DistTile(founder.current_tile, cell) > 80);
+var remote = world.units.createNewUnit("human", remoteTile, pSubspecies: founder.subspecies, pAdultAge: true);
+world.units.checkLists();
+Check(remote.culture == null && remote.subspecies == founder.subspecies, "The remote test actor must be uncultured.");
+string remoteName = remote.getName();
+Check(Initial(remote) == preset, "An uncultured member of the subspecies lost its original preset.");
+
+// Old subspecies without this optional field initialize lazily without replacing existing names.
+var oldSpecies = world.subspecies.newSpecies(AssetManager.actor_library.get("human"), remoteTile);
+var legacy = world.units.createNewUnit("human", remoteTile, pSubspecies: oldSpecies, pAdultAge: true);
+legacy.setName("自定旧名");
+legacy.data.custom_name = true;
+var legacyCulture = world.cultures.newCulture(legacy, true);
+legacy.setCulture(legacyCulture);
+Check(legacy.getName() == "自定旧名" && service.GetWorld().Cultures[legacyCulture.id].Pack == Initial(legacy),
+    "Initializing a legacy subspecies changed a custom name or failed to choose a culture preset.");
+
+string output = Path.Combine(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"), "subspecies-initial-save");
+Directory.CreateDirectory(output);
+world.units.checkLists(); world.cities.checkLists(); world.kingdoms.checkLists();
+world.cultures.checkLists(); world.languages.checkLists(); world.subspecies.checkLists();
+world.units.checkContainer();
+var saved = SaveManager.saveWorldToDirectory(output);
+foreach (var actor in new[] { founder, neighbour, inherited, remote, legacy })
+    Check(saved.actors_data.Any(data => data.id == actor.getID() && data.name == actor.getName()),
+        "The saved map did not include the test actor: " + actor.getID());
+File.WriteAllText(Path.Combine(output, "expected.json"), Newtonsoft.Json.JsonConvert.SerializeObject(new {
+    founder = founder.getID(), neighbour = neighbour.getID(), inherited = inherited.getID(), remote = remote.getID(),
+    legacy = legacy.getID(), species = founder.subspecies.id, culture = culture.id, language = language.id,
+    preset, adopted, founderName, neighbourName, inheritedName, remoteName, founderSurname, neighbourSurname,
+    earlyCountry, earlyCity, earlyLanguage
+}));
+return new { preset, adopted, founderName, neighbourName, inheritedName, remoteName, earlyCountry, earlyCity, earlyLanguage, output };

@@ -1,0 +1,54 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using Chinese_Name.Naming;
+using Chinese_Name.Naming.Game;
+using Newtonsoft.Json.Linq;
+
+const string initialKey = "chinesename.initial-culture-pack.v1", surnameKey = "chinesename.surname.v1";
+void Check(bool ok, string message) { if (!ok) throw new InvalidOperationException(message); }
+string Initial(Actor actor) { actor.subspecies.data.get(initialKey, out string pack); return pack; }
+string Surname(Actor actor) { actor.data.get(surnameKey, out string value); return value; }
+var output = new DirectoryInfo(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"));
+string file = Directory.EnumerateFiles(output.Parent.Parent.FullName, "map.wbox", SearchOption.AllDirectories)
+    .Where(path => path.EndsWith("/subspecies-initial-save/map.wbox")).OrderBy(path => path, StringComparer.Ordinal).Last();
+var expected = JObject.Parse(File.ReadAllText(Path.Combine(Path.GetDirectoryName(file), "expected.json")));
+SaveManager.loadMapFromBytes(File.ReadAllBytes(file));
+for (int frame = 0; frame < 1000 && SmoothLoader.isLoading(); frame++) await Game.NextFrame();
+Check(!SmoothLoader.isLoading(), "The saved naming world did not finish loading.");
+Config.paused = true;
+var world = World.world;
+var service = NamingApi.Current;
+Actor Get(string key) => world.units.get((long)expected[key]);
+var founder = Get("founder");
+var remote = Get("remote");
+string preset = (string)expected["preset"], adopted = (string)expected["adopted"];
+foreach (string key in new[] { "founder", "neighbour", "inherited", "remote" })
+    Check(Get(key)?.getName() == (string)expected[key + "Name"] && Initial(Get(key)) == preset,
+        "Loading changed an existing name or initial preset: " + key);
+foreach (string key in new[] { "founder", "neighbour" })
+    Check(Surname(Get(key)) == (string)expected[key + "Surname"], "Loading changed the stored surname: " + key);
+Check(Get("legacy").getName() == "自定旧名" && Get("legacy").data.custom_name,
+    "Loading changed the custom name.");
+Check(service.GetWorld().Cultures[founder.culture.id].Pack == adopted &&
+    founder.language.id == (long)expected["language"], "Loading lost the edited cultural or language binding.");
+Check(founder.kingdom.name == (string)expected["earlyCountry"] &&
+    founder.city.name == (string)expected["earlyCity"] && founder.language.name == (string)expected["earlyLanguage"],
+    "Loading changed the early civilization's names.");
+
+world.units.checkLists();
+var inherited = world.units.spawnNewUnitByPlayer("human", founder.current_tile, pMiracleSpawn: true, pSpawnHeight: 0);
+Check(inherited.culture == founder.culture && inherited.language == founder.language &&
+    inherited.getName() == (string)expected["inheritedName"],
+    "A new player spawn after loading lost the linked culture's edited vocabulary.");
+Check(remote.culture == null && remote.subspecies == founder.subspecies,
+    "The saved remote individual lost its independent founding context.");
+var independent = world.cultures.newCulture(remote, true);
+remote.setCulture(independent);
+Check(service.GetWorld().Cultures[independent.id].Pack == preset &&
+    remote.getName() == (string)expected["remoteName"] && independent.data.creator_name == remote.getName(),
+    "A second culture founded after loading did not inherit the saved initial preset.");
+Check(service.GetWorld().Cultures[founder.culture.id].Pack == adopted,
+    "Independent founding changed the previously edited culture.");
+return new { preset, adopted, linkedName = inherited.getName(), independentName = remote.getName(), file };
