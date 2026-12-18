@@ -1,0 +1,40 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using Chinese_Name.Naming;
+using NeoModLoader;
+using NeoModLoader.constants;
+using NeoModLoader.utils;
+using Newtonsoft.Json.Linq;
+
+void Check(bool valid, string message) { if (!valid) throw new InvalidOperationException(message); }
+var output = new DirectoryInfo(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"));
+var environment = JObject.Parse(File.ReadAllText(Path.Combine(output.Parent.Parent.Parent.FullName, "environment.json")));
+string repository = (string)environment["worktree"];
+
+// Use the installed NML compiler's source discovery, including its gitignore rules.
+var flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static | BindingFlags.Instance;
+var ignoreType = typeof(SystemUtils).Assembly.GetType("NeoModLoader.utils.GitIgnoreUtils");
+var ignored = ignoreType.GetMethod("GetRuleSet", flags).Invoke(null, new object[] { repository });
+var isIgnored = ignored.GetType().GetMethod("IsIgnored", flags);
+var compiled = SystemUtils.SearchFileRecursive(repository,
+    name => name.EndsWith(".cs") && !name.StartsWith("."),
+    (relative, name) => !name.StartsWith(".") && !Paths.CompileIgnoreSearchDirectories.Contains(name) &&
+        !(bool)isIgnored.Invoke(ignored, new object[] { relative, true }));
+string sourceRoot = Path.Combine(repository, "Source") + Path.DirectorySeparatorChar;
+var unexpected = compiled.Where(file => !file.StartsWith(sourceRoot)).ToArray();
+Check(compiled.Count > 0 && unexpected.Length == 0,
+    "NML included development sources in the main mod: " + string.Join(", ", unexpected));
+
+var main = typeof(NamingApi).Assembly;
+Check(!main.GetTypes().Any(type => type.Namespace?.StartsWith("ChineseName.") == true ||
+    type.Namespace == "ChineseNameExample"), "An addon type was compiled into the main assembly.");
+var addonIds = new[] { "CHINESENAME_CULTUREEXONYMS", "CHINESENAME_HISTORYEVENTS",
+    "CHINESENAME_SURNAMEBRANCHES", "CHINESENAME_SPELLNAMESEXAMPLE" };
+var loaded = WorldBoxMod.LoadedMods.ToDictionary(mod => mod.GetDeclaration().UID, mod => mod.GetType().Assembly);
+foreach (var uid in addonIds.Where(loaded.ContainsKey))
+    Check(loaded[uid] != main, "The selected addon was not loaded as its own assembly: " + uid);
+return new { mainSourceFiles = compiled.Count,
+    excludedAddonSources = Directory.GetFiles(Path.Combine(repository, ".addons"), "*.cs", SearchOption.AllDirectories).Length,
+    loaded = loaded.Keys.ToArray(), independentAddons = addonIds.Where(loaded.ContainsKey).ToArray() };

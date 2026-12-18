@@ -14,10 +14,10 @@ REPO = Path(__file__).resolve().parents[1]
 MOD = "ChineseName"
 ENTRIES = ("Source", "Content", "Locales", "GameResources", "Examples/Packages",
            "mod.json", "icon.png", "LICENSE")
-EXAMPLE = REPO / "Examples/SpellNames"
-EXONYMS = REPO / "Addons/CultureExonyms"
-HISTORY = REPO / "Addons/HistoryEvents"
-SURNAME_BRANCHES = REPO / "Addons/SurnameBranches"
+EXAMPLE = REPO / ".addons/SpellNames"
+EXONYMS = REPO / ".addons/CultureExonyms"
+HISTORY = REPO / ".addons/HistoryEvents"
+SURNAME_BRANCHES = REPO / ".addons/SurnameBranches"
 
 
 def main():
