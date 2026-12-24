@@ -1,0 +1,331 @@
+group	text	chinese
+coasts	Recife	累西腓
+coasts	Salvador	萨尔瓦多
+coasts	Olinda	奥林达
+coasts	Santos	桑托斯
+inland	Ouro Preto	欧鲁普雷图
+inland	Goiás	戈亚斯
+inland	Manaus	马瑙斯
+inland	Belém	贝伦
+gazetteer	São Paulo	圣保罗
+gazetteer	Rio de Janeiro	里约热内卢
+gazetteer	Belo Horizonte	贝洛奥里藏特
+gazetteer	Fortaleza	福塔雷萨
+gazetteer	Brasília	巴西利亚
+gazetteer	Curitiba	古里提巴
+gazetteer	Goiânia	戈亚尼亚
+gazetteer	Maceió	马塞约
+gazetteer	Campinas	坎皮纳斯
+gazetteer	São Luís	圣路易斯
+gazetteer	Campo Grande	格兰德营
+gazetteer	Teresina	特雷西纳
+gazetteer	Nova Iguaçu	新伊瓜苏
+gazetteer	João Pessoa	若昂佩索阿
+gazetteer	Sorocaba	索罗卡巴
+gazetteer	Ribeirão Preto	里贝朗普雷图
+gazetteer	Aracaju	阿拉卡茹
+gazetteer	Contagem	孔塔任
+gazetteer	Feira de Santana	费拉迪圣安娜
+gazetteer	Cuiabá	库亚巴
+gazetteer	Londrina	隆德里纳
+gazetteer	Uberlândia	乌贝兰迪亚
+gazetteer	Juiz de Fora	茹伊斯迪福拉
+gazetteer	Macapá	马卡帕
+gazetteer	Florianópolis	弗洛里亚诺波利斯
+gazetteer	Belford Roxo	贝尔福罗舒
+gazetteer	Joinville	若茵维莱
+gazetteer	Jundiaí	容迪亚伊
+gazetteer	Ananindeua	阿纳宁德瓦
+gazetteer	Rio Branco	里约布兰科
+gazetteer	Mauá	毛阿
+gazetteer	Montes Claros	蒙蒂斯克拉鲁斯
+gazetteer	Maringá	马林加
+gazetteer	Piracicaba	皮拉西卡巴
+gazetteer	Petrolina	彼得罗利纳
+gazetteer	Betim	贝廷
+gazetteer	Caxias do Sul	南卡希亚斯
+gazetteer	Bauru	巴乌鲁
+gazetteer	Blumenau	布卢梅瑙
+gazetteer	Franca	弗朗卡
+gazetteer	Praia Grande	大普拉亚
+gazetteer	Campina Grande	大坎皮纳
+gazetteer	Uberaba	乌贝拉巴
+gazetteer	Canoas	卡诺阿斯
+gazetteer	Guarujá	瓜鲁雅
+gazetteer	Taubaté	陶巴特
+gazetteer	Pelotas	佩洛塔斯
+gazetteer	Anápolis	阿纳波利斯
+gazetteer	Barueri	巴鲁埃里
+gazetteer	Suzano	苏扎诺
+gazetteer	Foz do Iguaçu	伊瓜苏
+gazetteer	Ponta Grossa	蓬塔格罗萨
+gazetteer	Limeira	利梅拉
+gazetteer	Viamão	维亚芒
+gazetteer	Volta Redonda	沃尔塔雷东达
+gazetteer	Sumaré	苏马雷
+gazetteer	Petrópolis	彼得罗波利斯
+gazetteer	Santa Maria	圣玛丽亚
+gazetteer	São José	圣若泽
+gazetteer	Gravataí	格拉瓦塔伊
+gazetteer	Mossoró	莫索罗
+gazetteer	Cascavel	卡斯卡韦尔
+gazetteer	Indaiatuba	因达亚图巴
+gazetteer	Novo Hamburgo	新汉堡
+gazetteer	Americana	亚美利加纳
+gazetteer	Magé	马热
+gazetteer	Marília	马里利亚
+gazetteer	Itaboraí	伊塔博拉伊
+gazetteer	Cabo Frio	卡波弗里奥
+gazetteer	Hortolândia	奥托兰迪亚
+gazetteer	Colombo	哥伦布
+gazetteer	Divinópolis	迪维诺波利斯
+gazetteer	Ipatinga	伊帕廷加
+gazetteer	Rio Verde	里奥韦尔迪
+gazetteer	Juazeiro do Norte	北茹阿泽鲁
+gazetteer	Santa Luzia	圣卢西亚
+gazetteer	Imperatriz	因佩拉特里斯
+gazetteer	Jacareí	雅卡雷伊
+gazetteer	São Leopoldo	圣利奥波尔杜
+gazetteer	Itabuna	伊塔布纳
+gazetteer	São Carlos	圣卡洛斯
+gazetteer	Castanhal	卡斯塔尼亚尔
+gazetteer	Nova Friburgo	新弗里堡
+gazetteer	Planaltina	高园
+gazetteer	Santarém	圣塔伦
+gazetteer	Camaçari	卡马萨里
+gazetteer	Jaraguá do Sul	南雅拉瓜
+gazetteer	Guarapuava	瓜拉普阿瓦
+gazetteer	Passo Fundo	帕苏丰杜
+gazetteer	Angra dos Reis	安格拉杜斯雷斯
+gazetteer	Teresópolis	特雷索波利斯
+gazetteer	Palhoça	帕略萨
+gazetteer	Araçatuba	阿拉萨图巴
+gazetteer	Araraquara	阿拉拉夸拉
+gazetteer	Pindamonhangaba	平达莫尼扬加巴
+gazetteer	Lages	拉热斯
+gazetteer	Dourados	多拉杜斯
+gazetteer	Criciúma	克里西乌马
+gazetteer	Chapecó	沙佩科
+gazetteer	Patos de Minas	帕图斯迪米纳斯
+gazetteer	Itapetininga	伊塔佩蒂宁加
+gazetteer	Caxias	卡希亚斯
+gazetteer	Itajaí	伊达贾伊
+gazetteer	Ilhéus	伊列乌斯
+gazetteer	Mogi Guaçu	莫吉瓜苏
+gazetteer	Pouso Alegre	波苏阿莱格里
+gazetteer	Botucatu	博图卡图
+gazetteer	Nilópolis	尼洛波利斯
+gazetteer	Marabá	马拉巴
+gazetteer	Atibaia	阿蒂巴亚
+gazetteer	Macaé	马卡埃
+gazetteer	Trindade	特林达迪
+gazetteer	Brusque	布吕斯克
+gazetteer	Paranaguá	巴拉那瓜
+gazetteer	Parnaíba	巴纳伊巴
+gazetteer	Araruama	阿拉鲁阿马
+gazetteer	Itu	伊图
+gazetteer	Varginha	瓦尔任阿
+gazetteer	Campo Largo	坎普拉古
+gazetteer	Araras	阿拉拉斯
+gazetteer	Jaú	雅乌
+gazetteer	Santa Cruz do Sul	南圣克鲁斯
+gazetteer	Crato	克拉图
+gazetteer	Sabará	萨巴拉
+gazetteer	Tatuí	塔图伊
+gazetteer	Jequié	热基耶
+gazetteer	Valinhos	瓦利尼乌斯
+gazetteer	Altamira	阿尔塔米拉
+gazetteer	Itaguaí	伊塔瓜伊
+gazetteer	Uruguaiana	乌鲁瓜亚纳
+gazetteer	Alagoinhas	阿拉戈伊尼亚斯
+gazetteer	Barretos	巴雷图斯
+gazetteer	Igarassu	伊加拉苏
+gazetteer	Salto	萨尔图
+gazetteer	Arapongas	阿拉蓬加斯
+gazetteer	Araguari	阿拉瓜里
+gazetteer	Formosa	福莫萨
+gazetteer	Itabira	伊塔比拉
+gazetteer	Cubatão	库巴唐
+gazetteer	Passos	帕苏斯
+gazetteer	Araxá	阿拉沙
+gazetteer	Resende	雷森迪
+gazetteer	Paulínia	保利尼亚
+gazetteer	Tubarão	图巴朗
+gazetteer	Itaperuna	伊塔佩鲁纳
+gazetteer	Araguaína	阿拉瓜伊纳
+gazetteer	Lavras	拉夫拉斯
+gazetteer	Muriaé	穆里亚埃
+gazetteer	Ourinhos	欧里尼奥斯
+gazetteer	Abreu e Lima	阿布雷乌埃利马
+gazetteer	Ubá	乌巴
+gazetteer	Itanhaém	伊塔尼亚恩
+gazetteer	Birigui	比里吉
+gazetteer	Ituiutaba	伊图尤塔巴
+gazetteer	Teófilo Otoni	特奥菲卢奥托尼
+gazetteer	Bagé	巴热
+gazetteer	Caldas Novas	卡尔达斯诺瓦斯
+gazetteer	Barra do Piraí	巴拉杜皮莱
+gazetteer	Leme	莱米
+gazetteer	Itaúna	伊塔乌纳
+gazetteer	Pará de Minas	帕拉迪米纳斯
+gazetteer	Francisco Beltrão	贝尔德朗
+gazetteer	Erechim	埃雷欣
+gazetteer	São Cristóvão	圣克里斯托旺
+gazetteer	Aracruz	阿拉克鲁斯
+gazetteer	Paracatu	帕拉卡图
+gazetteer	Lajeado	拉热阿杜
+gazetteer	Itajubá	伊塔茹巴
+gazetteer	Patos	帕图斯
+gazetteer	Cruzeiro do Sul	南克鲁赛罗
+gazetteer	Manhuaçu	马纽阿苏
+gazetteer	Pato Branco	帕图布兰库
+gazetteer	Ubatuba	乌巴图巴
+gazetteer	Cáceres	卡塞雷斯
+gazetteer	Patrocínio	帕特罗西尼乌
+gazetteer	Guanambi	瓜南比
+gazetteer	Caratinga	卡拉廷加
+gazetteer	Serra Talhada	塞拉塔利亚达
+gazetteer	Goiana	戈亚纳
+gazetteer	Camboriú	坎博里乌
+gazetteer	Lorena	洛雷纳
+gazetteer	Ijuí	伊茹伊
+gazetteer	Seropédica	塞罗佩迪卡
+gazetteer	Picos	皮库斯
+gazetteer	Jacobina	雅科比纳
+gazetteer	Três Rios	特雷斯里奥斯
+gazetteer	São Sebastião	圣塞巴斯蒂昂
+gazetteer	Timóteo	蒂莫特乌
+gazetteer	Curvelo	库尔韦卢
+gazetteer	João Monlevade	若昂蒙莱瓦迪
+gazetteer	Itumbiara	伊通比亚拉
+gazetteer	Alfenas	阿尔费纳斯
+gazetteer	Lins	林斯
+gazetteer	Mogi Mirim	莫吉米林
+gazetteer	Santo Ângelo	圣安热卢
+gazetteer	Viçosa	维索萨
+gazetteer	Três Corações	特雷斯科拉松伊斯
+gazetteer	Lagoa Santa	圣湖镇
+gazetteer	Telêmaco Borba	特莱马库博尔巴
+gazetteer	Cruzeiro	克鲁赛罗
+gazetteer	Canindé	卡宁德
+gazetteer	Caçador	卡萨多尔
+gazetteer	Pirassununga	皮拉苏农加
+gazetteer	Amparo	安帕罗
+gazetteer	Gaspar	加斯帕
+gazetteer	Itapira	伊塔皮拉
+gazetteer	Jaboticabal	雅博蒂卡巴尔
+gazetteer	Valença	瓦伦萨
+gazetteer	Brumado	布鲁马杜
+gazetteer	Peruíbe	佩鲁伊比
+gazetteer	Formiga	福米加
+gazetteer	Cabedelo	卡贝德卢
+gazetteer	Cataguases	卡塔瓜西斯
+gazetteer	Montenegro	蒙特内格鲁
+gazetteer	Bertioga	贝尔蒂奥加
+gazetteer	Tupã	图庞
+gazetteer	Cajazeiras	卡雅泽拉斯
+gazetteer	Humaitá	乌迈塔
+gazetteer	Floriano	弗洛里亚努
+gazetteer	Extremoz	埃斯特雷穆斯
+gazetteer	Mariana	马里亚纳
+gazetteer	Caicó	凯科
+gazetteer	Cristalina	克里斯塔利娜
+gazetteer	Cruz Alta	上克鲁斯
+gazetteer	Guarabira	瓜拉比拉
+gazetteer	Santo Amaro	圣阿马鲁
+gazetteer	Pirapora	皮拉波拉
+gazetteer	Mafra	马夫拉
+gazetteer	Três Pontas	特雷斯蓬塔斯
+gazetteer	Palmares	帕尔马里斯
+gazetteer	São Francisco	圣弗朗西斯科
+gazetteer	Óbidos	奥比多斯
+gazetteer	Campo Belo	坎普贝卢
+gazetteer	Taquaritinga	塔夸里廷加
+gazetteer	Caetité	卡埃蒂特
+gazetteer	Bom Despacho	博姆德斯帕科
+gazetteer	Juruti	茹鲁蒂
+gazetteer	Tucano	图卡诺
+gazetteer	Palmas	帕尔马斯
+gazetteer	Monte Alto	蒙蒂阿尔图
+gazetteer	Osório	奥索里乌
+gazetteer	João Pinheiro	若昂皮涅鲁
+gazetteer	Campo Maior	坎普马约尔
+gazetteer	Dracena	德拉塞纳
+gazetteer	Jaraguá	雅拉瓜
+gazetteer	Maracaju	马拉卡茹
+gazetteer	Lapa	拉帕
+gazetteer	Dois Vizinhos	多伊斯维齐尼乌斯
+gazetteer	Aracati	阿拉卡蒂
+gazetteer	Mangaratiba	曼加拉蒂巴
+gazetteer	Laguna	拉古纳
+gazetteer	Simão Dias	西芒迪亚斯
+gazetteer	Santos Dumont	桑托斯杜蒙特
+gazetteer	Torres	托里斯
+gazetteer	Arcos	阿尔科斯
+gazetteer	Socorro	索科鲁
+gazetteer	Currais Novos	新库赖斯
+gazetteer	Andradas	安德拉达斯
+gazetteer	Almenara	阿尔梅纳拉
+gazetteer	Salinas	萨利纳斯
+gazetteer	Boa Esperança	博阿埃斯佩兰萨
+gazetteer	Itapemirim	伊塔佩米林
+gazetteer	Capelinha	卡佩利尼亚
+gazetteer	Barra da Tijuca	巴拉达蒂茹卡
+gazetteer	Guajará Mirim	瓜亚拉米林
+gazetteer	Oliveira	奥利韦拉
+gazetteer	São Pedro	圣佩德罗
+gazetteer	Oeiras	奥埃拉斯
+gazetteer	Leblon	莱伯伦
+gazetteer	Tietê	铁特
+gazetteer	Rio Brilhante	里奥布里朗蒂
+gazetteer	Ipanema	伊帕内玛
+gazetteer	Santa Cruz	圣克鲁斯
+gazetteer	Campos Novos	坎普斯诺武斯
+gazetteer	Castelo	卡斯特卢
+gazetteer	Apodi	阿波迪
+gazetteer	Vassouras	瓦索拉斯
+gazetteer	Borba	博尔巴
+gazetteer	Rio Pardo	里奥帕尔杜
+gazetteer	Palmeira	帕尔梅拉
+gazetteer	Braço do Norte	北布拉索
+gazetteer	Pitanga	皮坦加
+gazetteer	Cachoeira	卡舒埃拉
+gazetteer	Aparecida	阿帕雷西达
+gazetteer	Igrejinha	伊格雷日尼亚
+gazetteer	Caçapava do Sul	南卡萨帕瓦
+gazetteer	Pombal	蓬巴尔
+gazetteer	Gandu	甘杜
+gazetteer	Guaíra	瓜伊拉
+gazetteer	Ouro Fino	欧鲁菲努
+gazetteer	Floresta	弗洛雷斯塔
+gazetteer	Carangola	卡兰戈拉
+gazetteer	Pau dos Ferros	保杜斯费鲁斯
+gazetteer	Santa Bárbara	圣巴巴拉
+gazetteer	Joaçaba	若阿萨巴
+gazetteer	Anchieta	安谢塔
+gazetteer	Bom Jardim	邦雅尔丁
+gazetteer	Canguaretama	坎瓜雷塔马
+gazetteer	Guaçuí	瓜苏伊
+gazetteer	Iguape	伊瓜佩
+gazetteer	Coromandel	科罗曼德尔
+gazetteer	Conchal	孔沙尔
+gazetteer	Lagoa Vermelha	拉戈阿韦梅利亚
+gazetteer	Macau	马考
+gazetteer	Sacramento	萨克拉门托
+gazetteer	Mantena	曼特纳
+gazetteer	Ilha Solteira	伊利亚索尔泰拉
+gazetteer	Miranda	米兰达
+gazetteer	Aimorés	艾莫雷斯
+gazetteer	Rocinha	罗西尼亚
+gazetteer	Alcobaça	阿尔科巴萨
+gazetteer	Mimoso do Sul	南米莫苏
+gazetteer	Carolina	卡罗利纳
+gazetteer	Jequitinhonha	热基蒂尼奥尼亚
+gazetteer	Jardim	雅尔丁
+gazetteer	Iraquara	伊拉夸拉
+gazetteer	Cruzeiro do Oeste	西克鲁赛罗
+gazetteer	Bonito	博尼塔
+gazetteer	Piraí do Sul	南皮拉伊
+gazetteer	São Miguel	圣米格尔
+gazetteer	Quaraí	夸拉伊
+gazetteer	Santa Teresa	圣特雷莎

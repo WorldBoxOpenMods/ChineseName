@@ -1,0 +1,13 @@
+label = "异殖"
+shared = "species"
+members = ["tumor_monster_animal", "tumor_monster_unit", "lil_pumpkin", "assimilator", "bioblob", "acid_blob", "civ_acid_gentleman"]
+
+[pools]
+given = { label = "异殖个体名" }
+place = { label = "异殖地名词根" }
+motto = { label = "异殖格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

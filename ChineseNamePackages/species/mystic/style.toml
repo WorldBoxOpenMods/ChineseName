@@ -1,0 +1,13 @@
+label = "秘法"
+shared = "species"
+members = ["plague_doctor", "white_mage", "evil_mage"]
+
+[pools]
+given = { label = "秘法个体名" }
+place = { label = "秘法地名词根" }
+motto = { label = "秘法格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

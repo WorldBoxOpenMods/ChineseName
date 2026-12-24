@@ -1,0 +1,15 @@
+label = "约鲁巴风格"
+humanCultureDefault = true
+shared = "africa"
+separator = ["·", " "]
+
+[pools]
+given = { label = "约鲁巴风格给名" }
+surname = { label = "约鲁巴风格姓氏" }
+city = { label = "约鲁巴风格城市名" }
+realm = { label = "约鲁巴风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "约鲁巴语" }]

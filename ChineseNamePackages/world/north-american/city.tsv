@@ -1,0 +1,331 @@
+group	text	chinese
+east	Boston	波士顿
+east	Albany	奥尔巴尼
+east	Halifax	哈利法克斯
+east	Montreal	蒙特利尔
+west	Salem	塞勒姆
+west	Victoria	维多利亚
+west	Tacoma	塔科马
+west	Santa Fe	圣菲
+gazetteer	Los Angeles	洛杉矶
+gazetteer	Toronto	多伦多
+gazetteer	Chicago	芝加哥
+gazetteer	Houston	休斯敦
+gazetteer	San Antonio	圣安东尼奥
+gazetteer	Manhattan	曼哈顿
+gazetteer	San Diego	圣地牙哥
+gazetteer	Dallas	达拉斯
+gazetteer	Calgary	卡加利
+gazetteer	Ottawa	渥太华
+gazetteer	Edmonton	埃德蒙顿
+gazetteer	Jacksonville	杰克逊维尔
+gazetteer	Fort Worth	沃思堡
+gazetteer	San Jose	圣荷西
+gazetteer	Austin	奥斯汀
+gazetteer	Columbus	哥伦布
+gazetteer	Charlotte	夏洛特
+gazetteer	Indianapolis	印第安纳波利斯
+gazetteer	San Francisco	旧金山
+gazetteer	Seattle	西雅图
+gazetteer	Winnipeg	温尼伯
+gazetteer	Denver	丹佛
+gazetteer	Mississauga	密西沙加
+gazetteer	Nashville	纳殊维尔
+gazetteer	El Paso	艾尔帕索
+gazetteer	Vancouver	温哥华
+gazetteer	Brampton	布兰普顿
+gazetteer	Portland	波特兰
+gazetteer	Detroit	底特律
+gazetteer	Las Vegas	拉斯维加斯
+gazetteer	Memphis	孟菲斯
+gazetteer	Louisville	路易维尔
+gazetteer	Baltimore	巴尔的摩
+gazetteer	Hamilton	哈密尔顿
+gazetteer	Surrey	素里
+gazetteer	Albuquerque	阿布奎基
+gazetteer	Milwaukee	密尔沃基
+gazetteer	Tucson	图森
+gazetteer	Fresno	弗雷斯诺
+gazetteer	Sacramento	沙加缅度
+gazetteer	Atlanta	亚特兰大
+gazetteer	Miami	迈阿密
+gazetteer	Omaha	奥马哈
+gazetteer	Raleigh	罗利
+gazetteer	Long Beach	长滩
+gazetteer	Mesa	梅萨
+gazetteer	Colorado Springs	科罗拉多斯普林斯
+gazetteer	Virginia Beach	维珍尼亚海滩
+gazetteer	Laval	拉瓦勒
+gazetteer	London	伦敦
+gazetteer	Oakland	奥克兰
+gazetteer	Tampa	坦帕
+gazetteer	Tulsa	图尔萨
+gazetteer	Minneapolis	明尼亚波利斯
+gazetteer	Wichita	威奇托
+gazetteer	Arlington	阿灵顿
+gazetteer	Bakersfield	贝克斯菲尔德
+gazetteer	Cleveland	克利夫兰
+gazetteer	Aurora	奥罗拉
+gazetteer	Honolulu	檀香山
+gazetteer	Anaheim	安那罕
+gazetteer	Orlando	奥兰多
+gazetteer	Lexington	列克星敦
+gazetteer	Riverside	里弗赛德
+gazetteer	Corpus Christi	科珀斯克里斯蒂
+gazetteer	Cincinnati	辛辛那提
+gazetteer	Santa Ana	圣安娜
+gazetteer	Stockton	士德顿
+gazetteer	Pittsburgh	匹兹堡
+gazetteer	Saint Paul	圣保罗
+gazetteer	Gatineau	加蒂诺
+gazetteer	Lincoln	林肯
+gazetteer	Anchorage	安克拉治
+gazetteer	Meads	米兹
+gazetteer	Henderson	亨德森
+gazetteer	Greensboro	格林斯伯勒
+gazetteer	Plano	普莱诺
+gazetteer	Newark	纽华克
+gazetteer	Madison	麦迪逊
+gazetteer	Saskatoon	萨斯卡通
+gazetteer	Chula Vista	丘拉维斯塔
+gazetteer	Toledo	托莱多
+gazetteer	Reno	雷诺
+gazetteer	Chandler	钱德勒
+gazetteer	Fort Wayne	韦恩堡
+gazetteer	Durham	德罕
+gazetteer	Irvine	欧文
+gazetteer	Kitchener	基秦拿
+gazetteer	Laredo	拉雷多
+gazetteer	Burnaby	本拿比
+gazetteer	Lubbock	拉伯克
+gazetteer	Gilbert	吉尔伯特
+gazetteer	Glendale	格兰岱尔
+gazetteer	Norfolk	诺福克
+gazetteer	Hialeah	海厄利亚
+gazetteer	Garland	加兰
+gazetteer	Scottsdale	斯科茨代尔
+gazetteer	Boise	博伊西
+gazetteer	Chesapeake	切萨皮克
+gazetteer	Fremont	费利蒙
+gazetteer	Windsor	温莎
+gazetteer	Spokane	斯波坎
+gazetteer	Longueuil	朗基尔
+gazetteer	Baton Rouge	巴吞鲁日
+gazetteer	Richmond	列治文
+gazetteer	Regina	里贾纳
+gazetteer	San Bernardino	圣贝纳迪诺
+gazetteer	Huntsville	亨茨维尔
+gazetteer	Des Moines	德梅因
+gazetteer	Oakville	奥克维尔
+gazetteer	Fontana	方塔纳
+gazetteer	Modesto	莫德斯托
+gazetteer	Rochester	罗彻斯特
+gazetteer	Oxnard	奥克斯纳德
+gazetteer	Worcester	伍斯特
+gazetteer	Moreno Valley	莫雷诺谷
+gazetteer	Little Rock	列度洛埠
+gazetteer	Richmond Hill	列治文山
+gazetteer	Fayetteville	费耶特维尔
+gazetteer	Huntington Beach	亨廷顿比奇
+gazetteer	Tallahassee	塔拉赫西
+gazetteer	Yonkers	扬克斯
+gazetteer	Amarillo	阿马里洛
+gazetteer	Akron	阿克伦
+gazetteer	Birmingham	伯明翰
+gazetteer	Montgomery	蒙哥马利
+gazetteer	Peoria	皮奥里亚
+gazetteer	Providence	普洛威顿斯
+gazetteer	Knoxville	诺克斯维尔
+gazetteer	Shreveport	什里夫波特
+gazetteer	Burlington	伯灵顿
+gazetteer	Brownsville	布朗斯维尔
+gazetteer	Mobile	莫比尔
+gazetteer	Fort Lauderdale	劳德代尔堡
+gazetteer	Santa Clarita	圣塔克拉利塔
+gazetteer	Chattanooga	查塔努加
+gazetteer	Spring Valley	斯普林瓦利
+gazetteer	Santa Rosa	圣罗莎
+gazetteer	Eugene	尤金
+gazetteer	Tempe	坦佩
+gazetteer	Oceanside	欧申赛德
+gazetteer	Garden Grove	加登格罗夫
+gazetteer	Oshawa	奥沙华
+gazetteer	Rancho Cucamonga	库卡蒙格牧场
+gazetteer	Cape Coral	开普科勒尔
+gazetteer	Sioux Falls	苏瀑
+gazetteer	Ontario	安大略
+gazetteer	Fort Collins	科林斯堡
+gazetteer	Springfield	斯普林菲尔德
+gazetteer	Hollywood	好莱坞
+gazetteer	Elk Grove	埃尔克格罗夫
+gazetteer	Clarksville	克拉克斯维尔
+gazetteer	Pembroke Pines	彭布罗克派恩斯
+gazetteer	Greater Sudbury	大萨德伯里
+gazetteer	Murfreesboro	默弗里斯伯勒
+gazetteer	Corona	科洛纳
+gazetteer	McKinney	麦金尼
+gazetteer	Lancaster	兰开斯特
+gazetteer	Cary	卡瑞
+gazetteer	Alexandria	亚历山德里亚
+gazetteer	Palmdale	棕榈谷
+gazetteer	Hayward	希活
+gazetteer	Salinas	萨利纳斯
+gazetteer	Sunnyvale	森尼韦尔
+gazetteer	Pasadena	帕萨迪纳
+gazetteer	Jackson	杰克逊
+gazetteer	Pomona	波莫纳
+gazetteer	Lakewood	莱克伍德
+gazetteer	Escondido	埃斯孔迪多
+gazetteer	Saguenay	萨格奈
+gazetteer	Coquitlam	高贵林
+gazetteer	Rockford	罗克福德
+gazetteer	Barrie	巴里
+gazetteer	Savannah	沙瓦纳
+gazetteer	Paterson	帕特森
+gazetteer	Bridgeport	布里奇波特
+gazetteer	Naperville	内珀维尔
+gazetteer	Gainesville	盖恩斯维尔
+gazetteer	Mesquite	梅斯基特
+gazetteer	Kelowna	基隆拿
+gazetteer	Syracuse	锡拉丘兹
+gazetteer	Guelph	贵湖
+gazetteer	Torrance	托伦斯
+gazetteer	Lévis	利维
+gazetteer	Surprise	瑟普赖斯
+gazetteer	Columbia	哥伦比亚
+gazetteer	Abbotsford	亚博斯福
+gazetteer	Fullerton	富勒顿
+gazetteer	Killeen	基林
+gazetteer	McAllen	麦卡伦
+gazetteer	Bellevue	贝尔维尤
+gazetteer	Whitby	惠特比
+gazetteer	Hampton	汉普顿
+gazetteer	Miramar	米拉马尔
+gazetteer	Dayton	代顿
+gazetteer	Olathe	奥拉西
+gazetteer	Warren	沃伦
+gazetteer	Thornton	桑顿
+gazetteer	Carrollton	卡罗尔顿
+gazetteer	Milton	米尔顿
+gazetteer	Charleston	查尔斯顿
+gazetteer	Midland	米德兰
+gazetteer	Kingston	京士顿
+gazetteer	Waco	韦科
+gazetteer	Sterling Heights	斯特灵海茨
+gazetteer	Denton	登顿
+gazetteer	Cedar Rapids	锡达拉皮兹
+gazetteer	Roseville	罗斯维尔
+gazetteer	Visalia	维塞利亚
+gazetteer	Cambridge	剑桥
+gazetteer	Coral Springs	科勒尔斯普林斯
+gazetteer	Sherbrooke	舍布碌
+gazetteer	Elizabeth	伊丽莎白
+gazetteer	Stamford	斯坦福
+gazetteer	Concord	康科德
+gazetteer	Norman	诺曼
+gazetteer	Athens	雅典
+gazetteer	Kent	肯特
+gazetteer	Simi Valley	西米谷
+gazetteer	Santa Clara	圣克拉拉
+gazetteer	Topeka	托皮卡
+gazetteer	Abilene	阿比林
+gazetteer	Victorville	维克多维尔
+gazetteer	Vallejo	瓦列霍
+gazetteer	Lafayette	拉法叶
+gazetteer	Chico	奇科
+gazetteer	Hartford	哈特福
+gazetteer	Berkeley	伯克利
+gazetteer	Allentown	阿伦敦
+gazetteer	Evansville	埃文斯维尔
+gazetteer	Palm Bay	棕榈湾
+gazetteer	Ajax	亚积士
+gazetteer	Fargo	法戈
+gazetteer	Saanich	沙尼治
+gazetteer	Clearwater	克利尔沃特
+gazetteer	Ann Arbor	安娜堡
+gazetteer	El Monte	艾尔蒙地
+gazetteer	Westminster	威斯敏斯特
+gazetteer	Round Rock	朗德罗克
+gazetteer	Wilmington	威尔明顿
+gazetteer	Arvada	阿瓦达
+gazetteer	Beaumont	博蒙特
+gazetteer	Provo	普若佛
+gazetteer	Carlsbad	卡尔斯巴德
+gazetteer	Odessa	敖德萨
+gazetteer	Downey	唐尼
+gazetteer	Elmhurst	艾姆赫斯特
+gazetteer	Costa Mesa	科斯塔梅萨
+gazetteer	Miami Gardens	迈阿密花园
+gazetteer	Fairfield	费尔菲尔德
+gazetteer	Lansing	兰辛
+gazetteer	Bushwick	布希维克
+gazetteer	Elgin	埃尔金
+gazetteer	Inglewood	英格尔伍德
+gazetteer	Tuscaloosa	塔斯卡卢萨
+gazetteer	Lowell	洛厄尔
+gazetteer	Gresham	格雷舍姆
+gazetteer	Antioch	安条克
+gazetteer	High Point	海波因特
+gazetteer	Manchester	曼彻斯特
+gazetteer	Temecula	特曼库拉
+gazetteer	Murrieta	穆列塔
+gazetteer	Centennial	森特尼尔
+gazetteer	Pueblo	普韦布洛
+gazetteer	Thunder Bay	桑德贝
+gazetteer	Waterbury	沃特伯里
+gazetteer	Greeley	格里利
+gazetteer	Everett	埃弗里特
+gazetteer	Pompano Beach	庞帕诺比奇
+gazetteer	Norwalk	诺沃克
+gazetteer	Boulder	波德
+gazetteer	Sydney	悉尼
+gazetteer	Sandy Springs	桑迪斯普林斯
+gazetteer	Burbank	伯班克
+gazetteer	Green Bay	格林贝
+gazetteer	Santa Maria	圣玛丽亚
+gazetteer	Waterloo	滑铁卢
+gazetteer	Wichita Falls	威奇托福尔斯
+gazetteer	Brantford	布兰特福德
+gazetteer	Kamloops	坎卢普斯
+gazetteer	Lakeland	莱克兰
+gazetteer	Clovis	克洛维斯
+gazetteer	Lewisville	刘易斯维尔
+gazetteer	Tyler	泰勒
+gazetteer	El Cajon	埃尔卡洪
+gazetteer	San Mateo	圣马刁
+gazetteer	Brandon	布兰登
+gazetteer	Lethbridge	莱斯布里奇
+gazetteer	Rialto	里亚托
+gazetteer	Davenport	达文波特
+gazetteer	Edison	爱迪生
+gazetteer	Hillsboro	希尔斯伯勒
+gazetteer	Delta	三角洲
+gazetteer	Las Cruces	拉斯克鲁塞斯
+gazetteer	Dartmouth	达特茅斯
+gazetteer	Vista	维斯塔
+gazetteer	Davie	戴维
+gazetteer	Renton	伦顿
+gazetteer	Roanoke	罗阿诺克
+gazetteer	San Angelo	圣安吉洛
+gazetteer	Erie	伊利
+gazetteer	Compton	康普顿
+gazetteer	Flint	弗林特
+gazetteer	Allen	艾伦
+gazetteer	Mission Viejo	米申维耶霍
+gazetteer	Vacaville	瓦卡维尔
+gazetteer	Ventura	文图拉
+gazetteer	Lawton	劳顿
+gazetteer	Beaverton	比弗顿
+gazetteer	Portsmouth	朴次茅斯
+gazetteer	Yuma	尤马
+gazetteer	Brockton	布罗克顿
+gazetteer	Dearborn	迪尔伯恩
+gazetteer	Federal Way	费德勒尔韦
+gazetteer	Asheville	阿什维尔
+gazetteer	Spokane Valley	斯波坎谷
+gazetteer	Roswell	罗斯韦尔
+gazetteer	Orem	奥勒姆
+gazetteer	Fall River	福尔里弗
+gazetteer	Lawrence	劳伦斯
+gazetteer	Yakima	雅基马
+gazetteer	Quincy	昆斯

@@ -1,0 +1,331 @@
+group	text	chinese
+river	Buenos Aires	布宜诺斯艾利斯
+river	Rosario	罗萨里奥
+river	Montevideo	蒙得维的亚
+river	Paraná	巴拉那
+interior	Córdoba	科尔多瓦
+interior	Mendoza	门多萨
+interior	Salta	萨尔塔
+interior	Tucumán	图库曼
+gazetteer	Mar del Plata	马德普拉塔
+gazetteer	Avellaneda	阿韦亚内达
+gazetteer	Corrientes	科连特斯
+gazetteer	Posadas	波萨达斯
+gazetteer	Resistencia	雷西斯滕西亚
+gazetteer	Merlo	梅洛
+gazetteer	Quilmes	基尔梅斯
+gazetteer	Neuquén	内乌肯
+gazetteer	Formosa	福莫萨
+gazetteer	Lanús	拉努斯
+gazetteer	La Plata	拉普拉塔
+gazetteer	Berazategui	贝拉萨特吉
+gazetteer	La Rioja	拉里奥哈
+gazetteer	San Luis	圣路易斯
+gazetteer	San Miguel	圣米格尔
+gazetteer	Catamarca	卡塔马卡
+gazetteer	Río Cuarto	里奥夸尔托
+gazetteer	Moreno	莫雷诺
+gazetteer	Concordia	康科迪亚
+gazetteer	Isidro Casanova	伊西德罗卡萨诺瓦
+gazetteer	San Rafael	圣拉斐尔
+gazetteer	Tandil	坦迪尔
+gazetteer	Ezeiza	埃塞萨
+gazetteer	Salto	萨尔托
+gazetteer	San Juan	圣胡安
+gazetteer	Castelar	卡斯特拉尔
+gazetteer	Santa Rosa	圣罗莎
+gazetteer	Maldonado	马尔多纳多
+gazetteer	Morón	莫龙
+gazetteer	Zárate	萨拉特
+gazetteer	Burzaco	布尔萨科
+gazetteer	Trelew	特雷利乌
+gazetteer	Luján	卢汉
+gazetteer	Río Gallegos	里奥加耶戈斯
+gazetteer	Cipolletti	西波列蒂
+gazetteer	Olavarría	奥拉瓦里亚
+gazetteer	Rafaela	拉斐拉
+gazetteer	Junín	胡宁
+gazetteer	Monte Chingolo	蒙特钦戈洛
+gazetteer	Rivera	里韦拉
+gazetteer	San Martín	圣马丁
+gazetteer	Paysandú	派桑杜
+gazetteer	Gualeguaychú	瓜莱瓜伊丘
+gazetteer	Necochea	内科切阿
+gazetteer	Venado Tuerto	贝纳多图埃托
+gazetteer	Don Torcuato	唐托尔夸托
+gazetteer	Las Piedras	拉斯彼德拉斯
+gazetteer	General Pico	皮科将军镇
+gazetteer	Chivilcoy	奇维尔科伊
+gazetteer	Azul	阿苏尔
+gazetteer	Punta Alta	蓬塔阿尔塔
+gazetteer	Mercedes	梅塞德斯
+gazetteer	Banfield	班菲尔德
+gazetteer	Tartagal	塔塔加尔
+gazetteer	Tacuarembó	塔夸伦博
+gazetteer	San Francisco	圣弗朗西斯科
+gazetteer	Ushuaia	乌斯怀亚
+gazetteer	Oberá	奥韦拉
+gazetteer	Caleta Olivia	卡莱塔奥利维亚
+gazetteer	Río Grande	里奥格兰德
+gazetteer	Tres Arroyos	特雷斯阿罗约斯
+gazetteer	Barranqueras	巴兰克拉斯
+gazetteer	Viedma	别德马
+gazetteer	San Isidro	圣伊西德罗
+gazetteer	Balcarce	巴尔卡塞
+gazetteer	Artigas	阿蒂加斯
+gazetteer	General Pacheco	帕切科将军镇
+gazetteer	Nogoyá	诺戈亚
+gazetteer	Chilecito	奇莱西托
+gazetteer	Tortuguitas	托尔图吉塔斯
+gazetteer	Valentín Alsina	巴伦廷阿尔西纳
+gazetteer	Alta Gracia	上格拉西亚
+gazetteer	Durazno	杜拉斯诺
+gazetteer	Trenque Lauquen	特伦克劳肯
+gazetteer	Bragado	布拉加多
+gazetteer	Minas	米纳斯
+gazetteer	Retiro	雷蒂罗
+gazetteer	Santos Lugares	圣卢加雷斯
+gazetteer	Pehuajó	佩瓦霍
+gazetteer	Curuzú Cuatiá	库鲁苏夸蒂亚
+gazetteer	San José de Mayo	圣何塞德马约
+gazetteer	Bell Ville	贝尔维尔
+gazetteer	Pontevedra	蓬特韦德拉
+gazetteer	Gualeguay	瓜莱瓜伊
+gazetteer	Caucete	考塞特
+gazetteer	Zapala	萨帕拉
+gazetteer	Esquel	埃斯克尔
+gazetteer	Charata	查拉塔
+gazetteer	San Carlos	圣卡洛斯
+gazetteer	Malargüe	马拉圭
+gazetteer	Rocha	罗恰
+gazetteer	Rawson	罗森
+gazetteer	Fray Bentos	弗赖本托斯
+gazetteer	Victoria	维多利亚
+gazetteer	Monte Caseros	蒙特卡塞罗斯
+gazetteer	Pando	潘多
+gazetteer	Trinidad	特立尼达
+gazetteer	El Calafate	埃尔卡拉法特
+gazetteer	El Bolsón	埃尔博尔松
+gazetteer	La Paz	拉巴斯
+gazetteer	Cosquín	科斯金
+gazetteer	Carmelo	卡梅洛
+gazetteer	Dolores	多洛雷斯
+gazetteer	San Antonio Oeste	西圣安东尼奥
+gazetteer	Cafayate	卡法亚特
+gazetteer	Young	杨格
+gazetteer	Santa Lucía	圣卢西亚
+gazetteer	Progreso	普罗格雷索
+gazetteer	Río Colorado	里奥科洛拉多
+gazetteer	General Pinedo	皮内多将军镇
+gazetteer	Belén	贝伦
+gazetteer	La Quiaca	拉基亚卡
+gazetteer	Río Branco	里奥布兰科
+gazetteer	Recreo	雷克雷奥
+gazetteer	Rosario del Tala	罗萨里奥德尔塔拉
+gazetteer	Tinogasta	蒂诺加斯塔
+gazetteer	Paso de los Toros	帕索德洛斯托罗斯
+gazetteer	Bella Unión	贝亚乌尼翁
+gazetteer	Chos Malal	乔斯马拉尔
+gazetteer	San Salvador	圣萨尔瓦多
+gazetteer	La Carlota	拉卡尔洛塔
+gazetteer	Libertad	利伯塔德
+gazetteer	Nueva Helvecia	新埃尔韦西亚
+gazetteer	Nueva Palmira	新帕尔米拉
+gazetteer	Capilla del Monte	卡皮亚德尔蒙特
+gazetteer	Sarmiento	萨尔米恩托
+gazetteer	Piriápolis	皮里亚波利斯
+gazetteer	Tornquist	托恩基斯特
+gazetteer	Tarariras	塔拉里拉斯
+gazetteer	Sarandí Grande	大萨兰迪
+gazetteer	Sauce	绍塞
+gazetteer	Atlántida	阿特兰蒂达
+gazetteer	Tala	塔拉
+gazetteer	Minas de Corrales	米纳斯德科拉莱斯
+gazetteer	Vichadero	维查德罗
+gazetteer	La Paloma	拉帕洛马
+gazetteer	Colonia Valdense	巴尔登塞移民镇
+gazetteer	Tomás Gomensoro	托马斯戈门索罗
+gazetteer	Quebracho	克布拉乔
+gazetteer	Baltasar Brum	巴尔塔萨尔布鲁姆
+gazetteer	Nuevo Berlín	新柏林
+gazetteer	Casupá	卡苏帕
+gazetteer	Migues	米格斯
+gazetteer	Iruya	伊鲁亚
+gazetteer	San Bautista	圣包蒂斯塔
+gazetteer	Montes	蒙特斯
+gazetteer	Porvenir	波韦尼尔
+gazetteer	Tupambaé	图潘巴埃
+gazetteer	La Floresta	拉弗洛雷斯塔
+gazetteer	Camarones	卡马罗内斯
+gazetteer	Aguas Corrientes	阿瓜斯科连特斯
+gazetteer	Olivos	奥利沃斯
+gazetteer	Ituzaingó	伊图萨因戈
+gazetteer	Caseros	卡塞罗斯
+gazetteer	Las Coloradas	拉斯科洛拉达斯
+gazetteer	Concepción	康塞普西翁
+phonetic	Balvanera	巴尔瓦内拉
+phonetic	Belgrano	贝尔格拉诺
+phonetic	Pergamino	佩尔加米诺
+phonetic	Reconquista	雷科恩基斯塔
+phonetic	Berisso	贝里索
+phonetic	Campana	卡姆帕纳
+phonetic	Pilar	皮拉尔
+phonetic	Barracas	巴拉卡斯
+phonetic	Chimbas	奇姆巴斯
+phonetic	Goya	戈亚
+phonetic	Ensenada	埃恩塞纳达
+phonetic	Sarandí	萨兰迪
+phonetic	Hurlingham	胡尔利恩加姆
+phonetic	Colón	科洛恩
+phonetic	Colegiales	科莱吉阿莱斯
+phonetic	Eldorado	埃尔多拉多
+phonetic	Plottier	普洛蒂埃尔
+phonetic	Boedo	博埃多
+phonetic	Palpalá	帕尔帕拉
+phonetic	Centenario	塞恩特纳里奥
+phonetic	Cutral-Có	库特拉尔科
+phonetic	Chacabuco	恰卡布科
+phonetic	Cañuelas	卡努埃拉斯
+phonetic	Pocito	波西托
+phonetic	Chascomús	恰斯科穆斯
+phonetic	Pinamar	皮纳马尔
+phonetic	Alderetes	阿尔德雷特斯
+phonetic	Tunuyán	图努亚恩
+phonetic	Haedo	哈埃多
+phonetic	Florida	夫洛里达
+phonetic	Esperanza	埃斯佩兰扎
+phonetic	Lobos	洛博斯
+phonetic	Baradero	巴拉德罗
+phonetic	Rivadavia	里瓦达维阿
+phonetic	Miramar	米拉马尔
+phonetic	Lincoln	利恩科尔恩
+phonetic	Aguilares	阿古伊拉雷斯
+phonetic	Quitilipi	基蒂利皮
+phonetic	Villaguay	维亚古艾
+phonetic	Casilda	卡西尔达
+phonetic	Tigre	蒂格雷
+phonetic	Famaillá	法马伊娅
+phonetic	Chajarí	恰哈里
+phonetic	Arrecifes	阿雷西费斯
+phonetic	Saladillo	萨拉迪约
+phonetic	Apóstoles	阿波斯托莱斯
+phonetic	Ramallo	拉马约
+phonetic	Garupá	加鲁帕
+phonetic	Machagai	马恰加伊
+phonetic	Pichanal	皮恰纳尔
+phonetic	Allen	阿耶恩
+phonetic	Muñiz	穆尼兹
+phonetic	Fontana	福恩塔纳
+phonetic	Esquina	埃斯基纳
+phonetic	Pérez	佩雷兹
+phonetic	Canelones	卡内洛内斯
+phonetic	Monteros	莫恩特罗斯
+phonetic	Montecarlo	莫恩特卡尔洛
+phonetic	Rojas	罗哈斯
+phonetic	Morteros	莫尔特罗斯
+phonetic	Albardón	阿尔巴尔多恩
+phonetic	Añatuya	阿纳图亚
+phonetic	Laboulaye	拉博乌拉耶
+phonetic	Vera	维拉
+phonetic	Arroyito	阿罗伊托
+phonetic	Diamante	迪阿曼特
+phonetic	Perdriel	佩尔德里埃尔
+phonetic	Pirané	皮拉内
+phonetic	Ayacucho	阿亚库乔
+phonetic	Sunchales	苏恩恰莱斯
+phonetic	Gálvez	加尔维兹
+phonetic	Rufino	鲁菲诺
+phonetic	Saladas	萨拉达斯
+phonetic	Crespo	克雷斯波
+phonetic	Firmat	菲尔马特
+phonetic	Toay	托艾
+phonetic	Coronda	科罗恩达
+phonetic	Tupungato	图普恩加托
+phonetic	Navarro	纳瓦罗
+phonetic	Aimogasta	艾莫加斯塔
+phonetic	Tostado	托斯塔多
+phonetic	Federal	费德拉尔
+phonetic	Pigüé	皮古埃
+phonetic	Embalse	埃姆巴尔塞
+phonetic	Carcarañá	卡尔卡拉纳
+phonetic	Unquillo	乌恩基约
+phonetic	Magdalena	马格达莱纳
+phonetic	Catriel	卡特里埃尔
+phonetic	Clorinda	克洛林达
+phonetic	Rauch	拉乌奇
+phonetic	Funes	富内斯
+phonetic	Oncativo	奥恩卡蒂沃
+phonetic	Canning	卡尼恩格
+phonetic	Andalgalá	安达尔加拉
+phonetic	Lobería	洛贝里阿
+phonetic	Andresito	安德雷西托
+phonetic	Daireaux	达伊雷奥什
+phonetic	Lima	利马
+phonetic	Federación	费德拉西奥恩
+phonetic	Arauco	阿拉乌科
+phonetic	América	阿梅里卡
+phonetic	Chamical	恰米卡尔
+phonetic	Ceres	塞雷斯
+phonetic	Oliva	奥利瓦
+phonetic	Roldán	罗尔丹
+phonetic	Aguaray	阿古阿拉伊
+phonetic	Humahuaca	胡马胡阿卡
+phonetic	Brinkmann	布林克曼
+phonetic	Candelaria	坎德拉里阿
+phonetic	Quimilí	基米利
+phonetic	Basavilbaso	巴萨维尔巴索
+phonetic	Hernando	赫尔纳恩多
+phonetic	Corzuela	科尔祖埃拉
+phonetic	Calchaquí	卡尔恰基
+phonetic	Leones	莱奥内斯
+phonetic	Henderson	赫恩德尔索恩
+phonetic	Chui	丘伊
+phonetic	Suipacha	苏伊帕恰
+phonetic	Vedia	维迪阿
+phonetic	Senillosa	塞尼约萨
+phonetic	Tapalqué	塔帕尔凯
+phonetic	Malagueño	马拉古埃诺
+phonetic	Laprida	拉普里达
+phonetic	Lamarque	拉马尔凯
+phonetic	Alberti	阿尔贝尔蒂
+phonetic	Clodomira	克洛多米拉
+phonetic	Mburucuyá	姆布鲁库亚
+phonetic	Viale	维阿莱
+phonetic	Ibarreta	伊巴雷塔
+phonetic	Salinas	萨利纳斯
+phonetic	Salliqueló	萨伊凯洛
+phonetic	Canals	卡纳尔斯
+phonetic	Garuhapé	加鲁哈佩
+phonetic	Realicó	雷阿利科
+phonetic	Bovril	博夫里尔
+phonetic	Simoca	西莫卡
+phonetic	Castelli	卡斯特伊
+phonetic	Alvear	阿尔维阿尔
+phonetic	Itatí	伊塔蒂
+phonetic	Yuto	尤托
+phonetic	Freyre	夫雷伊雷
+phonetic	Castillos	卡斯蒂约斯
+phonetic	Vaqueros	瓦凯罗斯
+phonetic	Sampacho	萨姆帕乔
+phonetic	Tranqueras	特兰凯拉斯
+phonetic	Suardi	苏阿尔迪
+phonetic	Luque	卢凯
+phonetic	Malabrigo	马拉布里戈
+phonetic	Lascano	拉斯卡诺
+phonetic	Arias	阿里阿斯
+phonetic	Balnearia	巴尔内阿里阿
+phonetic	Trancas	特兰卡斯
+phonetic	Victorica	维克托里卡
+phonetic	Berrotarán	贝罗塔兰
+phonetic	Trevelin	特雷维利恩
+phonetic	Capayán	卡帕亚恩
+phonetic	Añelo	阿内洛
+phonetic	Franck	夫兰克
+phonetic	Darregueira	达雷古艾拉
+phonetic	Pellegrini	佩耶格里尼
+phonetic	Larroque	拉罗凯
+phonetic	Mocoretá	莫科雷塔
+phonetic	Bowen	博韦恩
+phonetic	Médanos	梅达诺斯
+phonetic	Villalonga	维亚洛恩加
+phonetic	Panambí	帕纳姆比

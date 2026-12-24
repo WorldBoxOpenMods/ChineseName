@@ -1,0 +1,9 @@
+label = "物种通用"
+
+[pools]
+war-ending = { label = "物种通用战事称谓" }
+alliance-ending = { label = "物种通用盟约称谓" }
+army-ending = { label = "物种通用军号后缀" }
+book-ending = { label = "物种通用书名后缀" }
+artifact = { label = "物种通用器物名号" }
+creed = { label = "物种通用宗教名" }

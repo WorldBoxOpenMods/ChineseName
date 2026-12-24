@@ -1,0 +1,43 @@
+label = "国风乡土词库"
+credits = ["中文名项目 · 现版选词与整理", "《中文名》1.5.1 国风变体 · 姓氏与双字名参考", "一米、凸( →_→ )凸、太一、康康 · 全文明版 2.0 词表参考"]
+
+[pools]
+single-surname = { label = "国风单姓" }
+compound-surname = { label = "国风复姓" }
+given = { label = "国风双字名" }
+given-first = { label = "国风名首字" }
+given-last = { label = "国风名尾字" }
+country-short = { label = "国风单字国号" }
+country-double = { label = "国风双字国号" }
+town-root = { label = "乡邑地名", aliases = ["国风城名主体"] }
+town-ending = { label = "国风城邑后缀" }
+polity-ending = { label = "国风国号后缀" }
+saying = { label = "国风格言" }
+emblem = { label = "国风旗号" }
+tradition = { label = "国风文化词根" }
+speech = { label = "国风语言词根" }
+hall = { label = "国风家族堂号" }
+war-ending = { label = "国风战事称谓" }
+alliance-ending = { label = "国风盟约称谓" }
+army-ending = { label = "国风军号后缀" }
+book-ending = { label = "国风书名后缀" }
+artifact = { label = "国风器物名号" }
+
+[set]
+label = "国风"
+humanCultureDefault = true
+
+[rules]
+person = [{ id = "surname", pool = "single-surname" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "town-root" }, { id = "suffix", pool = "town-ending" }]
+kingdom = [{ id = "name", pool = "country-double" }, { id = "suffix", pool = "polity-ending" }]
+culture = [{ id = "name", pool = "tradition" }, { id = "suffix", literal = "之风" }]
+language = [{ id = "name", pool = "speech" }, { id = "suffix", literal = "语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "hall" }, { id = "suffix", literal = "一门" }]
+clan = [{ id = "name", pool = "emblem" }, { id = "suffix", literal = "氏族" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "country-double" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "town-root" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "saying" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]

@@ -1,0 +1,13 @@
+label = "犬族"
+shared = "species"
+members = ["dog", "civ_dog"]
+
+[pools]
+given = { label = "犬族个体名" }
+place = { label = "犬族地名词根" }
+motto = { label = "犬族格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

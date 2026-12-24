@@ -1,0 +1,26 @@
+label = "物种风格词库"
+credits = ["中文名项目 · 按游戏物种、环境和习性整理词表", "中文名项目 · 精灵林地名、个体名和格言创作"]
+styles = ["human", "elf", "dwarf", "orc", "cat", "dog", "wolf", "fox", "bear", "hyena", "herd", "burrow", "grove", "wetland", "shore", "frost", "fowl", "swarm", "venom", "radiant", "ember", "undead", "spore", "growth", "sugar", "allium", "citrus", "bloom", "crystal", "star", "construct", "mystic", "fishing", "merchant", "transport"]
+shared = ["species"]
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]
+culture = [{ id = "name", pool = "place" }, { id = "suffix", literal = "传统" }]
+language = [{ id = "name", pool = "place" }, { id = "suffix", literal = "语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "place" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "place" }, { id = "suffix", literal = "氏族" }]
+religion = [{ id = "name", pool = "place" }, { id = "suffix", pool = "creed" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "place" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "place" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "motto" }]
+item = [{ id = "name", pool = "given" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]
+
+[individual]
+person = [{ id = "given", pool = "given" }]
+
+[branch]
+subspecies = [{ id = "name", pool = "place" }, { id = "habitat", poolInput = "kind", pool = "chinesename:subspecies-", fallbackPool = "chinesename:subspecies-name" }, { id = "suffix", pool = "chinesename:subspecies-ending" }]

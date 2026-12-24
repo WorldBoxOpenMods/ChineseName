@@ -1,0 +1,15 @@
+label = "法语风格"
+humanCultureDefault = true
+shared = "europe"
+separator = ["·", " "]
+
+[pools]
+given = { label = "法语风格给名" }
+surname = { label = "法语风格姓氏" }
+city = { label = "法语风格城市名" }
+realm = { label = "法语风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "公国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "法语" }]

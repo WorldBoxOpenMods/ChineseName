@@ -1,0 +1,15 @@
+label = "北美英语"
+humanCultureDefault = true
+shared = "americas"
+separator = ["·", " "]
+
+[pools]
+given = { label = "北美英语给名" }
+surname = { label = "北美英语姓氏" }
+city = { label = "北美英语城市名" }
+realm = { label = "北美英语国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "联邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "北美英语" }]

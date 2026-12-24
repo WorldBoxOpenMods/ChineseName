@@ -1,0 +1,3457 @@
+pool	group	text	chinese	order
+western-city-places	-	Blackwater	布莱克沃特	3367
+western-city-places	-	Greyford	格雷福德	3368
+western-city-places	-	Eastmere	东密尔	3369
+western-city-places	-	Rosehaven	罗斯黑文	3370
+western-city-places	-	Stonebridge	斯通布里奇	3371
+western-city-places	-	Westport	韦斯特波特	3372
+western-city-places	-	Ashfield	阿什菲尔德	3373
+western-city-places	-	Silverbrook	银溪	3374
+western-kingdom-countries	-	Alderland	奥尔德兰	3375
+western-kingdom-countries	-	Valmere	瓦尔梅尔	3376
+western-kingdom-countries	-	Northreach	北境王国	3377
+western-kingdom-countries	-	Highmarch	高地侯国	3378
+western-kingdom-countries	-	Whitewater	白水公国	3379
+western-kingdom-countries	-	Arden	阿尔登	3380
+western-kingdom-countries	-	Crownvale	冠谷	3381
+western-kingdom-countries	-	Redmoor	雷德穆尔	3382
+western-culture	-	Alder Coast	桤木海岸	3383
+western-culture	-	Northmarch	北境文化	3384
+western-culture	-	Rosewood	蔷薇丘	3385
+western-culture	-	Riverfolk	河居民	3386
+western-culture	-	Highlanders	高地民	3387
+western-culture	-	Iron Coast	铁岸文化	3388
+western-language	-	Valmerian	瓦尔梅尔语	3389
+western-language	-	Ardenic	阿尔登语	3390
+western-language	-	Alderish	奥尔德语	3391
+western-language	-	Northspeak	北境语	3392
+western-language	-	Old Greyford	古格雷福德语	3393
+western-language	-	Moorish	沼原话	3394
+western-religion	-	Radiant Order	辉光教团	3395
+western-religion	-	Keepers of the Flame	守火教团	3396
+western-religion	-	The Old Grove	古林信仰	3397
+western-religion	-	Church of Dawn	黎明教会	3398
+western-religion	-	The Silver Star	银星教	3399
+western-religion	-	Faith of the Tide	潮汐信仰	3400
+western-family	-	House of Reed	里德家族	3401
+western-family	-	House of Ash	阿什家族	3402
+western-family	-	House of the Oak	橡木家族	3403
+western-family	-	House of Laurent	洛朗家族	3404
+western-family	-	House of Wells	韦尔斯家族	3405
+western-family	-	House of Clarke	克拉克家族	3406
+western-clan	-	White Stag Clan	白鹿氏族	3407
+western-clan	-	Iron Raven Clan	铁鸦氏族	3408
+western-clan	-	Grey Wolf Clan	灰狼氏族	3409
+western-clan	-	Storm Elk Clan	风角氏族	3410
+western-clan	-	Marsh Fox Clan	沼狐氏族	3411
+western-clan	-	Snow Owl Clan	雪鸮氏族	3412
+western-army	-	Dawn Guard	黎明卫队	3413
+western-army	-	River Watch	河畔守军	3414
+western-army	-	Alder Lancers	桤木枪骑兵	3415
+western-army	-	Stone Wall Guard	石垣卫队	3416
+western-army	-	White Banner	白旗军团	3417
+western-army	-	Frost Legion	霜原军团	3418
+western-alliance	-	Alder Compact	桤木协约	3419
+western-alliance	-	Northern League	北方同盟	3420
+western-alliance	-	Council of Rivers	诸河议盟	3421
+western-alliance	-	League of Ports	港口同盟	3422
+western-alliance	-	Old Crown Pact	旧冠盟约	3423
+western-alliance	-	Silver Harbour League	银港同盟	3424
+western-world	-	Ardwell	阿德维尔	3425
+western-world	-	Elderreach	埃尔德里奇	3426
+western-world	-	Asterfell	星落界	3427
+western-world	-	Brightwater	明水界	3428
+western-world	-	Avenor	阿维诺尔	3429
+western-world	-	Morrowvale	晨谷	3430
+western-player	-	Aster the Watcher	守望者阿斯特	3431
+western-player	-	Iris of the Dawn	晨曦之伊莉丝	3432
+western-player	-	The Alder Keeper	桤木守护者	3433
+western-player	-	Celestine	塞莱斯廷	3434
+western-player	-	Lightbearer	持光者	3435
+western-player	-	The Mapmaker	制图者	3436
+western-subspecies	-	Northland Kin	北陆支系	3437
+western-subspecies	-	Tideborn	潮生支系	3438
+western-subspecies	-	Frostborn	霜生支系	3439
+western-subspecies	-	Deepwood Kin	深林支系	3440
+western-subspecies	-	Highland Strain	高地支系	3441
+western-subspecies	-	Marshborn	泽生支系	3442
+western-war	-	War of the Old Bridge	古桥之战	3443
+western-war	-	Battle of Eastmere	东密尔之战	3444
+western-war	-	The Harbour Campaign	港湾战役	3445
+western-war	-	Siege of Whitewall	白墙围城	3446
+western-book	-	Annals of the Coast	海岸编年史	3447
+western-book	-	Tales of the Far Shore	遥岸故事	3448
+western-book	-	The Natural Treasury	博物宝库	3449
+western-book	-	Chronicles of Highmarch	高地边地纪	3450
+western-item	-	Dawnward	曙光之誓	3451
+western-item	-	Frostward	霜守	3452
+western-item	-	Starfall	坠星	3453
+western-item	-	Oathkeeper	守誓	3454
+western-item	-	Moonwhisper	月语	3455
+western-item	-	Ironheart	铁心	3456
+western-item	-	Stonesong	石歌	3457
+western-item	-	Seawatch	望海	3458
+western-motto	-	Hold the Line	守住阵线	3459
+western-motto	-	Faith and Courage	信念与勇气	3460
+western-motto	-	As One We Stand	同心而立	3461
+western-motto	-	In Light We Trust	笃信光明	3462
+western-clan-human	-	Alder Clan	桤木氏族	3463
+western-clan-human	-	Silverbrook Clan	银溪氏族	3464
+western-clan-human	-	Stonebridge Clan	石桥氏族	3465
+western-clan-human	-	River Clan	河湾氏族	3466
+western-clan-human	-	Whitehall Clan	白厅氏族	3467
+western-clan-human	-	Northgate Clan	北门氏族	3468
+western-war-normal	-	The Northward Campaign	北境远征	3469
+western-war-normal	-	War of the River Gates	河门争夺战	3470
+western-war-normal	-	Battle for the Crown	王冠之战	3471
+western-war-spite	-	War of Broken Oaths	断誓之战	3472
+western-war-spite	-	The War of Vengeance	复仇战争	3473
+western-war-spite	-	The Red Reckoning	赤色清算	3474
+western-war-inspire	-	War of the New Dawn	新曙之战	3475
+western-war-inspire	-	The Reform Campaign	改革远征	3476
+western-war-inspire	-	War of the Banners	新旗之战	3477
+western-war-rebellion	-	The Free Cities Rising	自由城起义	3478
+western-war-rebellion	-	The Hill Country Revolt	高地叛乱	3479
+western-war-rebellion	-	The Uncrowned Rising	无冠者起义	3480
+western-war-whisper-of-war	-	The Hidden War	暗中战争	3481
+western-war-whisper-of-war	-	The Veiled Campaign	帷幕战役	3482
+western-war-whisper-of-war	-	War of Silent Envoys	默使之战	3483
+western-book-love-story	-	Letters from Rosehaven	罗斯黑文来信	3484
+western-book-love-story	-	A Winter Promise	冬日之约	3485
+western-book-love-story	-	Meeting at the Old Bridge	古桥重逢	3486
+western-book-bad-story	-	The Empty House	空屋异闻	3487
+western-book-bad-story	-	The Night Ferry	夜渡杂谈	3488
+western-book-bad-story	-	Voices from the Moor	荒原之声	3489
+western-book-fable	-	The Fox and the Bell	狐狸与铃铛	3490
+western-book-fable	-	The Sparrow's Lesson	麻雀的教诲	3491
+western-book-fable	-	The Vain Stag	虚荣的鹿	3492
+western-book-warfare-manual	-	On Keeping a Fortress	论守城	3493
+western-book-warfare-manual	-	The Field Commander's Guide	指挥官指南	3494
+western-book-warfare-manual	-	Campaigning by Sea	海战方略	3495
+western-book-economy-manual	-	Treatise on Grain and Trade	粮食与贸易论	3496
+western-book-economy-manual	-	The Coin of the Realm	王国铸币	3497
+western-book-economy-manual	-	Markets of the Coast	海岸商市	3498
+western-book-stewardship-manual	-	A Guide to the Shires	郡县治理指南	3499
+western-book-stewardship-manual	-	The Public Granary	公共粮仓	3500
+western-book-stewardship-manual	-	Bridges and Canals	桥渠营造	3501
+western-book-diplomacy-manual	-	The Envoy's Handbook	使节手册	3502
+western-book-diplomacy-manual	-	The Practice of Treaties	缔约实务	3503
+western-book-diplomacy-manual	-	Among the Courts	列国往来	3504
+western-book-math	-	Elements of Geometry	几何原理	3505
+western-book-math	-	The Surveyor's Table	测绘用表	3506
+western-book-math	-	A Treatise on Ratio	比例论	3507
+western-book-biology	-	Herbs of the North	北地草药志	3508
+western-book-biology	-	A Book of Sea Birds	海鸟图鉴	3509
+western-book-biology	-	The Forest Bestiary	林地兽谱	3510
+western-book-history	-	Annals of the First Crown	初冠编年史	3511
+western-book-history	-	History of the River Cities	河畔诸城史	3512
+western-book-history	-	The Long Regency	漫长的摄政年代	3513
+western-motto-kingdom	-	Justice and Stewardship	公正与守成	3514
+western-motto-kingdom	-	Crown in Service	王冠为民	3515
+western-motto-kingdom	-	Courage Defends Peace	勇气护和平	3516
+western-motto-clan	-	Keep the Hearth	守护炉火	3517
+western-motto-clan	-	Remember the Old Names	勿忘祖名	3518
+western-motto-clan	-	Kin Before Gold	亲族高于黄金	3519
+western-motto-alliance	-	Unbroken in Council	议盟不渝	3520
+western-motto-alliance	-	Many Shores One Sea	诸岸同海	3521
+western-motto-alliance	-	Together We Keep the Faith	共同守信	3522
+western-city-places	-	London	伦敦	25193
+western-city-places	-	Manchester	曼彻斯特	25194
+western-city-places	-	Birmingham	伯明翰	25195
+western-city-places	-	Leeds	利兹	25196
+western-city-places	-	Glasgow	格拉斯哥	25197
+western-city-places	-	Cardiff	加的夫	25198
+western-city-places	-	Edinburgh	爱丁堡	25199
+western-city-places	-	Sheffield	谢菲尔德	25200
+western-city-places	-	Nottingham	诺丁汉	25201
+western-city-places	-	Derby	德比	25202
+western-city-places	-	Leicester	莱斯特	25203
+western-city-places	-	Perth	珀斯	25204
+western-city-places	-	Lancaster	兰开斯特	25205
+western-city-places	-	Norwich	诺里奇	25206
+western-city-places	-	Chester	切斯特	25207
+western-city-places	-	Carlisle	卡莱尔	25208
+western-city-places	-	Exeter	埃克塞特	25209
+western-city-places	-	Lincoln	林肯	25210
+western-city-places	-	Worcester	伍斯特	25211
+western-city-places	-	Shrewsbury	什鲁斯伯里	25212
+western-city-places	-	Hereford	赫里福德	25213
+western-city-places	-	Gloucester	格洛斯特	25214
+western-city-places	-	Salisbury	索尔兹伯里	25215
+western-city-places	-	Reading	雷丁	25216
+western-city-places	-	Windsor	温莎	25217
+western-city-places	-	Canterbury	坎特伯雷	25218
+western-city-places	-	Winchester	温彻斯特	25219
+western-city-places	-	Stirling	斯特灵	25220
+western-city-places	-	Inverness	因弗内斯	25221
+western-city-places	-	Liverpool	利物浦	25222
+western-city-places	-	Southampton	南安普顿	25223
+western-city-places	-	Brighton	布莱顿	25224
+western-city-places	-	Hastings	黑斯廷斯	25225
+western-city-places	-	Hull	赫尔	25226
+western-city-places	-	Swansea	斯旺西	25227
+western-city-places	-	Aberdeen	阿伯丁	25228
+western-city-places	-	Dundee	邓迪	25229
+western-city-places	-	Newcastle	纽卡斯尔	25230
+western-city-places	-	Sunderland	桑德兰	25231
+western-city-places	-	Scarborough	斯卡伯勒	25232
+western-city-places	-	Blackpool	布莱克浦	25233
+western-city-places	-	Bournemouth	伯恩茅斯	25234
+western-city-places	-	Falmouth	法尔茅斯	25235
+western-city-places	-	Penzance	彭赞斯	25236
+western-city-places	-	Weymouth	韦茅斯	25237
+western-city-places	-	Folkestone	福克斯通	25238
+western-city-places	-	Newport	纽波特	25239
+western-city-places	-	Bangor	班戈	25240
+western-city-places	-	Ashford	阿什福德	25241
+western-city-places	-	Ashton	阿什顿	25242
+western-city-places	-	Ashbury	阿什伯里	25243
+western-city-places	-	Ashwick	阿什威克	25244
+western-city-places	-	Ashley	阿什利	25245
+western-city-places	-	Ashhurst	阿什赫斯特	25246
+western-city-places	-	Ashdale	阿什代尔	25247
+western-city-places	-	Alderford	奥尔德福德	25248
+western-city-places	-	Alderton	奥尔德顿	25249
+western-city-places	-	Alderham	奥尔德汉姆	25250
+western-city-places	-	Alderbury	奥尔德伯里	25251
+western-city-places	-	Alderfield	奥尔德菲尔德	25252
+western-city-places	-	Alderwick	奥尔德威克	25253
+western-city-places	-	Alderley	奥尔德利	25254
+western-city-places	-	Alderhurst	奥尔德赫斯特	25255
+western-city-places	-	Alderdale	奥尔德代尔	25256
+western-city-places	-	Westford	韦斯特福德	25257
+western-city-places	-	Westbury	韦斯特伯里	25258
+western-city-places	-	Westfield	韦斯特菲尔德	25259
+western-city-places	-	Westley	韦斯特利	25260
+western-city-places	-	Westhurst	韦斯特赫斯特	25261
+western-city-places	-	Westdale	韦斯特代尔	25262
+western-city-places	-	Eastford	伊斯特福德	25263
+western-city-places	-	Eastbury	伊斯特伯里	25264
+western-city-places	-	Eastfield	伊斯特菲尔德	25265
+western-city-places	-	Eastley	伊斯特利	25266
+western-city-places	-	Easthurst	伊斯特赫斯特	25267
+western-city-places	-	Eastdale	伊斯特代尔	25268
+western-city-places	-	Northford	诺思福德	25269
+western-city-places	-	Northton	诺思顿	25270
+western-city-places	-	Northham	诺思汉姆	25271
+western-city-places	-	Northbury	诺思伯里	25272
+western-city-places	-	Northfield	诺思菲尔德	25273
+western-city-places	-	Northwick	诺思威克	25274
+western-city-places	-	Northley	诺思利	25275
+western-city-places	-	Northhurst	诺思赫斯特	25276
+western-city-places	-	Northdale	诺思代尔	25277
+western-city-places	-	Southford	索思福德	25278
+western-city-places	-	Southton	索思顿	25279
+western-city-places	-	Southham	索思汉姆	25280
+western-city-places	-	Southbury	索思伯里	25281
+western-city-places	-	Southfield	索思菲尔德	25282
+western-city-places	-	Southwick	索思威克	25283
+western-city-places	-	Southley	索思利	25284
+western-city-places	-	Southhurst	索思赫斯特	25285
+western-city-places	-	Southdale	索思代尔	25286
+western-city-places	-	Greenford	格林福德	25287
+western-city-places	-	Greenton	格林顿	25288
+western-city-places	-	Greenham	格林汉姆	25289
+western-city-places	-	Greenbury	格林伯里	25290
+western-city-places	-	Greenfield	格林菲尔德	25291
+western-city-places	-	Greenwick	格林威克	25292
+western-city-places	-	Greenley	格林利	25293
+western-city-places	-	Greenhurst	格林赫斯特	25294
+western-city-places	-	Greendale	格林代尔	25295
+western-city-places	-	Bradford	布拉德福德	25296
+western-city-places	-	Bradton	布拉德顿	25297
+western-city-places	-	Bradham	布拉德汉姆	25298
+western-city-places	-	Bradbury	布拉德伯里	25299
+western-city-places	-	Bradfield	布拉德菲尔德	25300
+western-city-places	-	Bradwick	布拉德威克	25301
+western-city-places	-	Bradley	布拉德利	25302
+western-city-places	-	Bradhurst	布拉德赫斯特	25303
+western-city-places	-	Braddale	布拉德代尔	25304
+western-city-places	-	Hartford	哈特福德	25305
+western-city-places	-	Hartton	哈特顿	25306
+western-city-places	-	Hartham	哈特汉姆	25307
+western-city-places	-	Hartbury	哈特伯里	25308
+western-city-places	-	Hartfield	哈特菲尔德	25309
+western-city-places	-	Hartwick	哈特威克	25310
+western-city-places	-	Hartley	哈特利	25311
+western-city-places	-	Harthurst	哈特赫斯特	25312
+western-city-places	-	Hartdale	哈特代尔	25313
+western-city-places	-	Cranford	克兰福德	25314
+western-city-places	-	Cranton	克兰顿	25315
+western-city-places	-	Cranham	克兰汉姆	25316
+western-city-places	-	Cranbury	克兰伯里	25317
+western-city-places	-	Cranfield	克兰菲尔德	25318
+western-city-places	-	Cranwick	克兰威克	25319
+western-city-places	-	Cranley	克兰利	25320
+western-city-places	-	Cranhurst	克兰赫斯特	25321
+western-city-places	-	Crandale	克兰代尔	25322
+western-city-places	-	Oakford	奥克福德	25323
+western-city-places	-	Oakton	奥克顿	25324
+western-city-places	-	Oakham	奥克汉姆	25325
+western-city-places	-	Oakbury	奥克伯里	25326
+western-city-places	-	Oakfield	奥克菲尔德	25327
+western-city-places	-	Oakwick	奥克威克	25328
+western-city-places	-	Oakley	奥克利	25329
+western-city-places	-	Oakhurst	奥克赫斯特	25330
+western-city-places	-	Oakdale	奥克代尔	25331
+western-city-places	-	Redford	雷德福德	25332
+western-city-places	-	Redton	雷德顿	25333
+western-city-places	-	Redham	雷德汉姆	25334
+western-city-places	-	Redbury	雷德伯里	25335
+western-city-places	-	Redfield	雷德菲尔德	25336
+western-city-places	-	Redwick	雷德威克	25337
+western-city-places	-	Redley	雷德利	25338
+western-city-places	-	Redhurst	雷德赫斯特	25339
+western-city-places	-	Kingsford	金斯福德	25340
+western-city-places	-	Kingston	金斯顿	25341
+western-city-places	-	Kingsham	金斯汉姆	25342
+western-city-places	-	Kingsbury	金斯伯里	25343
+western-city-places	-	Kingsfield	金斯菲尔德	25344
+western-city-places	-	Kingswick	金斯威克	25345
+western-city-places	-	Kingsley	金斯利	25346
+western-city-places	-	Kingshurst	金斯赫斯特	25347
+western-city-places	-	Kingsdale	金斯代尔	25348
+western-city-places	-	Fairford	费尔福德	25349
+western-city-places	-	Fairton	费尔顿	25350
+western-city-places	-	Fairham	费尔汉姆	25351
+western-city-places	-	Fairbury	费尔伯里	25352
+western-city-places	-	Fairfield	费尔菲尔德	25353
+western-city-places	-	Fairwick	费尔威克	25354
+western-city-places	-	Fairley	费尔利	25355
+western-city-places	-	Fairhurst	费尔赫斯特	25356
+western-city-places	-	Fairdale	费尔代尔	25357
+western-city-places	-	Thornford	索恩福德	25358
+western-city-places	-	Thornton	索恩顿	25359
+western-city-places	-	Thornham	索恩汉姆	25360
+western-city-places	-	Thornbury	索恩伯里	25361
+western-city-places	-	Thornfield	索恩菲尔德	25362
+western-city-places	-	Thornwick	索恩威克	25363
+western-city-places	-	Thornley	索恩利	25364
+western-city-places	-	Thornhurst	索恩赫斯特	25365
+western-city-places	-	Thorndale	索恩代尔	25366
+western-city-places	-	Woodford	伍德福德	25367
+western-city-places	-	Woodton	伍德顿	25368
+western-city-places	-	Woodham	伍德汉姆	25369
+western-city-places	-	Woodbury	伍德伯里	25370
+western-city-places	-	Woodfield	伍德菲尔德	25371
+western-city-places	-	Woodley	伍德利	25372
+western-city-places	-	Appleford	阿普尔福德	25373
+western-city-places	-	Appleton	阿普尔顿	25374
+western-city-places	-	Appleham	阿普尔汉姆	25375
+western-city-places	-	Applebury	阿普尔伯里	25376
+western-city-places	-	Applefield	阿普尔菲尔德	25377
+western-city-places	-	Applewick	阿普尔威克	25378
+western-city-places	-	Appleley	阿普尔利	25379
+western-city-places	-	Applehurst	阿普尔赫斯特	25380
+western-city-places	-	Appledale	阿普尔代尔	25381
+western-city-places	-	Highford	海福德	25382
+western-city-places	-	Highton	海顿	25383
+western-city-places	-	Highbury	海伯里	25384
+western-city-places	-	Highfield	海菲尔德	25385
+western-city-places	-	Highwick	海威克	25386
+western-city-places	-	Highley	海利	25387
+western-city-places	-	Highdale	海代尔	25388
+western-city-places	-	Blackford	布莱克福德	25389
+western-city-places	-	Blackton	布莱克顿	25390
+western-city-places	-	Blackham	布莱克汉姆	25391
+western-city-places	-	Blackbury	布莱克伯里	25392
+western-city-places	-	Blackfield	布莱克菲尔德	25393
+western-city-places	-	Blackwick	布莱克威克	25394
+western-city-places	-	Blackley	布莱克利	25395
+western-city-places	-	Blackhurst	布莱克赫斯特	25396
+western-city-places	-	Blackdale	布莱克代尔	25397
+western-city-places	-	Whiteford	怀特福德	25398
+western-city-places	-	Whiteton	怀特顿	25399
+western-city-places	-	Whiteham	怀特汉姆	25400
+western-city-places	-	Whitebury	怀特伯里	25401
+western-city-places	-	Whitefield	怀特菲尔德	25402
+western-city-places	-	Whitewick	怀特威克	25403
+western-city-places	-	Whiteley	怀特利	25404
+western-city-places	-	Whitehurst	怀特赫斯特	25405
+western-city-places	-	Whitedale	怀特代尔	25406
+western-city-places	-	Roseport	罗斯波特	25407
+western-city-places	-	Rosemouth	罗斯茅斯	25408
+western-city-places	-	Roseness	罗斯内斯	25409
+western-city-places	-	Rosebay	罗斯贝	25410
+western-city-places	-	Rosecliff	罗斯克利夫	25411
+western-city-places	-	Ravenport	雷文波特	25412
+western-city-places	-	Ravenmouth	雷文茅斯	25413
+western-city-places	-	Ravenhaven	雷文黑文	25414
+western-city-places	-	Ravenness	雷文内斯	25415
+western-city-places	-	Ravenbay	雷文贝	25416
+western-city-places	-	Ravencliff	雷文克利夫	25417
+western-city-places	-	Alderport	奥尔德波特	25418
+western-city-places	-	Aldermouth	奥尔德茅斯	25419
+western-city-places	-	Alderhaven	奥尔德黑文	25420
+western-city-places	-	Alderness	奥尔德内斯	25421
+western-city-places	-	Alderbay	奥尔德贝	25422
+western-city-places	-	Aldercliff	奥尔德克利夫	25423
+western-city-places	-	Bellport	贝尔波特	25424
+western-city-places	-	Bellmouth	贝尔茅斯	25425
+western-city-places	-	Bellhaven	贝尔黑文	25426
+western-city-places	-	Bellness	贝尔内斯	25427
+western-city-places	-	Bellbay	贝尔贝	25428
+western-city-places	-	Bellcliff	贝尔克利夫	25429
+western-city-places	-	Westmouth	韦斯特茅斯	25430
+western-city-places	-	Westhaven	韦斯特黑文	25431
+western-city-places	-	Westness	韦斯特内斯	25432
+western-city-places	-	Westbay	韦斯特贝	25433
+western-city-places	-	Westcliff	韦斯特克利夫	25434
+western-city-places	-	Eastport	伊斯特波特	25435
+western-city-places	-	Eastmouth	伊斯特茅斯	25436
+western-city-places	-	Easthaven	伊斯特黑文	25437
+western-city-places	-	Eastness	伊斯特内斯	25438
+western-city-places	-	Eastbay	伊斯特贝	25439
+western-city-places	-	Eastcliff	伊斯特克利夫	25440
+western-city-places	-	Newmouth	纽茅斯	25441
+western-city-places	-	Newhaven	纽黑文	25442
+western-city-places	-	Newbay	纽贝	25443
+western-city-places	-	Newcliff	纽克利夫	25444
+western-city-places	-	Foxport	福克斯波特	25445
+western-city-places	-	Foxhaven	福克斯黑文	25446
+western-city-places	-	Foxness	福克斯内斯	25447
+western-city-places	-	Foxbay	福克斯贝	25448
+western-city-places	-	Foxcliff	福克斯克利夫	25449
+western-city-places	-	Greyport	格雷波特	25450
+western-city-places	-	Greymouth	格雷茅斯	25451
+western-city-places	-	Greyhaven	格雷黑文	25452
+western-city-places	-	Greyness	格雷内斯	25453
+western-city-places	-	Greybay	格雷贝	25454
+western-city-places	-	Greycliff	格雷克利夫	25455
+western-city-places	-	Rockport	罗克波特	25456
+western-city-places	-	Rockmouth	罗克茅斯	25457
+western-city-places	-	Rockhaven	罗克黑文	25458
+western-city-places	-	Rockness	罗克内斯	25459
+western-city-places	-	Rockbay	罗克贝	25460
+western-city-places	-	Stoneport	斯通波特	25461
+western-city-places	-	Stonemouth	斯通茅斯	25462
+western-city-places	-	Stonehaven	斯通黑文	25463
+western-city-places	-	Stoneness	斯通内斯	25464
+western-city-places	-	Stonebay	斯通贝	25465
+western-city-places	-	Stonecliff	斯通克利夫	25466
+western-city-places	-	Blackport	布莱克波特	25467
+western-city-places	-	Blackmouth	布莱克茅斯	25468
+western-city-places	-	Blackhaven	布莱克黑文	25469
+western-city-places	-	Blackness	布莱克内斯	25470
+western-city-places	-	Blackbay	布莱克贝	25471
+western-city-places	-	Sandport	桑德波特	25472
+western-city-places	-	Sandmouth	桑德茅斯	25473
+western-city-places	-	Sandhaven	桑德黑文	25474
+western-city-places	-	Sandness	桑德内斯	25475
+western-city-places	-	Sandbay	桑德贝	25476
+western-city-places	-	Sandcliff	桑德克利夫	25477
+western-city-places	-	Northport	诺思波特	25478
+western-city-places	-	Northmouth	诺思茅斯	25479
+western-city-places	-	Northbay	诺思贝	25480
+western-city-places	-	Northcliff	诺思克利夫	25481
+western-city-places	-	Kingsport	金斯波特	25482
+western-city-places	-	Kingsmouth	金斯茅斯	25483
+western-city-places	-	Kingshaven	金斯黑文	25484
+western-city-places	-	Kingscliff	金斯克利夫	25485
+western-city-places	-	Silverport	西尔弗波特	25486
+western-city-places	-	Silvermouth	西尔弗茅斯	25487
+western-city-places	-	Silverhaven	西尔弗黑文	25488
+western-city-places	-	Silverness	西尔弗内斯	25489
+western-city-places	-	Silverbay	西尔弗贝	25490
+western-city-places	-	Silvercliff	西尔弗克利夫	25491
+western-kingdom-countries	-	Sussex	萨塞克斯	25492
+western-kingdom-countries	-	Essex	埃塞克斯	25493
+western-kingdom-countries	-	East Anglia	东盎格利亚	25494
+western-kingdom-countries	-	Deira	德伊勒	25495
+western-kingdom-countries	-	Bernicia	伯尼西亚	25496
+western-kingdom-countries	-	Lindsey	林赛	25497
+western-kingdom-countries	-	Hwicce	惠切	25498
+western-kingdom-countries	-	Elmet	埃尔梅特	25499
+western-kingdom-countries	-	Rheged	雷格德	25500
+western-kingdom-countries	-	Dyfed	达费德	25501
+western-kingdom-countries	-	Gwent	格温特	25502
+western-kingdom-countries	-	Deheubarth	德赫巴思	25503
+western-kingdom-countries	-	Morgannwg	摩根努格	25504
+western-kingdom-countries	-	Alba	阿尔巴	25505
+western-kingdom-countries	-	Dál Riata	达尔里阿达	25506
+western-kingdom-countries	-	Fortriu	福特里乌	25507
+western-kingdom-countries	-	Lothian	洛锡安	25508
+western-kingdom-countries	-	Fife	法夫	25509
+western-kingdom-countries	-	Moray	马里	25510
+western-kingdom-countries	-	Galloway	加洛韦	25511
+western-kingdom-countries	-	Argyll	阿盖尔	25512
+western-kingdom-countries	-	Atholl	阿瑟尔	25513
+western-kingdom-countries	-	Angus	安格斯	25514
+western-kingdom-countries	-	Mar	马尔	25515
+western-kingdom-countries	-	Ross	罗斯	25516
+western-kingdom-countries	-	Caithness	凯斯内斯	25517
+western-kingdom-countries	-	Sutherland	萨瑟兰	25518
+western-kingdom-countries	-	Orkney	奥克尼	25519
+western-kingdom-countries	-	Shetland	设得兰	25520
+western-kingdom-countries	-	Lennox	伦诺克斯	25521
+western-kingdom-countries	-	Buchan	巴肯	25522
+western-kingdom-countries	-	Brecknock	布雷克诺克	25523
+western-kingdom-countries	-	Ceredigion	锡尔迪金	25524
+western-kingdom-countries	-	Glamorgan	格拉摩根	25525
+western-kingdom-countries	-	Clwyd	克卢伊德	25526
+western-kingdom-countries	-	Pembroke	彭布罗克	25527
+western-kingdom-countries	-	Cornwall	康沃尔	25528
+western-kingdom-countries	-	Devon	德文	25529
+western-kingdom-countries	-	Somerset	萨默塞特	25530
+western-kingdom-countries	-	Dorset	多塞特	25531
+western-kingdom-countries	-	Norfolk	诺福克	25532
+western-kingdom-countries	-	Suffolk	萨福克	25533
+western-kingdom-countries	-	Lancashire	兰开夏	25534
+western-kingdom-countries	-	Cheshire	柴	25535
+western-kingdom-countries	-	Staffordshire	斯塔福德	25536
+western-kingdom-countries	-	Shropshire	什罗普	25537
+western-kingdom-countries	-	Nottinghamshire	诺丁汉	25538
+western-kingdom-countries	-	Bedfordshire	贝德福德	25539
+western-kingdom-countries	-	Leicestershire	莱斯特	25540
+western-kingdom-countries	-	Rutland	拉特兰	25541
+western-kingdom-countries	-	Derbyshire	德比	25542
+western-kingdom-countries	-	Warwickshire	沃里克	25543
+western-kingdom-countries	-	Northumberland	诺森伯兰	25544
+western-kingdom-countries	-	Westmorland	威斯特摩兰	25545
+western-kingdom-countries	-	Cumberland	坎伯兰	25546
+western-kingdom-countries	-	Cumbria	坎布里亚	25547
+western-kingdom-countries	-	Surrey	萨里	25548
+western-kingdom-countries	-	Berkshire	伯克	25549
+western-kingdom-countries	-	Hampshire	汉普	25550
+western-kingdom-countries	-	Wiltshire	威尔特	25551
+western-kingdom-countries	-	Middlesex	米德尔塞克斯	25552
+western-kingdom-countries	-	Lincolnshire	林肯	25553
+western-kingdom-countries	-	Oxfordshire	牛津	25554
+western-kingdom-countries	-	Gloucestershire	格洛斯特	25555
+western-kingdom-countries	-	Worcestershire	伍斯特	25556
+western-kingdom-countries	-	Hertfordshire	赫特福德	25557
+western-kingdom-countries	-	Herefordshire	赫里福德	25558
+western-kingdom-countries	-	Cambridgeshire	剑桥	25559
+western-kingdom-countries	-	Northamptonshire	北安普敦	25560
+western-kingdom-countries	-	Buckinghamshire	白金汉	25561
+western-kingdom-countries	-	Huntingdonshire	亨廷登	25562
+western-kingdom-countries	-	Anglesey	安格尔西	25563
+western-kingdom-countries	-	Snowdonia	斯诺登尼亚	25564
+western-kingdom-countries	-	Tay	泰河	25565
+western-kingdom-countries	-	Spey	斯佩	25566
+western-kingdom-countries	-	Tweed	特威德	25567
+western-kingdom-countries	-	Severn	塞文	25568
+western-kingdom-countries	-	Thames	泰晤士	25569
+western-kingdom-countries	-	Trent	特伦特	25570
+western-kingdom-countries	-	Wye	怀河	25571
+western-kingdom-countries	-	Avon	埃文	25572
+western-kingdom-countries	-	Clyde	克莱德	25573
+western-kingdom-countries	-	Humber	亨伯	25574
+western-kingdom-countries	-	Pennines	奔宁	25575
+western-kingdom-countries	-	Cotswolds	科茨沃尔德	25576
+western-kingdom-countries	-	Dartmoor	达特穆尔	25577
+western-kingdom-countries	-	Exmoor	埃克斯穆尔	25578
+western-kingdom-countries	-	Chiltern	奇尔特恩	25579
+western-family	-	House of Baker	贝克家族	25580
+western-family	-	House of Barker	巴克家族	25581
+western-family	-	House of Baxter	巴克斯特家族	25582
+western-family	-	House of Bell	贝尔家族	25583
+western-family	-	House of Bishop	毕晓普家族	25584
+western-family	-	House of Brewer	布鲁尔家族	25585
+western-family	-	House of Butcher	布彻家族	25586
+western-family	-	House of Butler	巴特勒家族	25587
+western-family	-	House of Carter	卡特家族	25588
+western-family	-	House of Carpenter	卡彭特家族	25589
+western-family	-	House of Chandler	钱德勒家族	25590
+western-family	-	House of Cook	库克家族	25591
+western-family	-	House of Draper	德雷珀家族	25592
+western-family	-	House of Dyer	戴尔家族	25593
+western-family	-	House of Farmer	法默家族	25594
+western-family	-	House of Fisher	费舍尔家族	25595
+western-family	-	House of Fletcher	弗莱彻家族	25596
+western-family	-	House of Fowler	福勒家族	25597
+western-family	-	House of Fuller	富勒家族	25598
+western-family	-	House of Gardiner	加德纳家族	25599
+western-family	-	House of Glover	格洛弗家族	25600
+western-family	-	House of Hunter	亨特家族	25601
+western-family	-	House of Knight	奈特家族	25602
+western-family	-	House of Mason	梅森家族	25603
+western-family	-	House of Mercer	默瑟家族	25604
+western-family	-	House of Palmer	帕尔默家族	25605
+western-family	-	House of Parker	帕克家族	25606
+western-family	-	House of Porter	波特家族	25607
+western-family	-	House of Sawyer	索耶家族	25608
+western-family	-	House of Shepherd	谢泼德家族	25609
+western-family	-	House of Skinner	斯金纳家族	25610
+western-family	-	House of Spencer	斯宾塞家族	25611
+western-family	-	House of Stewart	斯图尔特家族	25612
+western-family	-	House of Thatcher	撒切尔家族	25613
+western-family	-	House of Turner	特纳家族	25614
+western-family	-	House of Walker	沃克家族	25615
+western-family	-	House of Ward	沃德家族	25616
+western-family	-	House of Weaver	韦弗家族	25617
+western-family	-	House of Wright	赖特家族	25618
+western-family	-	House of Archer	阿彻家族	25619
+western-family	-	House of Barber	巴伯家族	25620
+western-family	-	House of Bowman	鲍曼家族	25621
+western-family	-	House of Collier	科利尔家族	25622
+western-family	-	House of Dean	迪恩家族	25623
+western-family	-	House of Driver	德赖弗家族	25624
+western-family	-	House of Faulkner	福克纳家族	25625
+western-family	-	House of Freeman	弗里曼家族	25626
+western-family	-	House of Goldsmith	戈德史密斯家族	25627
+western-family	-	House of Harper	哈珀家族	25628
+western-family	-	House of Marshall	马歇尔家族	25629
+western-family	-	House of Newman	纽曼家族	25630
+western-family	-	House of Page	佩奇家族	25631
+western-family	-	House of Piper	派珀家族	25632
+western-family	-	House of Priest	普里斯特家族	25633
+western-family	-	House of Ryder	赖德家族	25634
+western-family	-	House of Smithson	史密森家族	25635
+western-family	-	House of Tanner	坦纳家族	25636
+western-family	-	House of Tucker	塔克家族	25637
+western-family	-	House of Wainwright	温赖特家族	25638
+western-family	-	House of Warner	沃纳家族	25639
+western-family	-	House of Wheeler	惠勒家族	25640
+western-family	-	House of Woodward	伍德沃德家族	25641
+western-family	-	House of Cartwright	卡特赖特家族	25642
+western-family	-	House of Bailey	贝利家族	25643
+western-family	-	House of Abbott	阿博特家族	25644
+western-family	-	House of Parsons	帕森斯家族	25645
+western-family	-	House of Squire	斯夸尔家族	25646
+western-family	-	House of Mann	曼恩家族	25647
+western-family	-	House of Atwood	阿特伍德家族	25648
+western-family	-	House of Banks	班克斯家族	25649
+western-family	-	House of Birch	伯奇家族	25650
+western-family	-	House of Blackwood	布莱克伍德家族	25651
+western-family	-	House of Blunt	布朗特家族	25652
+western-family	-	House of Bolton	博尔顿家族	25653
+western-family	-	House of Bradley	布拉德利家族	25654
+western-family	-	House of Bridges	布里奇斯家族	25655
+western-family	-	House of Brook	布鲁克家族	25656
+western-family	-	House of Burns	伯恩斯家族	25657
+western-family	-	House of Bush	布什家族	25658
+western-family	-	House of Burton	伯顿家族	25659
+western-family	-	House of Campbell	坎贝尔家族	25660
+western-family	-	House of Church	丘奇家族	25661
+western-family	-	House of Clayton	克莱顿家族	25662
+western-family	-	House of Cliff	克利夫家族	25663
+western-family	-	House of Dalton	道尔顿家族	25664
+western-family	-	House of Douglas	道格拉斯家族	25665
+western-family	-	House of East	伊斯特家族	25666
+western-family	-	House of Eaton	伊顿家族	25667
+western-family	-	House of Field	菲尔德家族	25668
+western-family	-	House of Ford	福特家族	25669
+western-family	-	House of Forrest	福里斯特家族	25670
+western-family	-	House of Fox	福克斯家族	25671
+western-family	-	House of Glen	格伦家族	25672
+western-family	-	House of Green	格林家族	25673
+western-family	-	House of Greenwood	格林伍德家族	25674
+western-family	-	House of Hall	霍尔家族	25675
+western-family	-	House of Hamilton	汉密尔顿家族	25676
+western-family	-	House of Hay	海伊家族	25677
+western-family	-	House of Heath	希思家族	25678
+western-family	-	House of Holmes	霍姆斯家族	25679
+western-family	-	House of Holt	霍尔特家族	25680
+western-family	-	House of Lake	莱克家族	25681
+western-family	-	House of Lane	莱恩家族	25682
+western-family	-	House of Lee	李家族	25683
+western-family	-	House of Lincoln	林肯家族	25684
+western-family	-	House of Lindsay	林赛家族	25685
+western-family	-	House of Lockwood	洛克伍德家族	25686
+western-family	-	House of Marsh	马什家族	25687
+western-family	-	House of Maxwell	麦克斯韦家族	25688
+western-family	-	House of Meadows	梅多斯家族	25689
+western-family	-	House of Milton	米尔顿家族	25690
+western-family	-	House of Moore	摩尔家族	25691
+western-family	-	House of Morgan	摩根家族	25692
+western-family	-	House of Murray	默里家族	25693
+western-family	-	House of Nash	纳什家族	25694
+western-family	-	House of North	诺思家族	25695
+western-family	-	House of Norton	诺顿家族	25696
+western-family	-	House of Oakley	奥克利家族	25697
+western-family	-	House of Perry	佩里家族	25698
+western-family	-	House of Preston	普雷斯顿家族	25699
+western-family	-	House of Radcliffe	拉德克利夫家族	25700
+western-family	-	House of Rivers	里弗斯家族	25701
+western-family	-	House of Ross	罗斯家族	25702
+western-family	-	House of Scott	斯科特家族	25703
+western-family	-	House of Shaw	肖家族	25704
+western-family	-	House of Shore	肖尔家族	25705
+western-family	-	House of Snow	斯诺家族	25706
+western-family	-	House of Stone	斯通家族	25707
+western-family	-	House of Sutton	萨顿家族	25708
+western-family	-	House of Thorn	索恩家族	25709
+western-family	-	House of Wade	韦德家族	25710
+western-family	-	House of Walton	沃尔顿家族	25711
+western-family	-	House of West	韦斯特家族	25712
+western-family	-	House of Whitehall	怀特霍尔家族	25713
+western-family	-	House of Woodhouse	伍德豪斯家族	25714
+western-family	-	House of York	约克家族	25715
+western-family	-	House of Adams	亚当斯家族	25716
+western-family	-	House of Anderson	安德森家族	25717
+western-family	-	House of Andrews	安德鲁斯家族	25718
+western-family	-	House of Bennett	贝内特家族	25719
+western-family	-	House of Brown	布朗家族	25720
+western-family	-	House of Davies	戴维斯家族	25721
+western-family	-	House of Edwards	爱德华兹家族	25722
+western-family	-	House of Evans	埃文斯家族	25723
+western-family	-	House of Gibson	吉布森家族	25724
+western-family	-	House of Griffiths	格里菲斯家族	25725
+western-family	-	House of Harris	哈里斯家族	25726
+western-family	-	House of Harrison	哈里森家族	25727
+western-family	-	House of Hughes	休斯家族	25728
+western-family	-	House of Jackson	杰克逊家族	25729
+western-family	-	House of James	詹姆斯家族	25730
+western-family	-	House of Johnson	约翰逊家族	25731
+western-family	-	House of Jones	琼斯家族	25732
+western-family	-	House of Lewis	刘易斯家族	25733
+western-family	-	House of Lloyd	劳埃德家族	25734
+western-family	-	House of MacDonald	麦克唐纳家族	25735
+western-family	-	House of MacLeod	麦克劳德家族	25736
+western-family	-	House of Morris	莫里斯家族	25737
+western-family	-	House of Owen	欧文家族	25738
+western-family	-	House of Phillips	菲利普斯家族	25739
+western-family	-	House of Powell	鲍威尔家族	25740
+western-family	-	House of Price	普赖斯家族	25741
+western-family	-	House of Richards	理查兹家族	25742
+western-family	-	House of Roberts	罗伯茨家族	25743
+western-family	-	House of Robinson	罗宾逊家族	25744
+western-family	-	House of Thomas	托马斯家族	25745
+western-family	-	House of Thompson	汤普森家族	25746
+western-family	-	House of Watson	沃森家族	25747
+western-family	-	House of Williams	威廉姆斯家族	25748
+western-family	-	House of Wilson	威尔逊家族	25749
+western-family	-	House of Young	杨家族	25750
+western-kingdom-countries	-	Kingdom of Alderhaven	桤木港王国	25751
+western-culture	-	Alderhaven Tradition	桤木港传统	25752
+western-language	-	Alderhaven Tongue	桤木港语	25753
+western-clan	-	Alderhaven Clan	桤木港氏族	25754
+western-clan-human	-	Clan of Alderhaven	桤木港氏族	25755
+western-army	-	Alderhaven Guard	桤木港近卫军	25756
+western-alliance	-	Alderhaven League	桤木港同盟	25757
+western-world	-	Alderhaven	桤木港	25758
+western-subspecies	-	Alderhaven Kin	桤木港支系	25759
+western-book	-	Tales of Alderhaven	桤木港传说	25760
+western-war	-	Battle of Alderhaven	桤木港之战	25761
+western-war-normal	-	Siege of Alderhaven	桤木港围城战	25762
+western-war-rebellion	-	Alderhaven Revolt	桤木港起义	25763
+western-book-love-story	-	Letters from Alderhaven	桤木港来信	25764
+western-book-bad-story	-	The Ghost of Alderhaven	桤木港幽灵	25765
+western-book-history	-	Chronicles of Alderhaven	桤木港编年史	25766
+western-city-places	-	Alderbrook	桤木溪	25767
+western-kingdom-countries	-	Kingdom of Alderbrook	桤木溪王国	25768
+western-culture	-	Alderbrook Tradition	桤木溪传统	25769
+western-language	-	Alderbrook Tongue	桤木溪语	25770
+western-clan	-	Alderbrook Clan	桤木溪氏族	25771
+western-clan-human	-	Clan of Alderbrook	桤木溪氏族	25772
+western-army	-	Alderbrook Guard	桤木溪近卫军	25773
+western-alliance	-	Alderbrook League	桤木溪同盟	25774
+western-world	-	Alderbrook	桤木溪	25775
+western-subspecies	-	Alderbrook Kin	桤木溪支系	25776
+western-book	-	Tales of Alderbrook	桤木溪传说	25777
+western-war	-	Battle of Alderbrook	桤木溪之战	25778
+western-war-normal	-	Siege of Alderbrook	桤木溪围城战	25779
+western-war-rebellion	-	Alderbrook Revolt	桤木溪起义	25780
+western-book-love-story	-	Letters from Alderbrook	桤木溪来信	25781
+western-book-bad-story	-	The Ghost of Alderbrook	桤木溪幽灵	25782
+western-book-history	-	Chronicles of Alderbrook	桤木溪编年史	25783
+western-city-places	-	Alderwood	桤木林	25784
+western-kingdom-countries	-	Kingdom of Alderwood	桤木林王国	25785
+western-culture	-	Alderwood Tradition	桤木林传统	25786
+western-language	-	Alderwood Tongue	桤木林语	25787
+western-clan	-	Alderwood Clan	桤木林氏族	25788
+western-clan-human	-	Clan of Alderwood	桤木林氏族	25789
+western-army	-	Alderwood Guard	桤木林近卫军	25790
+western-alliance	-	Alderwood League	桤木林同盟	25791
+western-world	-	Alderwood	桤木林	25792
+western-subspecies	-	Alderwood Kin	桤木林支系	25793
+western-book	-	Tales of Alderwood	桤木林传说	25794
+western-war	-	Battle of Alderwood	桤木林之战	25795
+western-war-normal	-	Siege of Alderwood	桤木林围城战	25796
+western-war-rebellion	-	Alderwood Revolt	桤木林起义	25797
+western-book-love-story	-	Letters from Alderwood	桤木林来信	25798
+western-book-bad-story	-	The Ghost of Alderwood	桤木林幽灵	25799
+western-book-history	-	Chronicles of Alderwood	桤木林编年史	25800
+western-city-places	-	Alderwatch	桤木哨	25801
+western-kingdom-countries	-	Kingdom of Alderwatch	桤木哨王国	25802
+western-culture	-	Alderwatch Tradition	桤木哨传统	25803
+western-language	-	Alderwatch Tongue	桤木哨语	25804
+western-clan	-	Alderwatch Clan	桤木哨氏族	25805
+western-clan-human	-	Clan of Alderwatch	桤木哨氏族	25806
+western-army	-	Alderwatch Guard	桤木哨近卫军	25807
+western-alliance	-	Alderwatch League	桤木哨同盟	25808
+western-world	-	Alderwatch	桤木哨	25809
+western-subspecies	-	Alderwatch Kin	桤木哨支系	25810
+western-book	-	Tales of Alderwatch	桤木哨传说	25811
+western-war	-	Battle of Alderwatch	桤木哨之战	25812
+western-war-normal	-	Siege of Alderwatch	桤木哨围城战	25813
+western-war-rebellion	-	Alderwatch Revolt	桤木哨起义	25814
+western-book-love-story	-	Letters from Alderwatch	桤木哨来信	25815
+western-book-bad-story	-	The Ghost of Alderwatch	桤木哨幽灵	25816
+western-book-history	-	Chronicles of Alderwatch	桤木哨编年史	25817
+western-city-places	-	Alderland	桤木领	25818
+western-kingdom-countries	-	Kingdom of Alderland	桤木领王国	25819
+western-culture	-	Alderland Tradition	桤木领传统	25820
+western-language	-	Alderland Tongue	桤木领语	25821
+western-clan	-	Alderland Clan	桤木领氏族	25822
+western-clan-human	-	Clan of Alderland	桤木领氏族	25823
+western-army	-	Alderland Guard	桤木领近卫军	25824
+western-alliance	-	Alderland League	桤木领同盟	25825
+western-world	-	Alderland	桤木领	25826
+western-subspecies	-	Alderland Kin	桤木领支系	25827
+western-book	-	Tales of Alderland	桤木领传说	25828
+western-war	-	Battle of Alderland	桤木领之战	25829
+western-war-normal	-	Siege of Alderland	桤木领围城战	25830
+western-war-rebellion	-	Alderland Revolt	桤木领起义	25831
+western-book-love-story	-	Letters from Alderland	桤木领来信	25832
+western-book-bad-story	-	The Ghost of Alderland	桤木领幽灵	25833
+western-book-history	-	Chronicles of Alderland	桤木领编年史	25834
+western-city-places	-	Aldergate	桤木门	25835
+western-kingdom-countries	-	Kingdom of Aldergate	桤木门王国	25836
+western-culture	-	Aldergate Tradition	桤木门传统	25837
+western-language	-	Aldergate Tongue	桤木门语	25838
+western-clan	-	Aldergate Clan	桤木门氏族	25839
+western-clan-human	-	Clan of Aldergate	桤木门氏族	25840
+western-army	-	Aldergate Guard	桤木门近卫军	25841
+western-alliance	-	Aldergate League	桤木门同盟	25842
+western-world	-	Aldergate	桤木门	25843
+western-subspecies	-	Aldergate Kin	桤木门支系	25844
+western-book	-	Tales of Aldergate	桤木门传说	25845
+western-war	-	Battle of Aldergate	桤木门之战	25846
+western-war-normal	-	Siege of Aldergate	桤木门围城战	25847
+western-war-rebellion	-	Aldergate Revolt	桤木门起义	25848
+western-book-love-story	-	Letters from Aldergate	桤木门来信	25849
+western-book-bad-story	-	The Ghost of Aldergate	桤木门幽灵	25850
+western-book-history	-	Chronicles of Aldergate	桤木门编年史	25851
+western-item	-	Alderguard	桤木卫士	25852
+western-item	-	Aldersong	桤木之歌	25853
+western-item	-	Alderheart	桤木之心	25854
+western-item	-	Alderbane	桤木之灾	25855
+western-item	-	Alderblade	桤木之刃	25856
+western-religion	-	Order of the Alder	桤木教团	25857
+western-religion	-	Temple of the Alder	桤木神殿	25858
+western-religion	-	Faith of the Alder	桤木信仰	25859
+western-player	-	Alder Seeker	桤木探寻者	25860
+western-player	-	Alder Bearer	桤木使者	25861
+western-war-spite	-	Vengeance of the White Alder	白桤木复仇战	25862
+western-war-spite	-	Vengeance of the Black Alder	黑桤木复仇战	25863
+western-war-spite	-	Vengeance of the Red Alder	红桤木复仇战	25864
+western-war-whisper-of-war	-	The Secret of the White Alder	白桤木密战	25865
+western-war-whisper-of-war	-	The Secret of the Black Alder	黑桤木密战	25866
+western-war-whisper-of-war	-	The Secret of the Red Alder	红桤木密战	25867
+western-war-inspire	-	War of the White Alder	白桤木旗帜之争	25868
+western-war-inspire	-	War of the Black Alder	黑桤木旗帜之争	25869
+western-war-inspire	-	War of the Red Alder	红桤木旗帜之争	25870
+western-city-places	-	Ashshire	白蜡郡	25871
+western-kingdom-countries	-	Kingdom of Ashshire	白蜡郡王国	25872
+western-culture	-	Ashshire Tradition	白蜡郡传统	25873
+western-language	-	Ashshire Tongue	白蜡郡语	25874
+western-clan	-	Ashshire Clan	白蜡郡氏族	25875
+western-clan-human	-	Clan of Ashshire	白蜡郡氏族	25876
+western-army	-	Ashshire Guard	白蜡郡近卫军	25877
+western-alliance	-	Ashshire League	白蜡郡同盟	25878
+western-world	-	Ashshire	白蜡郡	25879
+western-subspecies	-	Ashshire Kin	白蜡郡支系	25880
+western-book	-	Tales of Ashshire	白蜡郡传说	25881
+western-war	-	Battle of Ashshire	白蜡郡之战	25882
+western-war-normal	-	Siege of Ashshire	白蜡郡围城战	25883
+western-war-rebellion	-	Ashshire Revolt	白蜡郡起义	25884
+western-book-love-story	-	Letters from Ashshire	白蜡郡来信	25885
+western-book-bad-story	-	The Ghost of Ashshire	白蜡郡幽灵	25886
+western-book-history	-	Chronicles of Ashshire	白蜡郡编年史	25887
+western-city-places	-	Ashgate	白蜡门	25888
+western-kingdom-countries	-	Kingdom of Ashgate	白蜡门王国	25889
+western-culture	-	Ashgate Tradition	白蜡门传统	25890
+western-language	-	Ashgate Tongue	白蜡门语	25891
+western-clan	-	Ashgate Clan	白蜡门氏族	25892
+western-clan-human	-	Clan of Ashgate	白蜡门氏族	25893
+western-army	-	Ashgate Guard	白蜡门近卫军	25894
+western-alliance	-	Ashgate League	白蜡门同盟	25895
+western-world	-	Ashgate	白蜡门	25896
+western-subspecies	-	Ashgate Kin	白蜡门支系	25897
+western-book	-	Tales of Ashgate	白蜡门传说	25898
+western-war	-	Battle of Ashgate	白蜡门之战	25899
+western-war-normal	-	Siege of Ashgate	白蜡门围城战	25900
+western-war-rebellion	-	Ashgate Revolt	白蜡门起义	25901
+western-book-love-story	-	Letters from Ashgate	白蜡门来信	25902
+western-book-bad-story	-	The Ghost of Ashgate	白蜡门幽灵	25903
+western-book-history	-	Chronicles of Ashgate	白蜡门编年史	25904
+western-city-places	-	Ashland	白蜡领	25905
+western-kingdom-countries	-	Kingdom of Ashland	白蜡领王国	25906
+western-culture	-	Ashland Tradition	白蜡领传统	25907
+western-language	-	Ashland Tongue	白蜡领语	25908
+western-clan	-	Ashland Clan	白蜡领氏族	25909
+western-clan-human	-	Clan of Ashland	白蜡领氏族	25910
+western-army	-	Ashland Guard	白蜡领近卫军	25911
+western-alliance	-	Ashland League	白蜡领同盟	25912
+western-world	-	Ashland	白蜡领	25913
+western-subspecies	-	Ashland Kin	白蜡领支系	25914
+western-book	-	Tales of Ashland	白蜡领传说	25915
+western-war	-	Battle of Ashland	白蜡领之战	25916
+western-war-normal	-	Siege of Ashland	白蜡领围城战	25917
+western-war-rebellion	-	Ashland Revolt	白蜡领起义	25918
+western-book-love-story	-	Letters from Ashland	白蜡领来信	25919
+western-book-bad-story	-	The Ghost of Ashland	白蜡领幽灵	25920
+western-book-history	-	Chronicles of Ashland	白蜡领编年史	25921
+western-city-places	-	Ashhill	白蜡丘	25922
+western-kingdom-countries	-	Kingdom of Ashhill	白蜡丘王国	25923
+western-culture	-	Ashhill Tradition	白蜡丘传统	25924
+western-language	-	Ashhill Tongue	白蜡丘语	25925
+western-clan	-	Ashhill Clan	白蜡丘氏族	25926
+western-clan-human	-	Clan of Ashhill	白蜡丘氏族	25927
+western-army	-	Ashhill Guard	白蜡丘近卫军	25928
+western-alliance	-	Ashhill League	白蜡丘同盟	25929
+western-world	-	Ashhill	白蜡丘	25930
+western-subspecies	-	Ashhill Kin	白蜡丘支系	25931
+western-book	-	Tales of Ashhill	白蜡丘传说	25932
+western-war	-	Battle of Ashhill	白蜡丘之战	25933
+western-war-normal	-	Siege of Ashhill	白蜡丘围城战	25934
+western-war-rebellion	-	Ashhill Revolt	白蜡丘起义	25935
+western-book-love-story	-	Letters from Ashhill	白蜡丘来信	25936
+western-book-bad-story	-	The Ghost of Ashhill	白蜡丘幽灵	25937
+western-book-history	-	Chronicles of Ashhill	白蜡丘编年史	25938
+western-city-places	-	Ashvale	白蜡谷	25939
+western-kingdom-countries	-	Kingdom of Ashvale	白蜡谷王国	25940
+western-culture	-	Ashvale Tradition	白蜡谷传统	25941
+western-language	-	Ashvale Tongue	白蜡谷语	25942
+western-clan	-	Ashvale Clan	白蜡谷氏族	25943
+western-clan-human	-	Clan of Ashvale	白蜡谷氏族	25944
+western-army	-	Ashvale Guard	白蜡谷近卫军	25945
+western-alliance	-	Ashvale League	白蜡谷同盟	25946
+western-world	-	Ashvale	白蜡谷	25947
+western-subspecies	-	Ashvale Kin	白蜡谷支系	25948
+western-book	-	Tales of Ashvale	白蜡谷传说	25949
+western-war	-	Battle of Ashvale	白蜡谷之战	25950
+western-war-normal	-	Siege of Ashvale	白蜡谷围城战	25951
+western-war-rebellion	-	Ashvale Revolt	白蜡谷起义	25952
+western-book-love-story	-	Letters from Ashvale	白蜡谷来信	25953
+western-book-bad-story	-	The Ghost of Ashvale	白蜡谷幽灵	25954
+western-book-history	-	Chronicles of Ashvale	白蜡谷编年史	25955
+western-city-places	-	Ashbrook	白蜡溪	25956
+western-kingdom-countries	-	Kingdom of Ashbrook	白蜡溪王国	25957
+western-culture	-	Ashbrook Tradition	白蜡溪传统	25958
+western-language	-	Ashbrook Tongue	白蜡溪语	25959
+western-clan	-	Ashbrook Clan	白蜡溪氏族	25960
+western-clan-human	-	Clan of Ashbrook	白蜡溪氏族	25961
+western-army	-	Ashbrook Guard	白蜡溪近卫军	25962
+western-alliance	-	Ashbrook League	白蜡溪同盟	25963
+western-world	-	Ashbrook	白蜡溪	25964
+western-subspecies	-	Ashbrook Kin	白蜡溪支系	25965
+western-book	-	Tales of Ashbrook	白蜡溪传说	25966
+western-war	-	Battle of Ashbrook	白蜡溪之战	25967
+western-war-normal	-	Siege of Ashbrook	白蜡溪围城战	25968
+western-war-rebellion	-	Ashbrook Revolt	白蜡溪起义	25969
+western-book-love-story	-	Letters from Ashbrook	白蜡溪来信	25970
+western-book-bad-story	-	The Ghost of Ashbrook	白蜡溪幽灵	25971
+western-book-history	-	Chronicles of Ashbrook	白蜡溪编年史	25972
+western-item	-	Ashguard	白蜡卫士	25973
+western-item	-	Ashsong	白蜡之歌	25974
+western-item	-	Ashheart	白蜡之心	25975
+western-item	-	Ashbane	白蜡之灾	25976
+western-item	-	Ashblade	白蜡之刃	25977
+western-religion	-	Order of the Ash	白蜡教团	25978
+western-religion	-	Temple of the Ash	白蜡神殿	25979
+western-religion	-	Faith of the Ash	白蜡信仰	25980
+western-player	-	Ash Keeper	白蜡守护者	25981
+western-player	-	Ash Seeker	白蜡探寻者	25982
+western-player	-	Ash Bearer	白蜡使者	25983
+western-city-places	-	Birchvale	桦木谷	25984
+western-kingdom-countries	-	Kingdom of Birchvale	桦木谷王国	25985
+western-culture	-	Birchvale Tradition	桦木谷传统	25986
+western-language	-	Birchvale Tongue	桦木谷语	25987
+western-clan	-	Birchvale Clan	桦木谷氏族	25988
+western-clan-human	-	Clan of Birchvale	桦木谷氏族	25989
+western-army	-	Birchvale Guard	桦木谷近卫军	25990
+western-alliance	-	Birchvale League	桦木谷同盟	25991
+western-world	-	Birchvale	桦木谷	25992
+western-subspecies	-	Birchvale Kin	桦木谷支系	25993
+western-book	-	Tales of Birchvale	桦木谷传说	25994
+western-war	-	Battle of Birchvale	桦木谷之战	25995
+western-war-normal	-	Siege of Birchvale	桦木谷围城战	25996
+western-war-rebellion	-	Birchvale Revolt	桦木谷起义	25997
+western-book-love-story	-	Letters from Birchvale	桦木谷来信	25998
+western-book-bad-story	-	The Ghost of Birchvale	桦木谷幽灵	25999
+western-book-history	-	Chronicles of Birchvale	桦木谷编年史	26000
+western-city-places	-	Birchshire	桦木郡	26001
+western-kingdom-countries	-	Kingdom of Birchshire	桦木郡王国	26002
+western-culture	-	Birchshire Tradition	桦木郡传统	26003
+western-language	-	Birchshire Tongue	桦木郡语	26004
+western-clan	-	Birchshire Clan	桦木郡氏族	26005
+western-clan-human	-	Clan of Birchshire	桦木郡氏族	26006
+western-army	-	Birchshire Guard	桦木郡近卫军	26007
+western-alliance	-	Birchshire League	桦木郡同盟	26008
+western-world	-	Birchshire	桦木郡	26009
+western-subspecies	-	Birchshire Kin	桦木郡支系	26010
+western-book	-	Tales of Birchshire	桦木郡传说	26011
+western-war	-	Battle of Birchshire	桦木郡之战	26012
+western-war-normal	-	Siege of Birchshire	桦木郡围城战	26013
+western-war-rebellion	-	Birchshire Revolt	桦木郡起义	26014
+western-book-love-story	-	Letters from Birchshire	桦木郡来信	26015
+western-book-bad-story	-	The Ghost of Birchshire	桦木郡幽灵	26016
+western-book-history	-	Chronicles of Birchshire	桦木郡编年史	26017
+western-city-places	-	Birchwood	桦木林	26018
+western-kingdom-countries	-	Kingdom of Birchwood	桦木林王国	26019
+western-culture	-	Birchwood Tradition	桦木林传统	26020
+western-language	-	Birchwood Tongue	桦木林语	26021
+western-clan	-	Birchwood Clan	桦木林氏族	26022
+western-clan-human	-	Clan of Birchwood	桦木林氏族	26023
+western-army	-	Birchwood Guard	桦木林近卫军	26024
+western-alliance	-	Birchwood League	桦木林同盟	26025
+western-world	-	Birchwood	桦木林	26026
+western-subspecies	-	Birchwood Kin	桦木林支系	26027
+western-book	-	Tales of Birchwood	桦木林传说	26028
+western-war	-	Battle of Birchwood	桦木林之战	26029
+western-war-normal	-	Siege of Birchwood	桦木林围城战	26030
+western-war-rebellion	-	Birchwood Revolt	桦木林起义	26031
+western-book-love-story	-	Letters from Birchwood	桦木林来信	26032
+western-book-bad-story	-	The Ghost of Birchwood	桦木林幽灵	26033
+western-book-history	-	Chronicles of Birchwood	桦木林编年史	26034
+western-city-places	-	Birchhaven	桦木港	26035
+western-kingdom-countries	-	Kingdom of Birchhaven	桦木港王国	26036
+western-culture	-	Birchhaven Tradition	桦木港传统	26037
+western-language	-	Birchhaven Tongue	桦木港语	26038
+western-clan	-	Birchhaven Clan	桦木港氏族	26039
+western-clan-human	-	Clan of Birchhaven	桦木港氏族	26040
+western-army	-	Birchhaven Guard	桦木港近卫军	26041
+western-alliance	-	Birchhaven League	桦木港同盟	26042
+western-world	-	Birchhaven	桦木港	26043
+western-subspecies	-	Birchhaven Kin	桦木港支系	26044
+western-book	-	Tales of Birchhaven	桦木港传说	26045
+western-war	-	Battle of Birchhaven	桦木港之战	26046
+western-war-normal	-	Siege of Birchhaven	桦木港围城战	26047
+western-war-rebellion	-	Birchhaven Revolt	桦木港起义	26048
+western-book-love-story	-	Letters from Birchhaven	桦木港来信	26049
+western-book-bad-story	-	The Ghost of Birchhaven	桦木港幽灵	26050
+western-book-history	-	Chronicles of Birchhaven	桦木港编年史	26051
+western-city-places	-	Birchford	桦木渡	26052
+western-kingdom-countries	-	Kingdom of Birchford	桦木渡王国	26053
+western-culture	-	Birchford Tradition	桦木渡传统	26054
+western-language	-	Birchford Tongue	桦木渡语	26055
+western-clan	-	Birchford Clan	桦木渡氏族	26056
+western-clan-human	-	Clan of Birchford	桦木渡氏族	26057
+western-army	-	Birchford Guard	桦木渡近卫军	26058
+western-alliance	-	Birchford League	桦木渡同盟	26059
+western-world	-	Birchford	桦木渡	26060
+western-subspecies	-	Birchford Kin	桦木渡支系	26061
+western-book	-	Tales of Birchford	桦木渡传说	26062
+western-war	-	Battle of Birchford	桦木渡之战	26063
+western-war-normal	-	Siege of Birchford	桦木渡围城战	26064
+western-war-rebellion	-	Birchford Revolt	桦木渡起义	26065
+western-book-love-story	-	Letters from Birchford	桦木渡来信	26066
+western-book-bad-story	-	The Ghost of Birchford	桦木渡幽灵	26067
+western-book-history	-	Chronicles of Birchford	桦木渡编年史	26068
+western-city-places	-	Birchgate	桦木门	26069
+western-kingdom-countries	-	Kingdom of Birchgate	桦木门王国	26070
+western-culture	-	Birchgate Tradition	桦木门传统	26071
+western-language	-	Birchgate Tongue	桦木门语	26072
+western-clan	-	Birchgate Clan	桦木门氏族	26073
+western-clan-human	-	Clan of Birchgate	桦木门氏族	26074
+western-army	-	Birchgate Guard	桦木门近卫军	26075
+western-alliance	-	Birchgate League	桦木门同盟	26076
+western-world	-	Birchgate	桦木门	26077
+western-subspecies	-	Birchgate Kin	桦木门支系	26078
+western-book	-	Tales of Birchgate	桦木门传说	26079
+western-war	-	Battle of Birchgate	桦木门之战	26080
+western-war-normal	-	Siege of Birchgate	桦木门围城战	26081
+western-war-rebellion	-	Birchgate Revolt	桦木门起义	26082
+western-book-love-story	-	Letters from Birchgate	桦木门来信	26083
+western-book-bad-story	-	The Ghost of Birchgate	桦木门幽灵	26084
+western-book-history	-	Chronicles of Birchgate	桦木门编年史	26085
+western-item	-	Birchguard	桦木卫士	26086
+western-item	-	Birchsong	桦木之歌	26087
+western-item	-	Birchheart	桦木之心	26088
+western-item	-	Birchbane	桦木之灾	26089
+western-item	-	Birchblade	桦木之刃	26090
+western-religion	-	Order of the Birch	桦木教团	26091
+western-religion	-	Temple of the Birch	桦木神殿	26092
+western-religion	-	Faith of the Birch	桦木信仰	26093
+western-player	-	Birch Keeper	桦木守护者	26094
+western-player	-	Birch Seeker	桦木探寻者	26095
+western-player	-	Birch Bearer	桦木使者	26096
+western-war-spite	-	Vengeance of the White Birch	白桦木复仇战	26097
+western-war-spite	-	Vengeance of the Black Birch	黑桦木复仇战	26098
+western-war-spite	-	Vengeance of the Red Birch	红桦木复仇战	26099
+western-war-whisper-of-war	-	The Secret of the White Birch	白桦木密战	26100
+western-war-whisper-of-war	-	The Secret of the Black Birch	黑桦木密战	26101
+western-war-whisper-of-war	-	The Secret of the Red Birch	红桦木密战	26102
+western-war-inspire	-	War of the White Birch	白桦木旗帜之争	26103
+western-war-inspire	-	War of the Black Birch	黑桦木旗帜之争	26104
+western-war-inspire	-	War of the Red Birch	红桦木旗帜之争	26105
+western-city-places	-	Rowanshire	花楸郡	26106
+western-kingdom-countries	-	Kingdom of Rowanshire	花楸郡王国	26107
+western-culture	-	Rowanshire Tradition	花楸郡传统	26108
+western-language	-	Rowanshire Tongue	花楸郡语	26109
+western-clan	-	Rowanshire Clan	花楸郡氏族	26110
+western-clan-human	-	Clan of Rowanshire	花楸郡氏族	26111
+western-army	-	Rowanshire Guard	花楸郡近卫军	26112
+western-alliance	-	Rowanshire League	花楸郡同盟	26113
+western-world	-	Rowanshire	花楸郡	26114
+western-subspecies	-	Rowanshire Kin	花楸郡支系	26115
+western-book	-	Tales of Rowanshire	花楸郡传说	26116
+western-war	-	Battle of Rowanshire	花楸郡之战	26117
+western-war-normal	-	Siege of Rowanshire	花楸郡围城战	26118
+western-war-rebellion	-	Rowanshire Revolt	花楸郡起义	26119
+western-book-love-story	-	Letters from Rowanshire	花楸郡来信	26120
+western-book-bad-story	-	The Ghost of Rowanshire	花楸郡幽灵	26121
+western-book-history	-	Chronicles of Rowanshire	花楸郡编年史	26122
+western-city-places	-	Rowanbrook	花楸溪	26123
+western-kingdom-countries	-	Kingdom of Rowanbrook	花楸溪王国	26124
+western-culture	-	Rowanbrook Tradition	花楸溪传统	26125
+western-language	-	Rowanbrook Tongue	花楸溪语	26126
+western-clan	-	Rowanbrook Clan	花楸溪氏族	26127
+western-clan-human	-	Clan of Rowanbrook	花楸溪氏族	26128
+western-army	-	Rowanbrook Guard	花楸溪近卫军	26129
+western-alliance	-	Rowanbrook League	花楸溪同盟	26130
+western-world	-	Rowanbrook	花楸溪	26131
+western-subspecies	-	Rowanbrook Kin	花楸溪支系	26132
+western-book	-	Tales of Rowanbrook	花楸溪传说	26133
+western-war	-	Battle of Rowanbrook	花楸溪之战	26134
+western-war-normal	-	Siege of Rowanbrook	花楸溪围城战	26135
+western-war-rebellion	-	Rowanbrook Revolt	花楸溪起义	26136
+western-book-love-story	-	Letters from Rowanbrook	花楸溪来信	26137
+western-book-bad-story	-	The Ghost of Rowanbrook	花楸溪幽灵	26138
+western-book-history	-	Chronicles of Rowanbrook	花楸溪编年史	26139
+western-city-places	-	Rowanmere	花楸湖	26140
+western-kingdom-countries	-	Kingdom of Rowanmere	花楸湖王国	26141
+western-culture	-	Rowanmere Tradition	花楸湖传统	26142
+western-language	-	Rowanmere Tongue	花楸湖语	26143
+western-clan	-	Rowanmere Clan	花楸湖氏族	26144
+western-clan-human	-	Clan of Rowanmere	花楸湖氏族	26145
+western-army	-	Rowanmere Guard	花楸湖近卫军	26146
+western-alliance	-	Rowanmere League	花楸湖同盟	26147
+western-world	-	Rowanmere	花楸湖	26148
+western-subspecies	-	Rowanmere Kin	花楸湖支系	26149
+western-book	-	Tales of Rowanmere	花楸湖传说	26150
+western-war	-	Battle of Rowanmere	花楸湖之战	26151
+western-war-normal	-	Siege of Rowanmere	花楸湖围城战	26152
+western-war-rebellion	-	Rowanmere Revolt	花楸湖起义	26153
+western-book-love-story	-	Letters from Rowanmere	花楸湖来信	26154
+western-book-bad-story	-	The Ghost of Rowanmere	花楸湖幽灵	26155
+western-book-history	-	Chronicles of Rowanmere	花楸湖编年史	26156
+western-city-places	-	Rowanport	花楸港湾	26157
+western-kingdom-countries	-	Kingdom of Rowanport	花楸港湾王国	26158
+western-culture	-	Rowanport Tradition	花楸港湾传统	26159
+western-language	-	Rowanport Tongue	花楸港湾语	26160
+western-clan	-	Rowanport Clan	花楸港湾氏族	26161
+western-clan-human	-	Clan of Rowanport	花楸港湾氏族	26162
+western-army	-	Rowanport Guard	花楸港湾近卫军	26163
+western-alliance	-	Rowanport League	花楸港湾同盟	26164
+western-world	-	Rowanport	花楸港湾	26165
+western-subspecies	-	Rowanport Kin	花楸港湾支系	26166
+western-book	-	Tales of Rowanport	花楸港湾传说	26167
+western-war	-	Battle of Rowanport	花楸港湾之战	26168
+western-war-normal	-	Siege of Rowanport	花楸港湾围城战	26169
+western-war-rebellion	-	Rowanport Revolt	花楸港湾起义	26170
+western-book-love-story	-	Letters from Rowanport	花楸港湾来信	26171
+western-book-bad-story	-	The Ghost of Rowanport	花楸港湾幽灵	26172
+western-book-history	-	Chronicles of Rowanport	花楸港湾编年史	26173
+western-city-places	-	Rowangate	花楸门	26174
+western-kingdom-countries	-	Kingdom of Rowangate	花楸门王国	26175
+western-culture	-	Rowangate Tradition	花楸门传统	26176
+western-language	-	Rowangate Tongue	花楸门语	26177
+western-clan	-	Rowangate Clan	花楸门氏族	26178
+western-clan-human	-	Clan of Rowangate	花楸门氏族	26179
+western-army	-	Rowangate Guard	花楸门近卫军	26180
+western-alliance	-	Rowangate League	花楸门同盟	26181
+western-world	-	Rowangate	花楸门	26182
+western-subspecies	-	Rowangate Kin	花楸门支系	26183
+western-book	-	Tales of Rowangate	花楸门传说	26184
+western-war	-	Battle of Rowangate	花楸门之战	26185
+western-war-normal	-	Siege of Rowangate	花楸门围城战	26186
+western-war-rebellion	-	Rowangate Revolt	花楸门起义	26187
+western-book-love-story	-	Letters from Rowangate	花楸门来信	26188
+western-book-bad-story	-	The Ghost of Rowangate	花楸门幽灵	26189
+western-book-history	-	Chronicles of Rowangate	花楸门编年史	26190
+western-city-places	-	Rowanhill	花楸丘	26191
+western-kingdom-countries	-	Kingdom of Rowanhill	花楸丘王国	26192
+western-culture	-	Rowanhill Tradition	花楸丘传统	26193
+western-language	-	Rowanhill Tongue	花楸丘语	26194
+western-clan	-	Rowanhill Clan	花楸丘氏族	26195
+western-clan-human	-	Clan of Rowanhill	花楸丘氏族	26196
+western-army	-	Rowanhill Guard	花楸丘近卫军	26197
+western-alliance	-	Rowanhill League	花楸丘同盟	26198
+western-world	-	Rowanhill	花楸丘	26199
+western-subspecies	-	Rowanhill Kin	花楸丘支系	26200
+western-book	-	Tales of Rowanhill	花楸丘传说	26201
+western-war	-	Battle of Rowanhill	花楸丘之战	26202
+western-war-normal	-	Siege of Rowanhill	花楸丘围城战	26203
+western-war-rebellion	-	Rowanhill Revolt	花楸丘起义	26204
+western-book-love-story	-	Letters from Rowanhill	花楸丘来信	26205
+western-book-bad-story	-	The Ghost of Rowanhill	花楸丘幽灵	26206
+western-book-history	-	Chronicles of Rowanhill	花楸丘编年史	26207
+western-item	-	Rowanguard	花楸卫士	26208
+western-item	-	Rowansong	花楸之歌	26209
+western-item	-	Rowanheart	花楸之心	26210
+western-item	-	Rowanbane	花楸之灾	26211
+western-item	-	Rowanblade	花楸之刃	26212
+western-religion	-	Order of the Rowan	花楸教团	26213
+western-religion	-	Temple of the Rowan	花楸神殿	26214
+western-religion	-	Faith of the Rowan	花楸信仰	26215
+western-player	-	Rowan Keeper	花楸守护者	26216
+western-player	-	Rowan Seeker	花楸探寻者	26217
+western-player	-	Rowan Bearer	花楸使者	26218
+western-war-spite	-	Vengeance of the White Rowan	白花楸复仇战	26219
+western-war-spite	-	Vengeance of the Black Rowan	黑花楸复仇战	26220
+western-war-spite	-	Vengeance of the Red Rowan	红花楸复仇战	26221
+western-war-whisper-of-war	-	The Secret of the White Rowan	白花楸密战	26222
+western-war-whisper-of-war	-	The Secret of the Black Rowan	黑花楸密战	26223
+western-war-whisper-of-war	-	The Secret of the Red Rowan	红花楸密战	26224
+western-war-inspire	-	War of the White Rowan	白花楸旗帜之争	26225
+western-war-inspire	-	War of the Black Rowan	黑花楸旗帜之争	26226
+western-war-inspire	-	War of the Red Rowan	红花楸旗帜之争	26227
+western-city-places	-	Oakshire	橡木郡	26228
+western-kingdom-countries	-	Kingdom of Oakshire	橡木郡王国	26229
+western-culture	-	Oakshire Tradition	橡木郡传统	26230
+western-language	-	Oakshire Tongue	橡木郡语	26231
+western-clan	-	Oakshire Clan	橡木郡氏族	26232
+western-clan-human	-	Clan of Oakshire	橡木郡氏族	26233
+western-army	-	Oakshire Guard	橡木郡近卫军	26234
+western-alliance	-	Oakshire League	橡木郡同盟	26235
+western-world	-	Oakshire	橡木郡	26236
+western-subspecies	-	Oakshire Kin	橡木郡支系	26237
+western-book	-	Tales of Oakshire	橡木郡传说	26238
+western-war	-	Battle of Oakshire	橡木郡之战	26239
+western-war-normal	-	Siege of Oakshire	橡木郡围城战	26240
+western-war-rebellion	-	Oakshire Revolt	橡木郡起义	26241
+western-book-love-story	-	Letters from Oakshire	橡木郡来信	26242
+western-book-bad-story	-	The Ghost of Oakshire	橡木郡幽灵	26243
+western-book-history	-	Chronicles of Oakshire	橡木郡编年史	26244
+western-city-places	-	Oakport	橡木港湾	26245
+western-kingdom-countries	-	Kingdom of Oakport	橡木港湾王国	26246
+western-culture	-	Oakport Tradition	橡木港湾传统	26247
+western-language	-	Oakport Tongue	橡木港湾语	26248
+western-clan	-	Oakport Clan	橡木港湾氏族	26249
+western-clan-human	-	Clan of Oakport	橡木港湾氏族	26250
+western-army	-	Oakport Guard	橡木港湾近卫军	26251
+western-alliance	-	Oakport League	橡木港湾同盟	26252
+western-world	-	Oakport	橡木港湾	26253
+western-subspecies	-	Oakport Kin	橡木港湾支系	26254
+western-book	-	Tales of Oakport	橡木港湾传说	26255
+western-war	-	Battle of Oakport	橡木港湾之战	26256
+western-war-normal	-	Siege of Oakport	橡木港湾围城战	26257
+western-war-rebellion	-	Oakport Revolt	橡木港湾起义	26258
+western-book-love-story	-	Letters from Oakport	橡木港湾来信	26259
+western-book-bad-story	-	The Ghost of Oakport	橡木港湾幽灵	26260
+western-book-history	-	Chronicles of Oakport	橡木港湾编年史	26261
+western-city-places	-	Oakwood	橡木林	26262
+western-kingdom-countries	-	Kingdom of Oakwood	橡木林王国	26263
+western-culture	-	Oakwood Tradition	橡木林传统	26264
+western-language	-	Oakwood Tongue	橡木林语	26265
+western-clan	-	Oakwood Clan	橡木林氏族	26266
+western-clan-human	-	Clan of Oakwood	橡木林氏族	26267
+western-army	-	Oakwood Guard	橡木林近卫军	26268
+western-alliance	-	Oakwood League	橡木林同盟	26269
+western-world	-	Oakwood	橡木林	26270
+western-subspecies	-	Oakwood Kin	橡木林支系	26271
+western-book	-	Tales of Oakwood	橡木林传说	26272
+western-war	-	Battle of Oakwood	橡木林之战	26273
+western-war-normal	-	Siege of Oakwood	橡木林围城战	26274
+western-war-rebellion	-	Oakwood Revolt	橡木林起义	26275
+western-book-love-story	-	Letters from Oakwood	橡木林来信	26276
+western-book-bad-story	-	The Ghost of Oakwood	橡木林幽灵	26277
+western-book-history	-	Chronicles of Oakwood	橡木林编年史	26278
+western-city-places	-	Oakgate	橡木门	26279
+western-kingdom-countries	-	Kingdom of Oakgate	橡木门王国	26280
+western-culture	-	Oakgate Tradition	橡木门传统	26281
+western-language	-	Oakgate Tongue	橡木门语	26282
+western-clan	-	Oakgate Clan	橡木门氏族	26283
+western-clan-human	-	Clan of Oakgate	橡木门氏族	26284
+western-army	-	Oakgate Guard	橡木门近卫军	26285
+western-alliance	-	Oakgate League	橡木门同盟	26286
+western-world	-	Oakgate	橡木门	26287
+western-subspecies	-	Oakgate Kin	橡木门支系	26288
+western-book	-	Tales of Oakgate	橡木门传说	26289
+western-war	-	Battle of Oakgate	橡木门之战	26290
+western-war-normal	-	Siege of Oakgate	橡木门围城战	26291
+western-war-rebellion	-	Oakgate Revolt	橡木门起义	26292
+western-book-love-story	-	Letters from Oakgate	橡木门来信	26293
+western-book-bad-story	-	The Ghost of Oakgate	橡木门幽灵	26294
+western-book-history	-	Chronicles of Oakgate	橡木门编年史	26295
+western-city-places	-	Oakbrook	橡木溪	26296
+western-kingdom-countries	-	Kingdom of Oakbrook	橡木溪王国	26297
+western-culture	-	Oakbrook Tradition	橡木溪传统	26298
+western-language	-	Oakbrook Tongue	橡木溪语	26299
+western-clan	-	Oakbrook Clan	橡木溪氏族	26300
+western-clan-human	-	Clan of Oakbrook	橡木溪氏族	26301
+western-army	-	Oakbrook Guard	橡木溪近卫军	26302
+western-alliance	-	Oakbrook League	橡木溪同盟	26303
+western-world	-	Oakbrook	橡木溪	26304
+western-subspecies	-	Oakbrook Kin	橡木溪支系	26305
+western-book	-	Tales of Oakbrook	橡木溪传说	26306
+western-war	-	Battle of Oakbrook	橡木溪之战	26307
+western-war-normal	-	Siege of Oakbrook	橡木溪围城战	26308
+western-war-rebellion	-	Oakbrook Revolt	橡木溪起义	26309
+western-book-love-story	-	Letters from Oakbrook	橡木溪来信	26310
+western-book-bad-story	-	The Ghost of Oakbrook	橡木溪幽灵	26311
+western-book-history	-	Chronicles of Oakbrook	橡木溪编年史	26312
+western-city-places	-	Oakhill	橡木丘	26313
+western-kingdom-countries	-	Kingdom of Oakhill	橡木丘王国	26314
+western-culture	-	Oakhill Tradition	橡木丘传统	26315
+western-language	-	Oakhill Tongue	橡木丘语	26316
+western-clan	-	Oakhill Clan	橡木丘氏族	26317
+western-clan-human	-	Clan of Oakhill	橡木丘氏族	26318
+western-army	-	Oakhill Guard	橡木丘近卫军	26319
+western-alliance	-	Oakhill League	橡木丘同盟	26320
+western-world	-	Oakhill	橡木丘	26321
+western-subspecies	-	Oakhill Kin	橡木丘支系	26322
+western-book	-	Tales of Oakhill	橡木丘传说	26323
+western-war	-	Battle of Oakhill	橡木丘之战	26324
+western-war-normal	-	Siege of Oakhill	橡木丘围城战	26325
+western-war-rebellion	-	Oakhill Revolt	橡木丘起义	26326
+western-book-love-story	-	Letters from Oakhill	橡木丘来信	26327
+western-book-bad-story	-	The Ghost of Oakhill	橡木丘幽灵	26328
+western-book-history	-	Chronicles of Oakhill	橡木丘编年史	26329
+western-item	-	Oakguard	橡木卫士	26330
+western-item	-	Oaksong	橡木之歌	26331
+western-item	-	Oakheart	橡木之心	26332
+western-item	-	Oakbane	橡木之灾	26333
+western-item	-	Oakblade	橡木之刃	26334
+western-religion	-	Order of the Oak	橡木教团	26335
+western-religion	-	Temple of the Oak	橡木神殿	26336
+western-religion	-	Faith of the Oak	橡木信仰	26337
+western-player	-	Oak Keeper	橡木守护者	26338
+western-player	-	Oak Seeker	橡木探寻者	26339
+western-player	-	Oak Bearer	橡木使者	26340
+western-war-spite	-	Vengeance of the White Oak	白橡木复仇战	26341
+western-war-spite	-	Vengeance of the Black Oak	黑橡木复仇战	26342
+western-war-spite	-	Vengeance of the Red Oak	红橡木复仇战	26343
+western-war-whisper-of-war	-	The Secret of the White Oak	白橡木密战	26344
+western-war-whisper-of-war	-	The Secret of the Black Oak	黑橡木密战	26345
+western-war-whisper-of-war	-	The Secret of the Red Oak	红橡木密战	26346
+western-war-inspire	-	War of the White Oak	白橡木旗帜之争	26347
+western-war-inspire	-	War of the Black Oak	黑橡木旗帜之争	26348
+western-war-inspire	-	War of the Red Oak	红橡木旗帜之争	26349
+western-city-places	-	Willowvale	垂柳谷	26350
+western-kingdom-countries	-	Kingdom of Willowvale	垂柳谷王国	26351
+western-culture	-	Willowvale Tradition	垂柳谷传统	26352
+western-language	-	Willowvale Tongue	垂柳谷语	26353
+western-clan	-	Willowvale Clan	垂柳谷氏族	26354
+western-clan-human	-	Clan of Willowvale	垂柳谷氏族	26355
+western-army	-	Willowvale Guard	垂柳谷近卫军	26356
+western-alliance	-	Willowvale League	垂柳谷同盟	26357
+western-world	-	Willowvale	垂柳谷	26358
+western-subspecies	-	Willowvale Kin	垂柳谷支系	26359
+western-book	-	Tales of Willowvale	垂柳谷传说	26360
+western-war	-	Battle of Willowvale	垂柳谷之战	26361
+western-war-normal	-	Siege of Willowvale	垂柳谷围城战	26362
+western-war-rebellion	-	Willowvale Revolt	垂柳谷起义	26363
+western-book-love-story	-	Letters from Willowvale	垂柳谷来信	26364
+western-book-bad-story	-	The Ghost of Willowvale	垂柳谷幽灵	26365
+western-book-history	-	Chronicles of Willowvale	垂柳谷编年史	26366
+western-city-places	-	Willowwood	垂柳林	26367
+western-kingdom-countries	-	Kingdom of Willowwood	垂柳林王国	26368
+western-culture	-	Willowwood Tradition	垂柳林传统	26369
+western-language	-	Willowwood Tongue	垂柳林语	26370
+western-clan	-	Willowwood Clan	垂柳林氏族	26371
+western-clan-human	-	Clan of Willowwood	垂柳林氏族	26372
+western-army	-	Willowwood Guard	垂柳林近卫军	26373
+western-alliance	-	Willowwood League	垂柳林同盟	26374
+western-world	-	Willowwood	垂柳林	26375
+western-subspecies	-	Willowwood Kin	垂柳林支系	26376
+western-book	-	Tales of Willowwood	垂柳林传说	26377
+western-war	-	Battle of Willowwood	垂柳林之战	26378
+western-war-normal	-	Siege of Willowwood	垂柳林围城战	26379
+western-war-rebellion	-	Willowwood Revolt	垂柳林起义	26380
+western-book-love-story	-	Letters from Willowwood	垂柳林来信	26381
+western-book-bad-story	-	The Ghost of Willowwood	垂柳林幽灵	26382
+western-book-history	-	Chronicles of Willowwood	垂柳林编年史	26383
+western-city-places	-	Willowbrook	垂柳溪	26384
+western-kingdom-countries	-	Kingdom of Willowbrook	垂柳溪王国	26385
+western-culture	-	Willowbrook Tradition	垂柳溪传统	26386
+western-language	-	Willowbrook Tongue	垂柳溪语	26387
+western-clan	-	Willowbrook Clan	垂柳溪氏族	26388
+western-clan-human	-	Clan of Willowbrook	垂柳溪氏族	26389
+western-army	-	Willowbrook Guard	垂柳溪近卫军	26390
+western-alliance	-	Willowbrook League	垂柳溪同盟	26391
+western-world	-	Willowbrook	垂柳溪	26392
+western-subspecies	-	Willowbrook Kin	垂柳溪支系	26393
+western-book	-	Tales of Willowbrook	垂柳溪传说	26394
+western-war	-	Battle of Willowbrook	垂柳溪之战	26395
+western-war-normal	-	Siege of Willowbrook	垂柳溪围城战	26396
+western-war-rebellion	-	Willowbrook Revolt	垂柳溪起义	26397
+western-book-love-story	-	Letters from Willowbrook	垂柳溪来信	26398
+western-book-bad-story	-	The Ghost of Willowbrook	垂柳溪幽灵	26399
+western-book-history	-	Chronicles of Willowbrook	垂柳溪编年史	26400
+western-city-places	-	Willowford	垂柳渡	26401
+western-kingdom-countries	-	Kingdom of Willowford	垂柳渡王国	26402
+western-culture	-	Willowford Tradition	垂柳渡传统	26403
+western-language	-	Willowford Tongue	垂柳渡语	26404
+western-clan	-	Willowford Clan	垂柳渡氏族	26405
+western-clan-human	-	Clan of Willowford	垂柳渡氏族	26406
+western-army	-	Willowford Guard	垂柳渡近卫军	26407
+western-alliance	-	Willowford League	垂柳渡同盟	26408
+western-world	-	Willowford	垂柳渡	26409
+western-subspecies	-	Willowford Kin	垂柳渡支系	26410
+western-book	-	Tales of Willowford	垂柳渡传说	26411
+western-war	-	Battle of Willowford	垂柳渡之战	26412
+western-war-normal	-	Siege of Willowford	垂柳渡围城战	26413
+western-war-rebellion	-	Willowford Revolt	垂柳渡起义	26414
+western-book-love-story	-	Letters from Willowford	垂柳渡来信	26415
+western-book-bad-story	-	The Ghost of Willowford	垂柳渡幽灵	26416
+western-book-history	-	Chronicles of Willowford	垂柳渡编年史	26417
+western-city-places	-	Willowfield	垂柳原	26418
+western-kingdom-countries	-	Kingdom of Willowfield	垂柳原王国	26419
+western-culture	-	Willowfield Tradition	垂柳原传统	26420
+western-language	-	Willowfield Tongue	垂柳原语	26421
+western-clan	-	Willowfield Clan	垂柳原氏族	26422
+western-clan-human	-	Clan of Willowfield	垂柳原氏族	26423
+western-army	-	Willowfield Guard	垂柳原近卫军	26424
+western-alliance	-	Willowfield League	垂柳原同盟	26425
+western-world	-	Willowfield	垂柳原	26426
+western-subspecies	-	Willowfield Kin	垂柳原支系	26427
+western-book	-	Tales of Willowfield	垂柳原传说	26428
+western-war	-	Battle of Willowfield	垂柳原之战	26429
+western-war-normal	-	Siege of Willowfield	垂柳原围城战	26430
+western-war-rebellion	-	Willowfield Revolt	垂柳原起义	26431
+western-book-love-story	-	Letters from Willowfield	垂柳原来信	26432
+western-book-bad-story	-	The Ghost of Willowfield	垂柳原幽灵	26433
+western-book-history	-	Chronicles of Willowfield	垂柳原编年史	26434
+western-city-places	-	Willowbridge	垂柳桥	26435
+western-kingdom-countries	-	Kingdom of Willowbridge	垂柳桥王国	26436
+western-culture	-	Willowbridge Tradition	垂柳桥传统	26437
+western-language	-	Willowbridge Tongue	垂柳桥语	26438
+western-clan	-	Willowbridge Clan	垂柳桥氏族	26439
+western-clan-human	-	Clan of Willowbridge	垂柳桥氏族	26440
+western-army	-	Willowbridge Guard	垂柳桥近卫军	26441
+western-alliance	-	Willowbridge League	垂柳桥同盟	26442
+western-world	-	Willowbridge	垂柳桥	26443
+western-subspecies	-	Willowbridge Kin	垂柳桥支系	26444
+western-book	-	Tales of Willowbridge	垂柳桥传说	26445
+western-war	-	Battle of Willowbridge	垂柳桥之战	26446
+western-war-normal	-	Siege of Willowbridge	垂柳桥围城战	26447
+western-war-rebellion	-	Willowbridge Revolt	垂柳桥起义	26448
+western-book-love-story	-	Letters from Willowbridge	垂柳桥来信	26449
+western-book-bad-story	-	The Ghost of Willowbridge	垂柳桥幽灵	26450
+western-book-history	-	Chronicles of Willowbridge	垂柳桥编年史	26451
+western-item	-	Willowguard	垂柳卫士	26452
+western-item	-	Willowsong	垂柳之歌	26453
+western-item	-	Willowheart	垂柳之心	26454
+western-item	-	Willowbane	垂柳之灾	26455
+western-item	-	Willowblade	垂柳之刃	26456
+western-religion	-	Order of the Willow	垂柳教团	26457
+western-religion	-	Temple of the Willow	垂柳神殿	26458
+western-religion	-	Faith of the Willow	垂柳信仰	26459
+western-player	-	Willow Keeper	垂柳守护者	26460
+western-player	-	Willow Seeker	垂柳探寻者	26461
+western-player	-	Willow Bearer	垂柳使者	26462
+western-war-spite	-	Vengeance of the White Willow	白垂柳复仇战	26463
+western-war-spite	-	Vengeance of the Black Willow	黑垂柳复仇战	26464
+western-war-spite	-	Vengeance of the Red Willow	红垂柳复仇战	26465
+western-war-whisper-of-war	-	The Secret of the White Willow	白垂柳密战	26466
+western-war-whisper-of-war	-	The Secret of the Black Willow	黑垂柳密战	26467
+western-war-whisper-of-war	-	The Secret of the Red Willow	红垂柳密战	26468
+western-war-inspire	-	War of the White Willow	白垂柳旗帜之争	26469
+western-war-inspire	-	War of the Black Willow	黑垂柳旗帜之争	26470
+western-war-inspire	-	War of the Red Willow	红垂柳旗帜之争	26471
+western-city-places	-	Pinevale	松木谷	26472
+western-kingdom-countries	-	Kingdom of Pinevale	松木谷王国	26473
+western-culture	-	Pinevale Tradition	松木谷传统	26474
+western-language	-	Pinevale Tongue	松木谷语	26475
+western-clan	-	Pinevale Clan	松木谷氏族	26476
+western-clan-human	-	Clan of Pinevale	松木谷氏族	26477
+western-army	-	Pinevale Guard	松木谷近卫军	26478
+western-alliance	-	Pinevale League	松木谷同盟	26479
+western-world	-	Pinevale	松木谷	26480
+western-subspecies	-	Pinevale Kin	松木谷支系	26481
+western-book	-	Tales of Pinevale	松木谷传说	26482
+western-war	-	Battle of Pinevale	松木谷之战	26483
+western-war-normal	-	Siege of Pinevale	松木谷围城战	26484
+western-war-rebellion	-	Pinevale Revolt	松木谷起义	26485
+western-book-love-story	-	Letters from Pinevale	松木谷来信	26486
+western-book-bad-story	-	The Ghost of Pinevale	松木谷幽灵	26487
+western-book-history	-	Chronicles of Pinevale	松木谷编年史	26488
+western-city-places	-	Pinewatch	松木哨	26489
+western-kingdom-countries	-	Kingdom of Pinewatch	松木哨王国	26490
+western-culture	-	Pinewatch Tradition	松木哨传统	26491
+western-language	-	Pinewatch Tongue	松木哨语	26492
+western-clan	-	Pinewatch Clan	松木哨氏族	26493
+western-clan-human	-	Clan of Pinewatch	松木哨氏族	26494
+western-army	-	Pinewatch Guard	松木哨近卫军	26495
+western-alliance	-	Pinewatch League	松木哨同盟	26496
+western-world	-	Pinewatch	松木哨	26497
+western-subspecies	-	Pinewatch Kin	松木哨支系	26498
+western-book	-	Tales of Pinewatch	松木哨传说	26499
+western-war	-	Battle of Pinewatch	松木哨之战	26500
+western-war-normal	-	Siege of Pinewatch	松木哨围城战	26501
+western-war-rebellion	-	Pinewatch Revolt	松木哨起义	26502
+western-book-love-story	-	Letters from Pinewatch	松木哨来信	26503
+western-book-bad-story	-	The Ghost of Pinewatch	松木哨幽灵	26504
+western-book-history	-	Chronicles of Pinewatch	松木哨编年史	26505
+western-city-places	-	Pineland	松木领	26506
+western-kingdom-countries	-	Kingdom of Pineland	松木领王国	26507
+western-culture	-	Pineland Tradition	松木领传统	26508
+western-language	-	Pineland Tongue	松木领语	26509
+western-clan	-	Pineland Clan	松木领氏族	26510
+western-clan-human	-	Clan of Pineland	松木领氏族	26511
+western-army	-	Pineland Guard	松木领近卫军	26512
+western-alliance	-	Pineland League	松木领同盟	26513
+western-world	-	Pineland	松木领	26514
+western-subspecies	-	Pineland Kin	松木领支系	26515
+western-book	-	Tales of Pineland	松木领传说	26516
+western-war	-	Battle of Pineland	松木领之战	26517
+western-war-normal	-	Siege of Pineland	松木领围城战	26518
+western-war-rebellion	-	Pineland Revolt	松木领起义	26519
+western-book-love-story	-	Letters from Pineland	松木领来信	26520
+western-book-bad-story	-	The Ghost of Pineland	松木领幽灵	26521
+western-book-history	-	Chronicles of Pineland	松木领编年史	26522
+western-city-places	-	Pinegate	松木门	26523
+western-kingdom-countries	-	Kingdom of Pinegate	松木门王国	26524
+western-culture	-	Pinegate Tradition	松木门传统	26525
+western-language	-	Pinegate Tongue	松木门语	26526
+western-clan	-	Pinegate Clan	松木门氏族	26527
+western-clan-human	-	Clan of Pinegate	松木门氏族	26528
+western-army	-	Pinegate Guard	松木门近卫军	26529
+western-alliance	-	Pinegate League	松木门同盟	26530
+western-world	-	Pinegate	松木门	26531
+western-subspecies	-	Pinegate Kin	松木门支系	26532
+western-book	-	Tales of Pinegate	松木门传说	26533
+western-war	-	Battle of Pinegate	松木门之战	26534
+western-war-normal	-	Siege of Pinegate	松木门围城战	26535
+western-war-rebellion	-	Pinegate Revolt	松木门起义	26536
+western-book-love-story	-	Letters from Pinegate	松木门来信	26537
+western-book-bad-story	-	The Ghost of Pinegate	松木门幽灵	26538
+western-book-history	-	Chronicles of Pinegate	松木门编年史	26539
+western-city-places	-	Pinebrook	松木溪	26540
+western-kingdom-countries	-	Kingdom of Pinebrook	松木溪王国	26541
+western-culture	-	Pinebrook Tradition	松木溪传统	26542
+western-language	-	Pinebrook Tongue	松木溪语	26543
+western-clan	-	Pinebrook Clan	松木溪氏族	26544
+western-clan-human	-	Clan of Pinebrook	松木溪氏族	26545
+western-army	-	Pinebrook Guard	松木溪近卫军	26546
+western-alliance	-	Pinebrook League	松木溪同盟	26547
+western-world	-	Pinebrook	松木溪	26548
+western-subspecies	-	Pinebrook Kin	松木溪支系	26549
+western-book	-	Tales of Pinebrook	松木溪传说	26550
+western-war	-	Battle of Pinebrook	松木溪之战	26551
+western-war-normal	-	Siege of Pinebrook	松木溪围城战	26552
+western-war-rebellion	-	Pinebrook Revolt	松木溪起义	26553
+western-book-love-story	-	Letters from Pinebrook	松木溪来信	26554
+western-book-bad-story	-	The Ghost of Pinebrook	松木溪幽灵	26555
+western-book-history	-	Chronicles of Pinebrook	松木溪编年史	26556
+western-city-places	-	Pinebridge	松木桥	26557
+western-kingdom-countries	-	Kingdom of Pinebridge	松木桥王国	26558
+western-culture	-	Pinebridge Tradition	松木桥传统	26559
+western-language	-	Pinebridge Tongue	松木桥语	26560
+western-clan	-	Pinebridge Clan	松木桥氏族	26561
+western-clan-human	-	Clan of Pinebridge	松木桥氏族	26562
+western-army	-	Pinebridge Guard	松木桥近卫军	26563
+western-alliance	-	Pinebridge League	松木桥同盟	26564
+western-world	-	Pinebridge	松木桥	26565
+western-subspecies	-	Pinebridge Kin	松木桥支系	26566
+western-book	-	Tales of Pinebridge	松木桥传说	26567
+western-war	-	Battle of Pinebridge	松木桥之战	26568
+western-war-normal	-	Siege of Pinebridge	松木桥围城战	26569
+western-war-rebellion	-	Pinebridge Revolt	松木桥起义	26570
+western-book-love-story	-	Letters from Pinebridge	松木桥来信	26571
+western-book-bad-story	-	The Ghost of Pinebridge	松木桥幽灵	26572
+western-book-history	-	Chronicles of Pinebridge	松木桥编年史	26573
+western-item	-	Pineguard	松木卫士	26574
+western-item	-	Pinesong	松木之歌	26575
+western-item	-	Pineheart	松木之心	26576
+western-item	-	Pinebane	松木之灾	26577
+western-item	-	Pineblade	松木之刃	26578
+western-religion	-	Order of the Pine	松木教团	26579
+western-religion	-	Temple of the Pine	松木神殿	26580
+western-religion	-	Faith of the Pine	松木信仰	26581
+western-player	-	Pine Keeper	松木守护者	26582
+western-player	-	Pine Seeker	松木探寻者	26583
+western-player	-	Pine Bearer	松木使者	26584
+western-war-spite	-	Vengeance of the White Pine	白松木复仇战	26585
+western-war-spite	-	Vengeance of the Black Pine	黑松木复仇战	26586
+western-war-spite	-	Vengeance of the Red Pine	红松木复仇战	26587
+western-war-whisper-of-war	-	The Secret of the White Pine	白松木密战	26588
+western-war-whisper-of-war	-	The Secret of the Black Pine	黑松木密战	26589
+western-war-whisper-of-war	-	The Secret of the Red Pine	红松木密战	26590
+western-war-inspire	-	War of the White Pine	白松木旗帜之争	26591
+western-war-inspire	-	War of the Black Pine	黑松木旗帜之争	26592
+western-war-inspire	-	War of the Red Pine	红松木旗帜之争	26593
+western-city-places	-	Ravenland	渡鸦领	26594
+western-kingdom-countries	-	Kingdom of Ravenland	渡鸦领王国	26595
+western-culture	-	Ravenland Tradition	渡鸦领传统	26596
+western-language	-	Ravenland Tongue	渡鸦领语	26597
+western-clan	-	Ravenland Clan	渡鸦领氏族	26598
+western-clan-human	-	Clan of Ravenland	渡鸦领氏族	26599
+western-army	-	Ravenland Guard	渡鸦领近卫军	26600
+western-alliance	-	Ravenland League	渡鸦领同盟	26601
+western-world	-	Ravenland	渡鸦领	26602
+western-subspecies	-	Ravenland Kin	渡鸦领支系	26603
+western-book	-	Tales of Ravenland	渡鸦领传说	26604
+western-war	-	Battle of Ravenland	渡鸦领之战	26605
+western-war-normal	-	Siege of Ravenland	渡鸦领围城战	26606
+western-war-rebellion	-	Ravenland Revolt	渡鸦领起义	26607
+western-book-love-story	-	Letters from Ravenland	渡鸦领来信	26608
+western-book-bad-story	-	The Ghost of Ravenland	渡鸦领幽灵	26609
+western-book-history	-	Chronicles of Ravenland	渡鸦领编年史	26610
+western-city-places	-	Ravenwood	渡鸦林	26611
+western-kingdom-countries	-	Kingdom of Ravenwood	渡鸦林王国	26612
+western-culture	-	Ravenwood Tradition	渡鸦林传统	26613
+western-language	-	Ravenwood Tongue	渡鸦林语	26614
+western-clan	-	Ravenwood Clan	渡鸦林氏族	26615
+western-clan-human	-	Clan of Ravenwood	渡鸦林氏族	26616
+western-army	-	Ravenwood Guard	渡鸦林近卫军	26617
+western-alliance	-	Ravenwood League	渡鸦林同盟	26618
+western-world	-	Ravenwood	渡鸦林	26619
+western-subspecies	-	Ravenwood Kin	渡鸦林支系	26620
+western-book	-	Tales of Ravenwood	渡鸦林传说	26621
+western-war	-	Battle of Ravenwood	渡鸦林之战	26622
+western-war-normal	-	Siege of Ravenwood	渡鸦林围城战	26623
+western-war-rebellion	-	Ravenwood Revolt	渡鸦林起义	26624
+western-book-love-story	-	Letters from Ravenwood	渡鸦林来信	26625
+western-book-bad-story	-	The Ghost of Ravenwood	渡鸦林幽灵	26626
+western-book-history	-	Chronicles of Ravenwood	渡鸦林编年史	26627
+western-city-places	-	Ravengate	渡鸦门	26628
+western-kingdom-countries	-	Kingdom of Ravengate	渡鸦门王国	26629
+western-culture	-	Ravengate Tradition	渡鸦门传统	26630
+western-language	-	Ravengate Tongue	渡鸦门语	26631
+western-clan	-	Ravengate Clan	渡鸦门氏族	26632
+western-clan-human	-	Clan of Ravengate	渡鸦门氏族	26633
+western-army	-	Ravengate Guard	渡鸦门近卫军	26634
+western-alliance	-	Ravengate League	渡鸦门同盟	26635
+western-world	-	Ravengate	渡鸦门	26636
+western-subspecies	-	Ravengate Kin	渡鸦门支系	26637
+western-book	-	Tales of Ravengate	渡鸦门传说	26638
+western-war	-	Battle of Ravengate	渡鸦门之战	26639
+western-war-normal	-	Siege of Ravengate	渡鸦门围城战	26640
+western-war-rebellion	-	Ravengate Revolt	渡鸦门起义	26641
+western-book-love-story	-	Letters from Ravengate	渡鸦门来信	26642
+western-book-bad-story	-	The Ghost of Ravengate	渡鸦门幽灵	26643
+western-book-history	-	Chronicles of Ravengate	渡鸦门编年史	26644
+western-kingdom-countries	-	Kingdom of Ravenhaven	渡鸦港王国	26645
+western-culture	-	Ravenhaven Tradition	渡鸦港传统	26646
+western-language	-	Ravenhaven Tongue	渡鸦港语	26647
+western-clan	-	Ravenhaven Clan	渡鸦港氏族	26648
+western-clan-human	-	Clan of Ravenhaven	渡鸦港氏族	26649
+western-army	-	Ravenhaven Guard	渡鸦港近卫军	26650
+western-alliance	-	Ravenhaven League	渡鸦港同盟	26651
+western-world	-	Ravenhaven	渡鸦港	26652
+western-subspecies	-	Ravenhaven Kin	渡鸦港支系	26653
+western-book	-	Tales of Ravenhaven	渡鸦港传说	26654
+western-war	-	Battle of Ravenhaven	渡鸦港之战	26655
+western-war-normal	-	Siege of Ravenhaven	渡鸦港围城战	26656
+western-war-rebellion	-	Ravenhaven Revolt	渡鸦港起义	26657
+western-book-love-story	-	Letters from Ravenhaven	渡鸦港来信	26658
+western-book-bad-story	-	The Ghost of Ravenhaven	渡鸦港幽灵	26659
+western-book-history	-	Chronicles of Ravenhaven	渡鸦港编年史	26660
+western-city-places	-	Ravenmere	渡鸦湖	26661
+western-kingdom-countries	-	Kingdom of Ravenmere	渡鸦湖王国	26662
+western-culture	-	Ravenmere Tradition	渡鸦湖传统	26663
+western-language	-	Ravenmere Tongue	渡鸦湖语	26664
+western-clan	-	Ravenmere Clan	渡鸦湖氏族	26665
+western-clan-human	-	Clan of Ravenmere	渡鸦湖氏族	26666
+western-army	-	Ravenmere Guard	渡鸦湖近卫军	26667
+western-alliance	-	Ravenmere League	渡鸦湖同盟	26668
+western-world	-	Ravenmere	渡鸦湖	26669
+western-subspecies	-	Ravenmere Kin	渡鸦湖支系	26670
+western-book	-	Tales of Ravenmere	渡鸦湖传说	26671
+western-war	-	Battle of Ravenmere	渡鸦湖之战	26672
+western-war-normal	-	Siege of Ravenmere	渡鸦湖围城战	26673
+western-war-rebellion	-	Ravenmere Revolt	渡鸦湖起义	26674
+western-book-love-story	-	Letters from Ravenmere	渡鸦湖来信	26675
+western-book-bad-story	-	The Ghost of Ravenmere	渡鸦湖幽灵	26676
+western-book-history	-	Chronicles of Ravenmere	渡鸦湖编年史	26677
+western-item	-	Ravenguard	渡鸦卫士	26678
+western-item	-	Ravensong	渡鸦之歌	26679
+western-item	-	Ravenheart	渡鸦之心	26680
+western-item	-	Ravenbane	渡鸦之灾	26681
+western-item	-	Ravenblade	渡鸦之刃	26682
+western-religion	-	Order of the Raven	渡鸦教团	26683
+western-religion	-	Temple of the Raven	渡鸦神殿	26684
+western-religion	-	Faith of the Raven	渡鸦信仰	26685
+western-player	-	Raven Keeper	渡鸦守护者	26686
+western-player	-	Raven Seeker	渡鸦探寻者	26687
+western-player	-	Raven Bearer	渡鸦使者	26688
+western-war-spite	-	Vengeance of the White Raven	白渡鸦复仇战	26689
+western-war-spite	-	Vengeance of the Black Raven	黑渡鸦复仇战	26690
+western-war-spite	-	Vengeance of the Red Raven	红渡鸦复仇战	26691
+western-war-whisper-of-war	-	The Secret of the White Raven	白渡鸦密战	26692
+western-war-whisper-of-war	-	The Secret of the Black Raven	黑渡鸦密战	26693
+western-war-whisper-of-war	-	The Secret of the Red Raven	红渡鸦密战	26694
+western-war-inspire	-	War of the White Raven	白渡鸦旗帜之争	26695
+western-war-inspire	-	War of the Black Raven	黑渡鸦旗帜之争	26696
+western-war-inspire	-	War of the Red Raven	红渡鸦旗帜之争	26697
+western-city-places	-	Stagbrook	雄鹿溪	26698
+western-kingdom-countries	-	Kingdom of Stagbrook	雄鹿溪王国	26699
+western-culture	-	Stagbrook Tradition	雄鹿溪传统	26700
+western-language	-	Stagbrook Tongue	雄鹿溪语	26701
+western-clan	-	Stagbrook Clan	雄鹿溪氏族	26702
+western-clan-human	-	Clan of Stagbrook	雄鹿溪氏族	26703
+western-army	-	Stagbrook Guard	雄鹿溪近卫军	26704
+western-alliance	-	Stagbrook League	雄鹿溪同盟	26705
+western-world	-	Stagbrook	雄鹿溪	26706
+western-subspecies	-	Stagbrook Kin	雄鹿溪支系	26707
+western-book	-	Tales of Stagbrook	雄鹿溪传说	26708
+western-war	-	Battle of Stagbrook	雄鹿溪之战	26709
+western-war-normal	-	Siege of Stagbrook	雄鹿溪围城战	26710
+western-war-rebellion	-	Stagbrook Revolt	雄鹿溪起义	26711
+western-book-history	-	Chronicles of Stagbrook	雄鹿溪编年史	26712
+western-city-places	-	Staggate	雄鹿门	26713
+western-kingdom-countries	-	Kingdom of Staggate	雄鹿门王国	26714
+western-culture	-	Staggate Tradition	雄鹿门传统	26715
+western-language	-	Staggate Tongue	雄鹿门语	26716
+western-clan	-	Staggate Clan	雄鹿门氏族	26717
+western-clan-human	-	Clan of Staggate	雄鹿门氏族	26718
+western-army	-	Staggate Guard	雄鹿门近卫军	26719
+western-alliance	-	Staggate League	雄鹿门同盟	26720
+western-world	-	Staggate	雄鹿门	26721
+western-subspecies	-	Staggate Kin	雄鹿门支系	26722
+western-book	-	Tales of Staggate	雄鹿门传说	26723
+western-war	-	Battle of Staggate	雄鹿门之战	26724
+western-war-normal	-	Siege of Staggate	雄鹿门围城战	26725
+western-war-rebellion	-	Staggate Revolt	雄鹿门起义	26726
+western-book-history	-	Chronicles of Staggate	雄鹿门编年史	26727
+western-city-places	-	Stagwood	雄鹿林	26728
+western-kingdom-countries	-	Kingdom of Stagwood	雄鹿林王国	26729
+western-culture	-	Stagwood Tradition	雄鹿林传统	26730
+western-language	-	Stagwood Tongue	雄鹿林语	26731
+western-clan	-	Stagwood Clan	雄鹿林氏族	26732
+western-clan-human	-	Clan of Stagwood	雄鹿林氏族	26733
+western-army	-	Stagwood Guard	雄鹿林近卫军	26734
+western-alliance	-	Stagwood League	雄鹿林同盟	26735
+western-world	-	Stagwood	雄鹿林	26736
+western-subspecies	-	Stagwood Kin	雄鹿林支系	26737
+western-book	-	Tales of Stagwood	雄鹿林传说	26738
+western-war	-	Battle of Stagwood	雄鹿林之战	26739
+western-war-normal	-	Siege of Stagwood	雄鹿林围城战	26740
+western-war-rebellion	-	Stagwood Revolt	雄鹿林起义	26741
+western-book-history	-	Chronicles of Stagwood	雄鹿林编年史	26742
+western-city-places	-	Staghaven	雄鹿港	26743
+western-kingdom-countries	-	Kingdom of Staghaven	雄鹿港王国	26744
+western-culture	-	Staghaven Tradition	雄鹿港传统	26745
+western-language	-	Staghaven Tongue	雄鹿港语	26746
+western-clan	-	Staghaven Clan	雄鹿港氏族	26747
+western-clan-human	-	Clan of Staghaven	雄鹿港氏族	26748
+western-army	-	Staghaven Guard	雄鹿港近卫军	26749
+western-alliance	-	Staghaven League	雄鹿港同盟	26750
+western-world	-	Staghaven	雄鹿港	26751
+western-subspecies	-	Staghaven Kin	雄鹿港支系	26752
+western-book	-	Tales of Staghaven	雄鹿港传说	26753
+western-war	-	Battle of Staghaven	雄鹿港之战	26754
+western-war-normal	-	Siege of Staghaven	雄鹿港围城战	26755
+western-war-rebellion	-	Staghaven Revolt	雄鹿港起义	26756
+western-book-history	-	Chronicles of Staghaven	雄鹿港编年史	26757
+western-city-places	-	Stagwatch	雄鹿哨	26758
+western-kingdom-countries	-	Kingdom of Stagwatch	雄鹿哨王国	26759
+western-culture	-	Stagwatch Tradition	雄鹿哨传统	26760
+western-language	-	Stagwatch Tongue	雄鹿哨语	26761
+western-clan	-	Stagwatch Clan	雄鹿哨氏族	26762
+western-clan-human	-	Clan of Stagwatch	雄鹿哨氏族	26763
+western-army	-	Stagwatch Guard	雄鹿哨近卫军	26764
+western-alliance	-	Stagwatch League	雄鹿哨同盟	26765
+western-world	-	Stagwatch	雄鹿哨	26766
+western-subspecies	-	Stagwatch Kin	雄鹿哨支系	26767
+western-book	-	Tales of Stagwatch	雄鹿哨传说	26768
+western-war	-	Battle of Stagwatch	雄鹿哨之战	26769
+western-war-normal	-	Siege of Stagwatch	雄鹿哨围城战	26770
+western-war-rebellion	-	Stagwatch Revolt	雄鹿哨起义	26771
+western-book-history	-	Chronicles of Stagwatch	雄鹿哨编年史	26772
+western-city-places	-	Stagland	雄鹿领	26773
+western-kingdom-countries	-	Kingdom of Stagland	雄鹿领王国	26774
+western-culture	-	Stagland Tradition	雄鹿领传统	26775
+western-language	-	Stagland Tongue	雄鹿领语	26776
+western-clan	-	Stagland Clan	雄鹿领氏族	26777
+western-clan-human	-	Clan of Stagland	雄鹿领氏族	26778
+western-army	-	Stagland Guard	雄鹿领近卫军	26779
+western-alliance	-	Stagland League	雄鹿领同盟	26780
+western-world	-	Stagland	雄鹿领	26781
+western-subspecies	-	Stagland Kin	雄鹿领支系	26782
+western-book	-	Tales of Stagland	雄鹿领传说	26783
+western-war	-	Battle of Stagland	雄鹿领之战	26784
+western-war-normal	-	Siege of Stagland	雄鹿领围城战	26785
+western-war-rebellion	-	Stagland Revolt	雄鹿领起义	26786
+western-book-history	-	Chronicles of Stagland	雄鹿领编年史	26787
+western-item	-	Stagguard	雄鹿卫士	26788
+western-item	-	Stagsong	雄鹿之歌	26789
+western-item	-	Stagheart	雄鹿之心	26790
+western-item	-	Stagbane	雄鹿之灾	26791
+western-item	-	Stagblade	雄鹿之刃	26792
+western-religion	-	Order of the Stag	雄鹿教团	26793
+western-religion	-	Temple of the Stag	雄鹿神殿	26794
+western-religion	-	Faith of the Stag	雄鹿信仰	26795
+western-player	-	Stag Keeper	雄鹿守护者	26796
+western-player	-	Stag Seeker	雄鹿探寻者	26797
+western-player	-	Stag Bearer	雄鹿使者	26798
+western-war-spite	-	Vengeance of the White Stag	白雄鹿复仇战	26799
+western-war-spite	-	Vengeance of the Black Stag	黑雄鹿复仇战	26800
+western-war-spite	-	Vengeance of the Red Stag	红雄鹿复仇战	26801
+western-war-whisper-of-war	-	The Secret of the White Stag	白雄鹿密战	26802
+western-war-whisper-of-war	-	The Secret of the Black Stag	黑雄鹿密战	26803
+western-war-whisper-of-war	-	The Secret of the Red Stag	红雄鹿密战	26804
+western-war-inspire	-	War of the White Stag	白雄鹿旗帜之争	26805
+western-war-inspire	-	War of the Black Stag	黑雄鹿旗帜之争	26806
+western-war-inspire	-	War of the Red Stag	红雄鹿旗帜之争	26807
+western-city-places	-	Bearshire	棕熊郡	26808
+western-kingdom-countries	-	Kingdom of Bearshire	棕熊郡王国	26809
+western-culture	-	Bearshire Tradition	棕熊郡传统	26810
+western-language	-	Bearshire Tongue	棕熊郡语	26811
+western-clan	-	Bearshire Clan	棕熊郡氏族	26812
+western-clan-human	-	Clan of Bearshire	棕熊郡氏族	26813
+western-army	-	Bearshire Guard	棕熊郡近卫军	26814
+western-alliance	-	Bearshire League	棕熊郡同盟	26815
+western-world	-	Bearshire	棕熊郡	26816
+western-subspecies	-	Bearshire Kin	棕熊郡支系	26817
+western-book	-	Tales of Bearshire	棕熊郡传说	26818
+western-war	-	Battle of Bearshire	棕熊郡之战	26819
+western-war-normal	-	Siege of Bearshire	棕熊郡围城战	26820
+western-war-rebellion	-	Bearshire Revolt	棕熊郡起义	26821
+western-book-history	-	Chronicles of Bearshire	棕熊郡编年史	26822
+western-city-places	-	Bearwood	棕熊林	26823
+western-kingdom-countries	-	Kingdom of Bearwood	棕熊林王国	26824
+western-culture	-	Bearwood Tradition	棕熊林传统	26825
+western-language	-	Bearwood Tongue	棕熊林语	26826
+western-clan	-	Bearwood Clan	棕熊林氏族	26827
+western-clan-human	-	Clan of Bearwood	棕熊林氏族	26828
+western-army	-	Bearwood Guard	棕熊林近卫军	26829
+western-alliance	-	Bearwood League	棕熊林同盟	26830
+western-world	-	Bearwood	棕熊林	26831
+western-subspecies	-	Bearwood Kin	棕熊林支系	26832
+western-book	-	Tales of Bearwood	棕熊林传说	26833
+western-war	-	Battle of Bearwood	棕熊林之战	26834
+western-war-normal	-	Siege of Bearwood	棕熊林围城战	26835
+western-war-rebellion	-	Bearwood Revolt	棕熊林起义	26836
+western-book-history	-	Chronicles of Bearwood	棕熊林编年史	26837
+western-city-places	-	Bearford	棕熊渡	26838
+western-kingdom-countries	-	Kingdom of Bearford	棕熊渡王国	26839
+western-culture	-	Bearford Tradition	棕熊渡传统	26840
+western-language	-	Bearford Tongue	棕熊渡语	26841
+western-clan	-	Bearford Clan	棕熊渡氏族	26842
+western-clan-human	-	Clan of Bearford	棕熊渡氏族	26843
+western-army	-	Bearford Guard	棕熊渡近卫军	26844
+western-alliance	-	Bearford League	棕熊渡同盟	26845
+western-world	-	Bearford	棕熊渡	26846
+western-subspecies	-	Bearford Kin	棕熊渡支系	26847
+western-book	-	Tales of Bearford	棕熊渡传说	26848
+western-war	-	Battle of Bearford	棕熊渡之战	26849
+western-war-normal	-	Siege of Bearford	棕熊渡围城战	26850
+western-war-rebellion	-	Bearford Revolt	棕熊渡起义	26851
+western-book-history	-	Chronicles of Bearford	棕熊渡编年史	26852
+western-city-places	-	Bearfield	棕熊原	26853
+western-kingdom-countries	-	Kingdom of Bearfield	棕熊原王国	26854
+western-culture	-	Bearfield Tradition	棕熊原传统	26855
+western-language	-	Bearfield Tongue	棕熊原语	26856
+western-clan	-	Bearfield Clan	棕熊原氏族	26857
+western-clan-human	-	Clan of Bearfield	棕熊原氏族	26858
+western-army	-	Bearfield Guard	棕熊原近卫军	26859
+western-alliance	-	Bearfield League	棕熊原同盟	26860
+western-world	-	Bearfield	棕熊原	26861
+western-subspecies	-	Bearfield Kin	棕熊原支系	26862
+western-book	-	Tales of Bearfield	棕熊原传说	26863
+western-war	-	Battle of Bearfield	棕熊原之战	26864
+western-war-normal	-	Siege of Bearfield	棕熊原围城战	26865
+western-war-rebellion	-	Bearfield Revolt	棕熊原起义	26866
+western-book-history	-	Chronicles of Bearfield	棕熊原编年史	26867
+western-city-places	-	Bearbrook	棕熊溪	26868
+western-kingdom-countries	-	Kingdom of Bearbrook	棕熊溪王国	26869
+western-culture	-	Bearbrook Tradition	棕熊溪传统	26870
+western-language	-	Bearbrook Tongue	棕熊溪语	26871
+western-clan	-	Bearbrook Clan	棕熊溪氏族	26872
+western-clan-human	-	Clan of Bearbrook	棕熊溪氏族	26873
+western-army	-	Bearbrook Guard	棕熊溪近卫军	26874
+western-alliance	-	Bearbrook League	棕熊溪同盟	26875
+western-world	-	Bearbrook	棕熊溪	26876
+western-subspecies	-	Bearbrook Kin	棕熊溪支系	26877
+western-book	-	Tales of Bearbrook	棕熊溪传说	26878
+western-war	-	Battle of Bearbrook	棕熊溪之战	26879
+western-war-normal	-	Siege of Bearbrook	棕熊溪围城战	26880
+western-war-rebellion	-	Bearbrook Revolt	棕熊溪起义	26881
+western-city-places	-	Bearbridge	棕熊桥	26882
+western-kingdom-countries	-	Kingdom of Bearbridge	棕熊桥王国	26883
+western-culture	-	Bearbridge Tradition	棕熊桥传统	26884
+western-language	-	Bearbridge Tongue	棕熊桥语	26885
+western-clan	-	Bearbridge Clan	棕熊桥氏族	26886
+western-clan-human	-	Clan of Bearbridge	棕熊桥氏族	26887
+western-army	-	Bearbridge Guard	棕熊桥近卫军	26888
+western-alliance	-	Bearbridge League	棕熊桥同盟	26889
+western-world	-	Bearbridge	棕熊桥	26890
+western-subspecies	-	Bearbridge Kin	棕熊桥支系	26891
+western-book	-	Tales of Bearbridge	棕熊桥传说	26892
+western-war	-	Battle of Bearbridge	棕熊桥之战	26893
+western-war-normal	-	Siege of Bearbridge	棕熊桥围城战	26894
+western-war-rebellion	-	Bearbridge Revolt	棕熊桥起义	26895
+western-item	-	Bearguard	棕熊卫士	26896
+western-item	-	Bearsong	棕熊之歌	26897
+western-item	-	Bearheart	棕熊之心	26898
+western-item	-	Bearbane	棕熊之灾	26899
+western-item	-	Bearblade	棕熊之刃	26900
+western-religion	-	Order of the Bear	棕熊教团	26901
+western-religion	-	Temple of the Bear	棕熊神殿	26902
+western-religion	-	Faith of the Bear	棕熊信仰	26903
+western-player	-	Bear Keeper	棕熊守护者	26904
+western-player	-	Bear Seeker	棕熊探寻者	26905
+western-player	-	Bear Bearer	棕熊使者	26906
+western-city-places	-	Wolfshire	灰狼郡	26907
+western-kingdom-countries	-	Kingdom of Wolfshire	灰狼郡王国	26908
+western-culture	-	Wolfshire Tradition	灰狼郡传统	26909
+western-language	-	Wolfshire Tongue	灰狼郡语	26910
+western-clan	-	Wolfshire Clan	灰狼郡氏族	26911
+western-clan-human	-	Clan of Wolfshire	灰狼郡氏族	26912
+western-army	-	Wolfshire Guard	灰狼郡近卫军	26913
+western-alliance	-	Wolfshire League	灰狼郡同盟	26914
+western-world	-	Wolfshire	灰狼郡	26915
+western-subspecies	-	Wolfshire Kin	灰狼郡支系	26916
+western-book	-	Tales of Wolfshire	灰狼郡传说	26917
+western-war	-	Battle of Wolfshire	灰狼郡之战	26918
+western-war-normal	-	Siege of Wolfshire	灰狼郡围城战	26919
+western-war-rebellion	-	Wolfshire Revolt	灰狼郡起义	26920
+western-city-places	-	Wolfgate	灰狼门	26921
+western-kingdom-countries	-	Kingdom of Wolfgate	灰狼门王国	26922
+western-culture	-	Wolfgate Tradition	灰狼门传统	26923
+western-language	-	Wolfgate Tongue	灰狼门语	26924
+western-clan	-	Wolfgate Clan	灰狼门氏族	26925
+western-clan-human	-	Clan of Wolfgate	灰狼门氏族	26926
+western-army	-	Wolfgate Guard	灰狼门近卫军	26927
+western-alliance	-	Wolfgate League	灰狼门同盟	26928
+western-world	-	Wolfgate	灰狼门	26929
+western-subspecies	-	Wolfgate Kin	灰狼门支系	26930
+western-book	-	Tales of Wolfgate	灰狼门传说	26931
+western-war	-	Battle of Wolfgate	灰狼门之战	26932
+western-war-normal	-	Siege of Wolfgate	灰狼门围城战	26933
+western-war-rebellion	-	Wolfgate Revolt	灰狼门起义	26934
+western-city-places	-	Wolfford	灰狼渡	26935
+western-kingdom-countries	-	Kingdom of Wolfford	灰狼渡王国	26936
+western-culture	-	Wolfford Tradition	灰狼渡传统	26937
+western-language	-	Wolfford Tongue	灰狼渡语	26938
+western-clan	-	Wolfford Clan	灰狼渡氏族	26939
+western-clan-human	-	Clan of Wolfford	灰狼渡氏族	26940
+western-army	-	Wolfford Guard	灰狼渡近卫军	26941
+western-alliance	-	Wolfford League	灰狼渡同盟	26942
+western-world	-	Wolfford	灰狼渡	26943
+western-subspecies	-	Wolfford Kin	灰狼渡支系	26944
+western-war	-	Battle of Wolfford	灰狼渡之战	26945
+western-war-normal	-	Siege of Wolfford	灰狼渡围城战	26946
+western-war-rebellion	-	Wolfford Revolt	灰狼渡起义	26947
+western-city-places	-	Wolfport	灰狼港湾	26948
+western-kingdom-countries	-	Kingdom of Wolfport	灰狼港湾王国	26949
+western-culture	-	Wolfport Tradition	灰狼港湾传统	26950
+western-language	-	Wolfport Tongue	灰狼港湾语	26951
+western-clan	-	Wolfport Clan	灰狼港湾氏族	26952
+western-clan-human	-	Clan of Wolfport	灰狼港湾氏族	26953
+western-army	-	Wolfport Guard	灰狼港湾近卫军	26954
+western-alliance	-	Wolfport League	灰狼港湾同盟	26955
+western-world	-	Wolfport	灰狼港湾	26956
+western-subspecies	-	Wolfport Kin	灰狼港湾支系	26957
+western-war	-	Battle of Wolfport	灰狼港湾之战	26958
+western-war-normal	-	Siege of Wolfport	灰狼港湾围城战	26959
+western-war-rebellion	-	Wolfport Revolt	灰狼港湾起义	26960
+western-city-places	-	Wolfland	灰狼领	26961
+western-kingdom-countries	-	Kingdom of Wolfland	灰狼领王国	26962
+western-culture	-	Wolfland Tradition	灰狼领传统	26963
+western-language	-	Wolfland Tongue	灰狼领语	26964
+western-clan	-	Wolfland Clan	灰狼领氏族	26965
+western-clan-human	-	Clan of Wolfland	灰狼领氏族	26966
+western-army	-	Wolfland Guard	灰狼领近卫军	26967
+western-alliance	-	Wolfland League	灰狼领同盟	26968
+western-world	-	Wolfland	灰狼领	26969
+western-subspecies	-	Wolfland Kin	灰狼领支系	26970
+western-war	-	Battle of Wolfland	灰狼领之战	26971
+western-war-normal	-	Siege of Wolfland	灰狼领围城战	26972
+western-war-rebellion	-	Wolfland Revolt	灰狼领起义	26973
+western-city-places	-	Wolfwood	灰狼林	26974
+western-kingdom-countries	-	Kingdom of Wolfwood	灰狼林王国	26975
+western-culture	-	Wolfwood Tradition	灰狼林传统	26976
+western-language	-	Wolfwood Tongue	灰狼林语	26977
+western-clan	-	Wolfwood Clan	灰狼林氏族	26978
+western-clan-human	-	Clan of Wolfwood	灰狼林氏族	26979
+western-army	-	Wolfwood Guard	灰狼林近卫军	26980
+western-alliance	-	Wolfwood League	灰狼林同盟	26981
+western-world	-	Wolfwood	灰狼林	26982
+western-subspecies	-	Wolfwood Kin	灰狼林支系	26983
+western-war	-	Battle of Wolfwood	灰狼林之战	26984
+western-war-normal	-	Siege of Wolfwood	灰狼林围城战	26985
+western-war-rebellion	-	Wolfwood Revolt	灰狼林起义	26986
+western-item	-	Wolfguard	灰狼卫士	26987
+western-item	-	Wolfsong	灰狼之歌	26988
+western-item	-	Wolfheart	灰狼之心	26989
+western-item	-	Wolfbane	灰狼之灾	26990
+western-item	-	Wolfblade	灰狼之刃	26991
+western-religion	-	Order of the Wolf	灰狼教团	26992
+western-religion	-	Temple of the Wolf	灰狼神殿	26993
+western-religion	-	Faith of the Wolf	灰狼信仰	26994
+western-player	-	Wolf Keeper	灰狼守护者	26995
+western-player	-	Wolf Seeker	灰狼探寻者	26996
+western-player	-	Wolf Bearer	灰狼使者	26997
+western-city-places	-	Eaglebrook	雄鹰溪	26998
+western-kingdom-countries	-	Kingdom of Eaglebrook	雄鹰溪王国	26999
+western-culture	-	Eaglebrook Tradition	雄鹰溪传统	27000
+western-language	-	Eaglebrook Tongue	雄鹰溪语	27001
+western-clan	-	Eaglebrook Clan	雄鹰溪氏族	27002
+western-clan-human	-	Clan of Eaglebrook	雄鹰溪氏族	27003
+western-army	-	Eaglebrook Guard	雄鹰溪近卫军	27004
+western-alliance	-	Eaglebrook League	雄鹰溪同盟	27005
+western-world	-	Eaglebrook	雄鹰溪	27006
+western-subspecies	-	Eaglebrook Kin	雄鹰溪支系	27007
+western-war	-	Battle of Eaglebrook	雄鹰溪之战	27008
+western-war-normal	-	Siege of Eaglebrook	雄鹰溪围城战	27009
+western-war-rebellion	-	Eaglebrook Revolt	雄鹰溪起义	27010
+western-city-places	-	Eaglehill	雄鹰丘	27011
+western-kingdom-countries	-	Kingdom of Eaglehill	雄鹰丘王国	27012
+western-culture	-	Eaglehill Tradition	雄鹰丘传统	27013
+western-language	-	Eaglehill Tongue	雄鹰丘语	27014
+western-clan	-	Eaglehill Clan	雄鹰丘氏族	27015
+western-clan-human	-	Clan of Eaglehill	雄鹰丘氏族	27016
+western-army	-	Eaglehill Guard	雄鹰丘近卫军	27017
+western-alliance	-	Eaglehill League	雄鹰丘同盟	27018
+western-world	-	Eaglehill	雄鹰丘	27019
+western-subspecies	-	Eaglehill Kin	雄鹰丘支系	27020
+western-war	-	Battle of Eaglehill	雄鹰丘之战	27021
+western-war-normal	-	Siege of Eaglehill	雄鹰丘围城战	27022
+western-war-rebellion	-	Eaglehill Revolt	雄鹰丘起义	27023
+western-city-places	-	Eaglewatch	雄鹰哨	27024
+western-kingdom-countries	-	Kingdom of Eaglewatch	雄鹰哨王国	27025
+western-culture	-	Eaglewatch Tradition	雄鹰哨传统	27026
+western-language	-	Eaglewatch Tongue	雄鹰哨语	27027
+western-clan	-	Eaglewatch Clan	雄鹰哨氏族	27028
+western-clan-human	-	Clan of Eaglewatch	雄鹰哨氏族	27029
+western-army	-	Eaglewatch Guard	雄鹰哨近卫军	27030
+western-alliance	-	Eaglewatch League	雄鹰哨同盟	27031
+western-world	-	Eaglewatch	雄鹰哨	27032
+western-subspecies	-	Eaglewatch Kin	雄鹰哨支系	27033
+western-war	-	Battle of Eaglewatch	雄鹰哨之战	27034
+western-war-normal	-	Siege of Eaglewatch	雄鹰哨围城战	27035
+western-war-rebellion	-	Eaglewatch Revolt	雄鹰哨起义	27036
+western-city-places	-	Eagleford	雄鹰渡	27037
+western-kingdom-countries	-	Kingdom of Eagleford	雄鹰渡王国	27038
+western-culture	-	Eagleford Tradition	雄鹰渡传统	27039
+western-language	-	Eagleford Tongue	雄鹰渡语	27040
+western-clan	-	Eagleford Clan	雄鹰渡氏族	27041
+western-clan-human	-	Clan of Eagleford	雄鹰渡氏族	27042
+western-army	-	Eagleford Guard	雄鹰渡近卫军	27043
+western-alliance	-	Eagleford League	雄鹰渡同盟	27044
+western-world	-	Eagleford	雄鹰渡	27045
+western-subspecies	-	Eagleford Kin	雄鹰渡支系	27046
+western-war	-	Battle of Eagleford	雄鹰渡之战	27047
+western-war-normal	-	Siege of Eagleford	雄鹰渡围城战	27048
+western-war-rebellion	-	Eagleford Revolt	雄鹰渡起义	27049
+western-city-places	-	Eaglewood	雄鹰林	27050
+western-kingdom-countries	-	Kingdom of Eaglewood	雄鹰林王国	27051
+western-culture	-	Eaglewood Tradition	雄鹰林传统	27052
+western-language	-	Eaglewood Tongue	雄鹰林语	27053
+western-clan	-	Eaglewood Clan	雄鹰林氏族	27054
+western-clan-human	-	Clan of Eaglewood	雄鹰林氏族	27055
+western-army	-	Eaglewood Guard	雄鹰林近卫军	27056
+western-alliance	-	Eaglewood League	雄鹰林同盟	27057
+western-world	-	Eaglewood	雄鹰林	27058
+western-subspecies	-	Eaglewood Kin	雄鹰林支系	27059
+western-war	-	Battle of Eaglewood	雄鹰林之战	27060
+western-war-normal	-	Siege of Eaglewood	雄鹰林围城战	27061
+western-war-rebellion	-	Eaglewood Revolt	雄鹰林起义	27062
+western-city-places	-	Eagleland	雄鹰领	27063
+western-kingdom-countries	-	Kingdom of Eagleland	雄鹰领王国	27064
+western-culture	-	Eagleland Tradition	雄鹰领传统	27065
+western-language	-	Eagleland Tongue	雄鹰领语	27066
+western-clan	-	Eagleland Clan	雄鹰领氏族	27067
+western-clan-human	-	Clan of Eagleland	雄鹰领氏族	27068
+western-army	-	Eagleland Guard	雄鹰领近卫军	27069
+western-alliance	-	Eagleland League	雄鹰领同盟	27070
+western-world	-	Eagleland	雄鹰领	27071
+western-subspecies	-	Eagleland Kin	雄鹰领支系	27072
+western-war	-	Battle of Eagleland	雄鹰领之战	27073
+western-war-normal	-	Siege of Eagleland	雄鹰领围城战	27074
+western-war-rebellion	-	Eagleland Revolt	雄鹰领起义	27075
+western-item	-	Eagleguard	雄鹰卫士	27076
+western-item	-	Eaglesong	雄鹰之歌	27077
+western-item	-	Eagleheart	雄鹰之心	27078
+western-item	-	Eaglebane	雄鹰之灾	27079
+western-item	-	Eagleblade	雄鹰之刃	27080
+western-religion	-	Order of the Eagle	雄鹰教团	27081
+western-religion	-	Temple of the Eagle	雄鹰神殿	27082
+western-religion	-	Faith of the Eagle	雄鹰信仰	27083
+western-player	-	Eagle Keeper	雄鹰守护者	27084
+western-player	-	Eagle Seeker	雄鹰探寻者	27085
+western-player	-	Eagle Bearer	雄鹰使者	27086
+western-war-spite	-	Vengeance of the White Eagle	白雄鹰复仇战	27087
+western-war-spite	-	Vengeance of the Black Eagle	黑雄鹰复仇战	27088
+western-war-spite	-	Vengeance of the Red Eagle	红雄鹰复仇战	27089
+western-war-whisper-of-war	-	The Secret of the White Eagle	白雄鹰密战	27090
+western-war-whisper-of-war	-	The Secret of the Black Eagle	黑雄鹰密战	27091
+western-war-whisper-of-war	-	The Secret of the Red Eagle	红雄鹰密战	27092
+western-war-inspire	-	War of the White Eagle	白雄鹰旗帜之争	27093
+western-war-inspire	-	War of the Black Eagle	黑雄鹰旗帜之争	27094
+western-war-inspire	-	War of the Red Eagle	红雄鹰旗帜之争	27095
+western-city-places	-	Foxmere	赤狐湖	27096
+western-kingdom-countries	-	Kingdom of Foxmere	赤狐湖王国	27097
+western-culture	-	Foxmere Tradition	赤狐湖传统	27098
+western-language	-	Foxmere Tongue	赤狐湖语	27099
+western-clan	-	Foxmere Clan	赤狐湖氏族	27100
+western-clan-human	-	Clan of Foxmere	赤狐湖氏族	27101
+western-army	-	Foxmere Guard	赤狐湖近卫军	27102
+western-alliance	-	Foxmere League	赤狐湖同盟	27103
+western-world	-	Foxmere	赤狐湖	27104
+western-subspecies	-	Foxmere Kin	赤狐湖支系	27105
+western-war	-	Battle of Foxmere	赤狐湖之战	27106
+western-war-normal	-	Siege of Foxmere	赤狐湖围城战	27107
+western-war-rebellion	-	Foxmere Revolt	赤狐湖起义	27108
+western-city-places	-	Foxvale	赤狐谷	27109
+western-kingdom-countries	-	Kingdom of Foxvale	赤狐谷王国	27110
+western-culture	-	Foxvale Tradition	赤狐谷传统	27111
+western-language	-	Foxvale Tongue	赤狐谷语	27112
+western-clan	-	Foxvale Clan	赤狐谷氏族	27113
+western-clan-human	-	Clan of Foxvale	赤狐谷氏族	27114
+western-army	-	Foxvale Guard	赤狐谷近卫军	27115
+western-alliance	-	Foxvale League	赤狐谷同盟	27116
+western-world	-	Foxvale	赤狐谷	27117
+western-subspecies	-	Foxvale Kin	赤狐谷支系	27118
+western-war	-	Battle of Foxvale	赤狐谷之战	27119
+western-war-normal	-	Siege of Foxvale	赤狐谷围城战	27120
+western-war-rebellion	-	Foxvale Revolt	赤狐谷起义	27121
+western-kingdom-countries	-	Kingdom of Foxport	赤狐港湾王国	27122
+western-culture	-	Foxport Tradition	赤狐港湾传统	27123
+western-language	-	Foxport Tongue	赤狐港湾语	27124
+western-clan	-	Foxport Clan	赤狐港湾氏族	27125
+western-clan-human	-	Clan of Foxport	赤狐港湾氏族	27126
+western-army	-	Foxport Guard	赤狐港湾近卫军	27127
+western-alliance	-	Foxport League	赤狐港湾同盟	27128
+western-world	-	Foxport	赤狐港湾	27129
+western-subspecies	-	Foxport Kin	赤狐港湾支系	27130
+western-war	-	Battle of Foxport	赤狐港湾之战	27131
+western-war-rebellion	-	Foxport Revolt	赤狐港湾起义	27132
+western-city-places	-	Foxford	赤狐渡	27133
+western-kingdom-countries	-	Kingdom of Foxford	赤狐渡王国	27134
+western-culture	-	Foxford Tradition	赤狐渡传统	27135
+western-language	-	Foxford Tongue	赤狐渡语	27136
+western-clan	-	Foxford Clan	赤狐渡氏族	27137
+western-clan-human	-	Clan of Foxford	赤狐渡氏族	27138
+western-army	-	Foxford Guard	赤狐渡近卫军	27139
+western-alliance	-	Foxford League	赤狐渡同盟	27140
+western-world	-	Foxford	赤狐渡	27141
+western-subspecies	-	Foxford Kin	赤狐渡支系	27142
+western-war	-	Battle of Foxford	赤狐渡之战	27143
+western-war-rebellion	-	Foxford Revolt	赤狐渡起义	27144
+western-city-places	-	Foxshire	赤狐郡	27145
+western-kingdom-countries	-	Kingdom of Foxshire	赤狐郡王国	27146
+western-culture	-	Foxshire Tradition	赤狐郡传统	27147
+western-language	-	Foxshire Tongue	赤狐郡语	27148
+western-clan	-	Foxshire Clan	赤狐郡氏族	27149
+western-clan-human	-	Clan of Foxshire	赤狐郡氏族	27150
+western-army	-	Foxshire Guard	赤狐郡近卫军	27151
+western-alliance	-	Foxshire League	赤狐郡同盟	27152
+western-world	-	Foxshire	赤狐郡	27153
+western-subspecies	-	Foxshire Kin	赤狐郡支系	27154
+western-war	-	Battle of Foxshire	赤狐郡之战	27155
+western-city-places	-	Foxbridge	赤狐桥	27156
+western-kingdom-countries	-	Kingdom of Foxbridge	赤狐桥王国	27157
+western-culture	-	Foxbridge Tradition	赤狐桥传统	27158
+western-language	-	Foxbridge Tongue	赤狐桥语	27159
+western-clan	-	Foxbridge Clan	赤狐桥氏族	27160
+western-clan-human	-	Clan of Foxbridge	赤狐桥氏族	27161
+western-army	-	Foxbridge Guard	赤狐桥近卫军	27162
+western-alliance	-	Foxbridge League	赤狐桥同盟	27163
+western-world	-	Foxbridge	赤狐桥	27164
+western-subspecies	-	Foxbridge Kin	赤狐桥支系	27165
+western-war	-	Battle of Foxbridge	赤狐桥之战	27166
+western-item	-	Foxguard	赤狐卫士	27167
+western-item	-	Foxsong	赤狐之歌	27168
+western-item	-	Foxheart	赤狐之心	27169
+western-item	-	Foxbane	赤狐之灾	27170
+western-item	-	Foxblade	赤狐之刃	27171
+western-religion	-	Order of the Fox	赤狐教团	27172
+western-religion	-	Temple of the Fox	赤狐神殿	27173
+western-religion	-	Faith of the Fox	赤狐信仰	27174
+western-player	-	Fox Keeper	赤狐守护者	27175
+western-player	-	Fox Seeker	赤狐探寻者	27176
+western-player	-	Fox Bearer	赤狐使者	27177
+western-city-places	-	Roseshire	玫瑰郡	27178
+western-kingdom-countries	-	Kingdom of Roseshire	玫瑰郡王国	27179
+western-culture	-	Roseshire Tradition	玫瑰郡传统	27180
+western-language	-	Roseshire Tongue	玫瑰郡语	27181
+western-clan	-	Roseshire Clan	玫瑰郡氏族	27182
+western-clan-human	-	Clan of Roseshire	玫瑰郡氏族	27183
+western-army	-	Roseshire Guard	玫瑰郡近卫军	27184
+western-alliance	-	Roseshire League	玫瑰郡同盟	27185
+western-world	-	Roseshire	玫瑰郡	27186
+western-subspecies	-	Roseshire Kin	玫瑰郡支系	27187
+western-war	-	Battle of Roseshire	玫瑰郡之战	27188
+western-city-places	-	Rosegate	玫瑰门	27189
+western-kingdom-countries	-	Kingdom of Rosegate	玫瑰门王国	27190
+western-culture	-	Rosegate Tradition	玫瑰门传统	27191
+western-language	-	Rosegate Tongue	玫瑰门语	27192
+western-clan	-	Rosegate Clan	玫瑰门氏族	27193
+western-clan-human	-	Clan of Rosegate	玫瑰门氏族	27194
+western-army	-	Rosegate Guard	玫瑰门近卫军	27195
+western-alliance	-	Rosegate League	玫瑰门同盟	27196
+western-world	-	Rosegate	玫瑰门	27197
+western-subspecies	-	Rosegate Kin	玫瑰门支系	27198
+western-war	-	Battle of Rosegate	玫瑰门之战	27199
+western-city-places	-	Rosemere	玫瑰湖	27200
+western-kingdom-countries	-	Kingdom of Rosemere	玫瑰湖王国	27201
+western-culture	-	Rosemere Tradition	玫瑰湖传统	27202
+western-language	-	Rosemere Tongue	玫瑰湖语	27203
+western-clan	-	Rosemere Clan	玫瑰湖氏族	27204
+western-clan-human	-	Clan of Rosemere	玫瑰湖氏族	27205
+western-army	-	Rosemere Guard	玫瑰湖近卫军	27206
+western-alliance	-	Rosemere League	玫瑰湖同盟	27207
+western-world	-	Rosemere	玫瑰湖	27208
+western-subspecies	-	Rosemere Kin	玫瑰湖支系	27209
+western-war	-	Battle of Rosemere	玫瑰湖之战	27210
+western-kingdom-countries	-	Kingdom of Roseport	玫瑰港湾王国	27211
+western-culture	-	Roseport Tradition	玫瑰港湾传统	27212
+western-language	-	Roseport Tongue	玫瑰港湾语	27213
+western-clan	-	Roseport Clan	玫瑰港湾氏族	27214
+western-clan-human	-	Clan of Roseport	玫瑰港湾氏族	27215
+western-army	-	Roseport Guard	玫瑰港湾近卫军	27216
+western-alliance	-	Roseport League	玫瑰港湾同盟	27217
+western-world	-	Roseport	玫瑰港湾	27218
+western-subspecies	-	Roseport Kin	玫瑰港湾支系	27219
+western-war	-	Battle of Roseport	玫瑰港湾之战	27220
+western-city-places	-	Roseford	玫瑰渡	27221
+western-kingdom-countries	-	Kingdom of Roseford	玫瑰渡王国	27222
+western-culture	-	Roseford Tradition	玫瑰渡传统	27223
+western-language	-	Roseford Tongue	玫瑰渡语	27224
+western-clan	-	Roseford Clan	玫瑰渡氏族	27225
+western-clan-human	-	Clan of Roseford	玫瑰渡氏族	27226
+western-army	-	Roseford Guard	玫瑰渡近卫军	27227
+western-alliance	-	Roseford League	玫瑰渡同盟	27228
+western-world	-	Roseford	玫瑰渡	27229
+western-subspecies	-	Roseford Kin	玫瑰渡支系	27230
+western-war	-	Battle of Roseford	玫瑰渡之战	27231
+western-city-places	-	Rosefield	玫瑰原	27232
+western-kingdom-countries	-	Kingdom of Rosefield	玫瑰原王国	27233
+western-culture	-	Rosefield Tradition	玫瑰原传统	27234
+western-language	-	Rosefield Tongue	玫瑰原语	27235
+western-clan	-	Rosefield Clan	玫瑰原氏族	27236
+western-clan-human	-	Clan of Rosefield	玫瑰原氏族	27237
+western-army	-	Rosefield Guard	玫瑰原近卫军	27238
+western-alliance	-	Rosefield League	玫瑰原同盟	27239
+western-world	-	Rosefield	玫瑰原	27240
+western-subspecies	-	Rosefield Kin	玫瑰原支系	27241
+western-war	-	Battle of Rosefield	玫瑰原之战	27242
+western-item	-	Roseguard	玫瑰卫士	27243
+western-item	-	Rosesong	玫瑰之歌	27244
+western-item	-	Roseheart	玫瑰之心	27245
+western-item	-	Rosebane	玫瑰之灾	27246
+western-item	-	Roseblade	玫瑰之刃	27247
+western-religion	-	Order of the Rose	玫瑰教团	27248
+western-religion	-	Temple of the Rose	玫瑰神殿	27249
+western-religion	-	Faith of the Rose	玫瑰信仰	27250
+western-player	-	Rose Keeper	玫瑰守护者	27251
+western-player	-	Rose Seeker	玫瑰探寻者	27252
+western-player	-	Rose Bearer	玫瑰使者	27253
+western-war-spite	-	Vengeance of the White Rose	白玫瑰复仇战	27254
+western-war-spite	-	Vengeance of the Black Rose	黑玫瑰复仇战	27255
+western-war-spite	-	Vengeance of the Red Rose	红玫瑰复仇战	27256
+western-war-whisper-of-war	-	The Secret of the White Rose	白玫瑰密战	27257
+western-war-whisper-of-war	-	The Secret of the Black Rose	黑玫瑰密战	27258
+western-war-whisper-of-war	-	The Secret of the Red Rose	红玫瑰密战	27259
+western-war-inspire	-	War of the White Rose	白玫瑰旗帜之争	27260
+western-war-inspire	-	War of the Black Rose	黑玫瑰旗帜之争	27261
+western-war-inspire	-	War of the Red Rose	红玫瑰旗帜之争	27262
+western-city-places	-	Thornmere	荆棘湖	27263
+western-kingdom-countries	-	Kingdom of Thornmere	荆棘湖王国	27264
+western-culture	-	Thornmere Tradition	荆棘湖传统	27265
+western-language	-	Thornmere Tongue	荆棘湖语	27266
+western-clan	-	Thornmere Clan	荆棘湖氏族	27267
+western-clan-human	-	Clan of Thornmere	荆棘湖氏族	27268
+western-army	-	Thornmere Guard	荆棘湖近卫军	27269
+western-alliance	-	Thornmere League	荆棘湖同盟	27270
+western-world	-	Thornmere	荆棘湖	27271
+western-subspecies	-	Thornmere Kin	荆棘湖支系	27272
+western-war	-	Battle of Thornmere	荆棘湖之战	27273
+western-city-places	-	Thornport	荆棘港湾	27274
+western-kingdom-countries	-	Kingdom of Thornport	荆棘港湾王国	27275
+western-culture	-	Thornport Tradition	荆棘港湾传统	27276
+western-language	-	Thornport Tongue	荆棘港湾语	27277
+western-clan	-	Thornport Clan	荆棘港湾氏族	27278
+western-clan-human	-	Clan of Thornport	荆棘港湾氏族	27279
+western-army	-	Thornport Guard	荆棘港湾近卫军	27280
+western-alliance	-	Thornport League	荆棘港湾同盟	27281
+western-world	-	Thornport	荆棘港湾	27282
+western-subspecies	-	Thornport Kin	荆棘港湾支系	27283
+western-war	-	Battle of Thornport	荆棘港湾之战	27284
+western-kingdom-countries	-	Kingdom of Thornfield	荆棘原王国	27285
+western-culture	-	Thornfield Tradition	荆棘原传统	27286
+western-language	-	Thornfield Tongue	荆棘原语	27287
+western-clan	-	Thornfield Clan	荆棘原氏族	27288
+western-clan-human	-	Clan of Thornfield	荆棘原氏族	27289
+western-army	-	Thornfield Guard	荆棘原近卫军	27290
+western-alliance	-	Thornfield League	荆棘原同盟	27291
+western-world	-	Thornfield	荆棘原	27292
+western-subspecies	-	Thornfield Kin	荆棘原支系	27293
+western-war	-	Battle of Thornfield	荆棘原之战	27294
+western-city-places	-	Thornland	荆棘领	27295
+western-kingdom-countries	-	Kingdom of Thornland	荆棘领王国	27296
+western-culture	-	Thornland Tradition	荆棘领传统	27297
+western-language	-	Thornland Tongue	荆棘领语	27298
+western-clan	-	Thornland Clan	荆棘领氏族	27299
+western-clan-human	-	Clan of Thornland	荆棘领氏族	27300
+western-army	-	Thornland Guard	荆棘领近卫军	27301
+western-world	-	Thornland	荆棘领	27302
+western-subspecies	-	Thornland Kin	荆棘领支系	27303
+western-city-places	-	Thornshire	荆棘郡	27304
+western-kingdom-countries	-	Kingdom of Thornshire	荆棘郡王国	27305
+western-culture	-	Thornshire Tradition	荆棘郡传统	27306
+western-language	-	Thornshire Tongue	荆棘郡语	27307
+western-clan	-	Thornshire Clan	荆棘郡氏族	27308
+western-clan-human	-	Clan of Thornshire	荆棘郡氏族	27309
+western-army	-	Thornshire Guard	荆棘郡近卫军	27310
+western-world	-	Thornshire	荆棘郡	27311
+western-subspecies	-	Thornshire Kin	荆棘郡支系	27312
+western-city-places	-	Thornhaven	荆棘港	27313
+western-kingdom-countries	-	Kingdom of Thornhaven	荆棘港王国	27314
+western-culture	-	Thornhaven Tradition	荆棘港传统	27315
+western-language	-	Thornhaven Tongue	荆棘港语	27316
+western-clan	-	Thornhaven Clan	荆棘港氏族	27317
+western-clan-human	-	Clan of Thornhaven	荆棘港氏族	27318
+western-army	-	Thornhaven Guard	荆棘港近卫军	27319
+western-world	-	Thornhaven	荆棘港	27320
+western-subspecies	-	Thornhaven Kin	荆棘港支系	27321
+western-item	-	Thornguard	荆棘卫士	27322
+western-item	-	Thornsong	荆棘之歌	27323
+western-item	-	Thornheart	荆棘之心	27324
+western-item	-	Thornbane	荆棘之灾	27325
+western-item	-	Thornblade	荆棘之刃	27326
+western-religion	-	Order of the Thorn	荆棘教团	27327
+western-religion	-	Temple of the Thorn	荆棘神殿	27328
+western-religion	-	Faith of the Thorn	荆棘信仰	27329
+western-player	-	Thorn Keeper	荆棘守护者	27330
+western-player	-	Thorn Seeker	荆棘探寻者	27331
+western-player	-	Thorn Bearer	荆棘使者	27332
+western-war-spite	-	Vengeance of the White Thorn	白荆棘复仇战	27333
+western-war-spite	-	Vengeance of the Black Thorn	黑荆棘复仇战	27334
+western-war-spite	-	Vengeance of the Red Thorn	红荆棘复仇战	27335
+western-war-whisper-of-war	-	The Secret of the White Thorn	白荆棘密战	27336
+western-war-whisper-of-war	-	The Secret of the Black Thorn	黑荆棘密战	27337
+western-war-whisper-of-war	-	The Secret of the Red Thorn	红荆棘密战	27338
+western-war-inspire	-	War of the White Thorn	白荆棘旗帜之争	27339
+western-war-inspire	-	War of the Black Thorn	黑荆棘旗帜之争	27340
+western-war-inspire	-	War of the Red Thorn	红荆棘旗帜之争	27341
+western-city-places	-	Crownport	王冠港湾	27342
+western-kingdom-countries	-	Kingdom of Crownport	王冠港湾王国	27343
+western-culture	-	Crownport Tradition	王冠港湾传统	27344
+western-language	-	Crownport Tongue	王冠港湾语	27345
+western-clan	-	Crownport Clan	王冠港湾氏族	27346
+western-clan-human	-	Clan of Crownport	王冠港湾氏族	27347
+western-army	-	Crownport Guard	王冠港湾近卫军	27348
+western-world	-	Crownport	王冠港湾	27349
+western-subspecies	-	Crownport Kin	王冠港湾支系	27350
+western-city-places	-	Crownhill	王冠丘	27351
+western-kingdom-countries	-	Kingdom of Crownhill	王冠丘王国	27352
+western-culture	-	Crownhill Tradition	王冠丘传统	27353
+western-language	-	Crownhill Tongue	王冠丘语	27354
+western-clan	-	Crownhill Clan	王冠丘氏族	27355
+western-clan-human	-	Clan of Crownhill	王冠丘氏族	27356
+western-army	-	Crownhill Guard	王冠丘近卫军	27357
+western-world	-	Crownhill	王冠丘	27358
+western-subspecies	-	Crownhill Kin	王冠丘支系	27359
+western-city-places	-	Crowngate	王冠门	27360
+western-kingdom-countries	-	Kingdom of Crowngate	王冠门王国	27361
+western-culture	-	Crowngate Tradition	王冠门传统	27362
+western-language	-	Crowngate Tongue	王冠门语	27363
+western-clan	-	Crowngate Clan	王冠门氏族	27364
+western-clan-human	-	Clan of Crowngate	王冠门氏族	27365
+western-army	-	Crowngate Guard	王冠门近卫军	27366
+western-world	-	Crowngate	王冠门	27367
+western-subspecies	-	Crowngate Kin	王冠门支系	27368
+western-city-places	-	Crownford	王冠渡	27369
+western-kingdom-countries	-	Kingdom of Crownford	王冠渡王国	27370
+western-culture	-	Crownford Tradition	王冠渡传统	27371
+western-language	-	Crownford Tongue	王冠渡语	27372
+western-clan	-	Crownford Clan	王冠渡氏族	27373
+western-clan-human	-	Clan of Crownford	王冠渡氏族	27374
+western-army	-	Crownford Guard	王冠渡近卫军	27375
+western-world	-	Crownford	王冠渡	27376
+western-city-places	-	Crownwood	王冠林	27377
+western-kingdom-countries	-	Kingdom of Crownwood	王冠林王国	27378
+western-culture	-	Crownwood Tradition	王冠林传统	27379
+western-language	-	Crownwood Tongue	王冠林语	27380
+western-clan	-	Crownwood Clan	王冠林氏族	27381
+western-clan-human	-	Clan of Crownwood	王冠林氏族	27382
+western-army	-	Crownwood Guard	王冠林近卫军	27383
+western-world	-	Crownwood	王冠林	27384
+western-city-places	-	Crownbrook	王冠溪	27385
+western-kingdom-countries	-	Kingdom of Crownbrook	王冠溪王国	27386
+western-culture	-	Crownbrook Tradition	王冠溪传统	27387
+western-language	-	Crownbrook Tongue	王冠溪语	27388
+western-clan	-	Crownbrook Clan	王冠溪氏族	27389
+western-clan-human	-	Clan of Crownbrook	王冠溪氏族	27390
+western-army	-	Crownbrook Guard	王冠溪近卫军	27391
+western-world	-	Crownbrook	王冠溪	27392
+western-item	-	Crownguard	王冠卫士	27393
+western-item	-	Crownsong	王冠之歌	27394
+western-item	-	Crownheart	王冠之心	27395
+western-item	-	Crownbane	王冠之灾	27396
+western-item	-	Crownblade	王冠之刃	27397
+western-religion	-	Order of the Crown	王冠教团	27398
+western-religion	-	Temple of the Crown	王冠神殿	27399
+western-religion	-	Faith of the Crown	王冠信仰	27400
+western-player	-	Crown Keeper	王冠守护者	27401
+western-player	-	Crown Seeker	王冠探寻者	27402
+western-player	-	Crown Bearer	王冠使者	27403
+western-war-spite	-	Vengeance of the White Crown	白王冠复仇战	27404
+western-war-spite	-	Vengeance of the Black Crown	黑王冠复仇战	27405
+western-war-spite	-	Vengeance of the Red Crown	红王冠复仇战	27406
+western-war-whisper-of-war	-	The Secret of the White Crown	白王冠密战	27407
+western-war-whisper-of-war	-	The Secret of the Black Crown	黑王冠密战	27408
+western-war-whisper-of-war	-	The Secret of the Red Crown	红王冠密战	27409
+western-war-inspire	-	War of the White Crown	白王冠旗帜之争	27410
+western-war-inspire	-	War of the Black Crown	黑王冠旗帜之争	27411
+western-war-inspire	-	War of the Red Crown	红王冠旗帜之争	27412
+western-city-places	-	Starshire	星郡	27413
+western-kingdom-countries	-	Kingdom of Starshire	星郡王国	27414
+western-culture	-	Starshire Tradition	星郡传统	27415
+western-language	-	Starshire Tongue	星郡语	27416
+western-clan	-	Starshire Clan	星郡氏族	27417
+western-clan-human	-	Clan of Starshire	星郡氏族	27418
+western-army	-	Starshire Guard	星郡近卫军	27419
+western-world	-	Starshire	星郡	27420
+western-city-places	-	Starhill	星丘	27421
+western-kingdom-countries	-	Kingdom of Starhill	星丘王国	27422
+western-culture	-	Starhill Tradition	星丘传统	27423
+western-language	-	Starhill Tongue	星丘语	27424
+western-clan	-	Starhill Clan	星丘氏族	27425
+western-clan-human	-	Clan of Starhill	星丘氏族	27426
+western-army	-	Starhill Guard	星丘近卫军	27427
+western-world	-	Starhill	星丘	27428
+western-city-places	-	Starwatch	星哨	27429
+western-kingdom-countries	-	Kingdom of Starwatch	星哨王国	27430
+western-culture	-	Starwatch Tradition	星哨传统	27431
+western-language	-	Starwatch Tongue	星哨语	27432
+western-clan	-	Starwatch Clan	星哨氏族	27433
+western-clan-human	-	Clan of Starwatch	星哨氏族	27434
+western-army	-	Starwatch Guard	星哨近卫军	27435
+western-world	-	Starwatch	星哨	27436
+western-city-places	-	Starbrook	星溪	27437
+western-kingdom-countries	-	Kingdom of Starbrook	星溪王国	27438
+western-culture	-	Starbrook Tradition	星溪传统	27439
+western-language	-	Starbrook Tongue	星溪语	27440
+western-clan	-	Starbrook Clan	星溪氏族	27441
+western-clan-human	-	Clan of Starbrook	星溪氏族	27442
+western-army	-	Starbrook Guard	星溪近卫军	27443
+western-world	-	Starbrook	星溪	27444
+western-city-places	-	Starland	星领	27445
+western-kingdom-countries	-	Kingdom of Starland	星领王国	27446
+western-culture	-	Starland Tradition	星领传统	27447
+western-language	-	Starland Tongue	星领语	27448
+western-clan	-	Starland Clan	星领氏族	27449
+western-clan-human	-	Clan of Starland	星领氏族	27450
+western-army	-	Starland Guard	星领近卫军	27451
+western-world	-	Starland	星领	27452
+western-city-places	-	Starvale	星谷	27453
+western-kingdom-countries	-	Kingdom of Starvale	星谷王国	27454
+western-culture	-	Starvale Tradition	星谷传统	27455
+western-language	-	Starvale Tongue	星谷语	27456
+western-clan	-	Starvale Clan	星谷氏族	27457
+western-clan-human	-	Clan of Starvale	星谷氏族	27458
+western-army	-	Starvale Guard	星谷近卫军	27459
+western-world	-	Starvale	星谷	27460
+western-item	-	Starguard	星卫士	27461
+western-item	-	Starsong	星之歌	27462
+western-item	-	Starheart	星之心	27463
+western-item	-	Starbane	星之灾	27464
+western-item	-	Starblade	星之刃	27465
+western-religion	-	Order of the Star	星教团	27466
+western-religion	-	Temple of the Star	星神殿	27467
+western-religion	-	Faith of the Star	星信仰	27468
+western-player	-	Star Keeper	星守护者	27469
+western-player	-	Star Seeker	星探寻者	27470
+western-player	-	Star Bearer	星使者	27471
+western-war-spite	-	Vengeance of the White Star	白星复仇战	27472
+western-war-spite	-	Vengeance of the Black Star	黑星复仇战	27473
+western-war-spite	-	Vengeance of the Red Star	红星复仇战	27474
+western-war-whisper-of-war	-	The Secret of the White Star	白星密战	27475
+western-war-whisper-of-war	-	The Secret of the Black Star	黑星密战	27476
+western-war-whisper-of-war	-	The Secret of the Red Star	红星密战	27477
+western-war-inspire	-	War of the White Star	白星旗帜之争	27478
+western-war-inspire	-	War of the Black Star	黑星旗帜之争	27479
+western-war-inspire	-	War of the Red Star	红星旗帜之争	27480
+western-city-places	-	Moonhaven	月港	27481
+western-kingdom-countries	-	Kingdom of Moonhaven	月港王国	27482
+western-culture	-	Moonhaven Tradition	月港传统	27483
+western-language	-	Moonhaven Tongue	月港语	27484
+western-clan	-	Moonhaven Clan	月港氏族	27485
+western-clan-human	-	Clan of Moonhaven	月港氏族	27486
+western-army	-	Moonhaven Guard	月港近卫军	27487
+western-world	-	Moonhaven	月港	27488
+western-city-places	-	Moonford	月渡	27489
+western-kingdom-countries	-	Kingdom of Moonford	月渡王国	27490
+western-culture	-	Moonford Tradition	月渡传统	27491
+western-language	-	Moonford Tongue	月渡语	27492
+western-clan	-	Moonford Clan	月渡氏族	27493
+western-clan-human	-	Clan of Moonford	月渡氏族	27494
+western-army	-	Moonford Guard	月渡近卫军	27495
+western-world	-	Moonford	月渡	27496
+western-city-places	-	Moonmere	月湖	27497
+western-kingdom-countries	-	Kingdom of Moonmere	月湖王国	27498
+western-culture	-	Moonmere Tradition	月湖传统	27499
+western-language	-	Moonmere Tongue	月湖语	27500
+western-clan	-	Moonmere Clan	月湖氏族	27501
+western-clan-human	-	Clan of Moonmere	月湖氏族	27502
+western-army	-	Moonmere Guard	月湖近卫军	27503
+western-world	-	Moonmere	月湖	27504
+western-city-places	-	Moonvale	月谷	27505
+western-culture	-	Moonvale Tradition	月谷传统	27506
+western-language	-	Moonvale Tongue	月谷语	27507
+western-clan-human	-	Clan of Moonvale	月谷氏族	27508
+western-city-places	-	Moonshire	月郡	27509
+western-culture	-	Moonshire Tradition	月郡传统	27510
+western-language	-	Moonshire Tongue	月郡语	27511
+western-clan-human	-	Clan of Moonshire	月郡氏族	27512
+western-city-places	-	Moonfield	月原	27513
+western-culture	-	Moonfield Tradition	月原传统	27514
+western-language	-	Moonfield Tongue	月原语	27515
+western-clan-human	-	Clan of Moonfield	月原氏族	27516
+western-item	-	Moonguard	月卫士	27517
+western-item	-	Moonsong	月之歌	27518
+western-item	-	Moonheart	月之心	27519
+western-item	-	Moonbane	月之灾	27520
+western-item	-	Moonblade	月之刃	27521
+western-religion	-	Order of the Moon	月教团	27522
+western-religion	-	Temple of the Moon	月神殿	27523
+western-religion	-	Faith of the Moon	月信仰	27524
+western-player	-	Moon Keeper	月守护者	27525
+western-player	-	Moon Seeker	月探寻者	27526
+western-player	-	Moon Bearer	月使者	27527
+western-war-spite	-	Vengeance of the White Moon	白月复仇战	27528
+western-war-spite	-	Vengeance of the Black Moon	黑月复仇战	27529
+western-war-spite	-	Vengeance of the Red Moon	红月复仇战	27530
+western-war-whisper-of-war	-	The Secret of the White Moon	白月密战	27531
+western-war-whisper-of-war	-	The Secret of the Black Moon	黑月密战	27532
+western-war-whisper-of-war	-	The Secret of the Red Moon	红月密战	27533
+western-war-inspire	-	War of the White Moon	白月旗帜之争	27534
+western-war-inspire	-	War of the Black Moon	黑月旗帜之争	27535
+western-war-inspire	-	War of the Red Moon	红月旗帜之争	27536
+western-city-places	-	Frostshire	寒霜郡	27537
+western-culture	-	Frostshire Tradition	寒霜郡传统	27538
+western-language	-	Frostshire Tongue	寒霜郡语	27539
+western-clan-human	-	Clan of Frostshire	寒霜郡氏族	27540
+western-city-places	-	Frostland	寒霜领	27541
+western-culture	-	Frostland Tradition	寒霜领传统	27542
+western-language	-	Frostland Tongue	寒霜领语	27543
+western-clan-human	-	Clan of Frostland	寒霜领氏族	27544
+western-city-places	-	Frostport	寒霜港湾	27545
+western-culture	-	Frostport Tradition	寒霜港湾传统	27546
+western-language	-	Frostport Tongue	寒霜港湾语	27547
+western-clan-human	-	Clan of Frostport	寒霜港湾氏族	27548
+western-city-places	-	Frostfield	寒霜原	27549
+western-culture	-	Frostfield Tradition	寒霜原传统	27550
+western-language	-	Frostfield Tongue	寒霜原语	27551
+western-clan-human	-	Clan of Frostfield	寒霜原氏族	27552
+western-city-places	-	Frosthill	寒霜丘	27553
+western-culture	-	Frosthill Tradition	寒霜丘传统	27554
+western-language	-	Frosthill Tongue	寒霜丘语	27555
+western-clan-human	-	Clan of Frosthill	寒霜丘氏族	27556
+western-city-places	-	Frostbridge	寒霜桥	27557
+western-culture	-	Frostbridge Tradition	寒霜桥传统	27558
+western-language	-	Frostbridge Tongue	寒霜桥语	27559
+western-clan-human	-	Clan of Frostbridge	寒霜桥氏族	27560
+western-item	-	Frostguard	寒霜卫士	27561
+western-item	-	Frostsong	寒霜之歌	27562
+western-item	-	Frostheart	寒霜之心	27563
+western-item	-	Frostbane	寒霜之灾	27564
+western-item	-	Frostblade	寒霜之刃	27565
+western-religion	-	Order of the Frost	寒霜教团	27566
+western-religion	-	Temple of the Frost	寒霜神殿	27567
+western-religion	-	Faith of the Frost	寒霜信仰	27568
+western-player	-	Frost Keeper	寒霜守护者	27569
+western-player	-	Frost Seeker	寒霜探寻者	27570
+western-player	-	Frost Bearer	寒霜使者	27571
+western-war-spite	-	Vengeance of the White Frost	白寒霜复仇战	27572
+western-war-spite	-	Vengeance of the Black Frost	黑寒霜复仇战	27573
+western-war-spite	-	Vengeance of the Red Frost	红寒霜复仇战	27574
+western-war-whisper-of-war	-	The Secret of the White Frost	白寒霜密战	27575
+western-war-whisper-of-war	-	The Secret of the Black Frost	黑寒霜密战	27576
+western-war-whisper-of-war	-	The Secret of the Red Frost	红寒霜密战	27577
+western-war-inspire	-	War of the White Frost	白寒霜旗帜之争	27578
+western-war-inspire	-	War of the Black Frost	黑寒霜旗帜之争	27579
+western-war-inspire	-	War of the Red Frost	红寒霜旗帜之争	27580
+western-city-places	-	Ironbrook	铁溪	27581
+western-culture	-	Ironbrook Tradition	铁溪传统	27582
+western-language	-	Ironbrook Tongue	铁溪语	27583
+western-clan-human	-	Clan of Ironbrook	铁溪氏族	27584
+western-city-places	-	Ironland	铁领	27585
+western-culture	-	Ironland Tradition	铁领传统	27586
+western-language	-	Ironland Tongue	铁领语	27587
+western-clan-human	-	Clan of Ironland	铁领氏族	27588
+western-city-places	-	Irongate	铁门	27589
+western-culture	-	Irongate Tradition	铁门传统	27590
+western-language	-	Irongate Tongue	铁门语	27591
+western-clan-human	-	Clan of Irongate	铁门氏族	27592
+western-city-places	-	Ironport	铁港湾	27593
+western-culture	-	Ironport Tradition	铁港湾传统	27594
+western-language	-	Ironport Tongue	铁港湾语	27595
+western-clan-human	-	Clan of Ironport	铁港湾氏族	27596
+western-city-places	-	Ironhaven	铁港	27597
+western-culture	-	Ironhaven Tradition	铁港传统	27598
+western-language	-	Ironhaven Tongue	铁港语	27599
+western-clan-human	-	Clan of Ironhaven	铁港氏族	27600
+western-city-places	-	Ironford	铁渡	27601
+western-culture	-	Ironford Tradition	铁渡传统	27602
+western-language	-	Ironford Tongue	铁渡语	27603
+western-clan-human	-	Clan of Ironford	铁渡氏族	27604
+western-item	-	Ironguard	铁卫士	27605
+western-item	-	Ironsong	铁之歌	27606
+western-item	-	Ironbane	铁之灾	27607
+western-item	-	Ironblade	铁之刃	27608
+western-religion	-	Order of the Iron	铁教团	27609
+western-religion	-	Temple of the Iron	铁神殿	27610
+western-religion	-	Faith of the Iron	铁信仰	27611
+western-player	-	Iron Keeper	铁守护者	27612
+western-player	-	Iron Seeker	铁探寻者	27613
+western-player	-	Iron Bearer	铁使者	27614
+western-war-spite	-	Vengeance of the White Iron	白铁复仇战	27615
+western-war-spite	-	Vengeance of the Black Iron	黑铁复仇战	27616
+western-war-spite	-	Vengeance of the Red Iron	红铁复仇战	27617
+western-war-whisper-of-war	-	The Secret of the White Iron	白铁密战	27618
+western-war-whisper-of-war	-	The Secret of the Black Iron	黑铁密战	27619
+western-war-whisper-of-war	-	The Secret of the Red Iron	红铁密战	27620
+western-war-inspire	-	War of the White Iron	白铁旗帜之争	27621
+western-war-inspire	-	War of the Black Iron	黑铁旗帜之争	27622
+western-war-inspire	-	War of the Red Iron	红铁旗帜之争	27623
+western-city-places	-	Silvershire	银郡	27624
+western-language	-	Silvershire Tongue	银郡语	27625
+western-clan-human	-	Clan of Silvershire	银郡氏族	27626
+western-city-places	-	Silvervale	银谷	27627
+western-language	-	Silvervale Tongue	银谷语	27628
+western-clan-human	-	Clan of Silvervale	银谷氏族	27629
+western-city-places	-	Silverwood	银林	27630
+western-language	-	Silverwood Tongue	银林语	27631
+western-clan-human	-	Clan of Silverwood	银林氏族	27632
+western-city-places	-	Silverwatch	银哨	27633
+western-language	-	Silverwatch Tongue	银哨语	27634
+western-clan-human	-	Clan of Silverwatch	银哨氏族	27635
+western-city-places	-	Silverbridge	银桥	27636
+western-language	-	Silverbridge Tongue	银桥语	27637
+western-clan-human	-	Clan of Silverbridge	银桥氏族	27638
+western-city-places	-	Silverland	银领	27639
+western-language	-	Silverland Tongue	银领语	27640
+western-clan-human	-	Clan of Silverland	银领氏族	27641
+western-item	-	Silverguard	银卫士	27642
+western-item	-	Silversong	银之歌	27643
+western-item	-	Silverheart	银之心	27644
+western-item	-	Silverbane	银之灾	27645
+western-item	-	Silverblade	银之刃	27646
+western-religion	-	Order of the Silver	银教团	27647
+western-religion	-	Temple of the Silver	银神殿	27648
+western-religion	-	Faith of the Silver	银信仰	27649
+western-player	-	Silver Keeper	银守护者	27650
+western-player	-	Silver Seeker	银探寻者	27651
+western-player	-	Silver Bearer	银使者	27652
+western-city-places	-	Goldmere	金湖	27653
+western-language	-	Goldmere Tongue	金湖语	27654
+western-clan-human	-	Clan of Goldmere	金湖氏族	27655
+western-city-places	-	Goldfield	金原	27656
+western-language	-	Goldfield Tongue	金原语	27657
+western-clan-human	-	Clan of Goldfield	金原氏族	27658
+western-city-places	-	Goldshire	金郡	27659
+western-language	-	Goldshire Tongue	金郡语	27660
+western-clan-human	-	Clan of Goldshire	金郡氏族	27661
+western-city-places	-	Goldgate	金门	27662
+western-language	-	Goldgate Tongue	金门语	27663
+western-clan-human	-	Clan of Goldgate	金门氏族	27664
+western-city-places	-	Goldhaven	金港	27665
+western-language	-	Goldhaven Tongue	金港语	27666
+western-clan-human	-	Clan of Goldhaven	金港氏族	27667
+western-city-places	-	Goldvale	金谷	27668
+western-language	-	Goldvale Tongue	金谷语	27669
+western-clan-human	-	Clan of Goldvale	金谷氏族	27670
+western-item	-	Goldguard	金卫士	27671
+western-item	-	Goldsong	金之歌	27672
+western-item	-	Goldheart	金之心	27673
+western-item	-	Goldbane	金之灾	27674
+western-item	-	Goldblade	金之刃	27675
+western-religion	-	Order of the Gold	金教团	27676
+western-religion	-	Temple of the Gold	金神殿	27677
+western-religion	-	Faith of the Gold	金信仰	27678
+western-player	-	Gold Keeper	金守护者	27679
+western-player	-	Gold Seeker	金探寻者	27680
+western-player	-	Gold Bearer	金使者	27681
+western-city-places	-	Winterwood	冬林	27682
+western-language	-	Winterwood Tongue	冬林语	27683
+western-clan-human	-	Clan of Winterwood	冬林氏族	27684
+western-city-places	-	Winterbrook	冬溪	27685
+western-language	-	Winterbrook Tongue	冬溪语	27686
+western-clan-human	-	Clan of Winterbrook	冬溪氏族	27687
+western-city-places	-	Wintervale	冬谷	27688
+western-language	-	Wintervale Tongue	冬谷语	27689
+western-clan-human	-	Clan of Wintervale	冬谷氏族	27690
+western-city-places	-	Winterbridge	冬桥	27691
+western-language	-	Winterbridge Tongue	冬桥语	27692
+western-clan-human	-	Clan of Winterbridge	冬桥氏族	27693
+western-city-places	-	Wintermere	冬湖	27694
+western-language	-	Wintermere Tongue	冬湖语	27695
+western-clan-human	-	Clan of Wintermere	冬湖氏族	27696
+western-city-places	-	Winterland	冬领	27697
+western-language	-	Winterland Tongue	冬领语	27698
+western-clan-human	-	Clan of Winterland	冬领氏族	27699
+western-item	-	Winterguard	冬卫士	27700
+western-item	-	Wintersong	冬之歌	27701
+western-item	-	Winterheart	冬之心	27702
+western-item	-	Winterbane	冬之灾	27703
+western-item	-	Winterblade	冬之刃	27704
+western-religion	-	Order of the Winter	冬教团	27705
+western-religion	-	Temple of the Winter	冬神殿	27706
+western-religion	-	Faith of the Winter	冬信仰	27707
+western-player	-	Winter Keeper	冬守护者	27708
+western-player	-	Winter Seeker	冬探寻者	27709
+western-player	-	Winter Bearer	冬使者	27710
+western-war-spite	-	Vengeance of the White Winter	白冬复仇战	27711
+western-war-spite	-	Vengeance of the Black Winter	黑冬复仇战	27712
+western-war-spite	-	Vengeance of the Red Winter	红冬复仇战	27713
+western-war-whisper-of-war	-	The Secret of the White Winter	白冬密战	27714
+western-war-whisper-of-war	-	The Secret of the Black Winter	黑冬密战	27715
+western-war-whisper-of-war	-	The Secret of the Red Winter	红冬密战	27716
+western-war-inspire	-	War of the White Winter	白冬旗帜之争	27717
+western-war-inspire	-	War of the Black Winter	黑冬旗帜之争	27718
+western-war-inspire	-	War of the Red Winter	红冬旗帜之争	27719
+western-city-places	-	Summerfield	夏原	27720
+western-language	-	Summerfield Tongue	夏原语	27721
+western-clan-human	-	Clan of Summerfield	夏原氏族	27722
+western-city-places	-	Summerwatch	夏哨	27723
+western-language	-	Summerwatch Tongue	夏哨语	27724
+western-clan-human	-	Clan of Summerwatch	夏哨氏族	27725
+western-city-places	-	Summerbrook	夏溪	27726
+western-clan-human	-	Clan of Summerbrook	夏溪氏族	27727
+western-city-places	-	Summerport	夏港湾	27728
+western-clan-human	-	Clan of Summerport	夏港湾氏族	27729
+western-city-places	-	Summerland	夏领	27730
+western-clan-human	-	Clan of Summerland	夏领氏族	27731
+western-city-places	-	Summershire	夏郡	27732
+western-clan-human	-	Clan of Summershire	夏郡氏族	27733
+western-item	-	Summerguard	夏卫士	27734
+western-item	-	Summersong	夏之歌	27735
+western-item	-	Summerheart	夏之心	27736
+western-item	-	Summerbane	夏之灾	27737
+western-item	-	Summerblade	夏之刃	27738
+western-religion	-	Order of the Summer	夏教团	27739
+western-religion	-	Temple of the Summer	夏神殿	27740
+western-religion	-	Faith of the Summer	夏信仰	27741
+western-player	-	Summer Keeper	夏守护者	27742
+western-player	-	Summer Seeker	夏探寻者	27743
+western-player	-	Summer Bearer	夏使者	27744
+western-war-spite	-	Vengeance of the White Summer	白夏复仇战	27745
+western-war-spite	-	Vengeance of the Black Summer	黑夏复仇战	27746
+western-war-spite	-	Vengeance of the Red Summer	红夏复仇战	27747
+western-war-whisper-of-war	-	The Secret of the White Summer	白夏密战	27748
+western-war-whisper-of-war	-	The Secret of the Black Summer	黑夏密战	27749
+western-war-whisper-of-war	-	The Secret of the Red Summer	红夏密战	27750
+western-war-inspire	-	War of the White Summer	白夏旗帜之争	27751
+western-war-inspire	-	War of the Black Summer	黑夏旗帜之争	27752
+western-war-inspire	-	War of the Red Summer	红夏旗帜之争	27753
+western-city-places	-	Dawnport	晨曦港湾	27754
+western-clan-human	-	Clan of Dawnport	晨曦港湾氏族	27755
+western-city-places	-	Dawnhill	晨曦丘	27756
+western-clan-human	-	Clan of Dawnhill	晨曦丘氏族	27757
+western-city-places	-	Dawnbridge	晨曦桥	27758
+western-clan-human	-	Clan of Dawnbridge	晨曦桥氏族	27759
+western-city-places	-	Dawnford	晨曦渡	27760
+western-clan-human	-	Clan of Dawnford	晨曦渡氏族	27761
+western-city-places	-	Dawnhaven	晨曦港	27762
+western-clan-human	-	Clan of Dawnhaven	晨曦港氏族	27763
+western-city-places	-	Dawnbrook	晨曦溪	27764
+western-clan-human	-	Clan of Dawnbrook	晨曦溪氏族	27765
+western-item	-	Dawnguard	晨曦卫士	27766
+western-item	-	Dawnsong	晨曦之歌	27767
+western-item	-	Dawnheart	晨曦之心	27768
+western-item	-	Dawnbane	晨曦之灾	27769
+western-item	-	Dawnblade	晨曦之刃	27770
+western-religion	-	Order of the Dawn	晨曦教团	27771
+western-religion	-	Temple of the Dawn	晨曦神殿	27772
+western-religion	-	Faith of the Dawn	晨曦信仰	27773
+western-player	-	Dawn Keeper	晨曦守护者	27774
+western-player	-	Dawn Seeker	晨曦探寻者	27775
+western-player	-	Dawn Bearer	晨曦使者	27776
+western-war-spite	-	Vengeance of the White Dawn	白晨曦复仇战	27777
+western-war-spite	-	Vengeance of the Black Dawn	黑晨曦复仇战	27778
+western-war-spite	-	Vengeance of the Red Dawn	红晨曦复仇战	27779
+western-war-whisper-of-war	-	The Secret of the White Dawn	白晨曦密战	27780
+western-war-whisper-of-war	-	The Secret of the Black Dawn	黑晨曦密战	27781
+western-war-whisper-of-war	-	The Secret of the Red Dawn	红晨曦密战	27782
+western-war-inspire	-	War of the White Dawn	白晨曦旗帜之争	27783
+western-war-inspire	-	War of the Black Dawn	黑晨曦旗帜之争	27784
+western-war-inspire	-	War of the Red Dawn	红晨曦旗帜之争	27785
+western-city-places	-	Duskmere	暮色湖	27786
+western-city-places	-	Duskhill	暮色丘	27787
+western-city-places	-	Duskshire	暮色郡	27788
+western-city-places	-	Duskhaven	暮色港	27789
+western-city-places	-	Duskport	暮色港湾	27790
+western-city-places	-	Duskwood	暮色林	27791
+western-item	-	Duskguard	暮色卫士	27792
+western-item	-	Dusksong	暮色之歌	27793
+western-item	-	Duskheart	暮色之心	27794
+western-item	-	Duskbane	暮色之灾	27795
+western-item	-	Duskblade	暮色之刃	27796
+western-religion	-	Order of the Dusk	暮色教团	27797
+western-religion	-	Temple of the Dusk	暮色神殿	27798
+western-religion	-	Faith of the Dusk	暮色信仰	27799
+western-player	-	Dusk Keeper	暮色守护者	27800
+western-player	-	Dusk Seeker	暮色探寻者	27801
+western-player	-	Dusk Bearer	暮色使者	27802
+western-war-spite	-	Vengeance of the White Dusk	白暮色复仇战	27803
+western-war-spite	-	Vengeance of the Black Dusk	黑暮色复仇战	27804
+western-war-spite	-	Vengeance of the Red Dusk	红暮色复仇战	27805
+western-war-whisper-of-war	-	The Secret of the White Dusk	白暮色密战	27806
+western-war-whisper-of-war	-	The Secret of the Black Dusk	黑暮色密战	27807
+western-war-whisper-of-war	-	The Secret of the Red Dusk	红暮色密战	27808
+western-war-inspire	-	War of the White Dusk	白暮色旗帜之争	27809
+western-war-inspire	-	War of the Black Dusk	黑暮色旗帜之争	27810
+western-war-inspire	-	War of the Red Dusk	红暮色旗帜之争	27811
+western-city-places	-	Lightbrook	光明溪	27812
+western-city-places	-	Lightport	光明港湾	27813
+western-city-places	-	Lightwatch	光明哨	27814
+western-item	-	Lightguard	光明卫士	27815
+western-item	-	Lightsong	光明之歌	27816
+western-item	-	Lightheart	光明之心	27817
+western-item	-	Lightbane	光明之灾	27818
+western-item	-	Lightblade	光明之刃	27819
+western-religion	-	Order of the Light	光明教团	27820
+western-religion	-	Temple of the Light	光明神殿	27821
+western-religion	-	Faith of the Light	光明信仰	27822
+western-player	-	Light Keeper	光明守护者	27823
+western-player	-	Light Seeker	光明探寻者	27824
+western-player	-	Light Bearer	光明使者	27825
+western-war-spite	-	Vengeance of the White Light	白光明复仇战	27826
+western-war-spite	-	Vengeance of the Black Light	黑光明复仇战	27827
+western-war-spite	-	Vengeance of the Red Light	红光明复仇战	27828
+western-war-whisper-of-war	-	The Secret of the White Light	白光明密战	27829
+western-war-whisper-of-war	-	The Secret of the Black Light	黑光明密战	27830
+western-war-whisper-of-war	-	The Secret of the Red Light	红光明密战	27831
+western-war-inspire	-	War of the White Light	白光明旗帜之争	27832
+western-war-inspire	-	War of the Black Light	黑光明旗帜之争	27833
+western-war-inspire	-	War of the Red Light	红光明旗帜之争	27834
+western-item	-	Stormguard	风暴卫士	27835
+western-item	-	Stormsong	风暴之歌	27836
+western-item	-	Stormheart	风暴之心	27837
+western-item	-	Stormbane	风暴之灾	27838
+western-item	-	Stormblade	风暴之刃	27839
+western-religion	-	Order of the Storm	风暴教团	27840
+western-religion	-	Temple of the Storm	风暴神殿	27841
+western-religion	-	Faith of the Storm	风暴信仰	27842
+western-player	-	Storm Keeper	风暴守护者	27843
+western-player	-	Storm Seeker	风暴探寻者	27844
+western-player	-	Storm Bearer	风暴使者	27845
+western-war-spite	-	Vengeance of the White Storm	白风暴复仇战	27846
+western-war-spite	-	Vengeance of the Black Storm	黑风暴复仇战	27847
+western-war-spite	-	Vengeance of the Red Storm	红风暴复仇战	27848
+western-war-whisper-of-war	-	The Secret of the White Storm	白风暴密战	27849
+western-war-whisper-of-war	-	The Secret of the Black Storm	黑风暴密战	27850
+western-war-whisper-of-war	-	The Secret of the Red Storm	红风暴密战	27851
+western-war-inspire	-	War of the White Storm	白风暴旗帜之争	27852
+western-war-inspire	-	War of the Black Storm	黑风暴旗帜之争	27853
+western-war-inspire	-	War of the Red Storm	红风暴旗帜之争	27854
+western-item	-	Snowguard	雪卫士	27855
+western-item	-	Snowsong	雪之歌	27856
+western-item	-	Snowheart	雪之心	27857
+western-item	-	Snowbane	雪之灾	27858
+western-item	-	Snowblade	雪之刃	27859
+western-religion	-	Order of the Snow	雪教团	27860
+western-religion	-	Temple of the Snow	雪神殿	27861
+western-religion	-	Faith of the Snow	雪信仰	27862
+western-player	-	Snow Keeper	雪守护者	27863
+western-player	-	Snow Seeker	雪探寻者	27864
+western-player	-	Snow Bearer	雪使者	27865
+western-war-spite	-	Vengeance of the White Snow	白雪复仇战	27866
+western-war-spite	-	Vengeance of the Black Snow	黑雪复仇战	27867
+western-war-spite	-	Vengeance of the Red Snow	红雪复仇战	27868
+western-war-whisper-of-war	-	The Secret of the White Snow	白雪密战	27869
+western-war-whisper-of-war	-	The Secret of the Black Snow	黑雪密战	27870
+western-war-whisper-of-war	-	The Secret of the Red Snow	红雪密战	27871
+western-war-inspire	-	War of the White Snow	白雪旗帜之争	27872
+western-war-inspire	-	War of the Black Snow	黑雪旗帜之争	27873
+western-war-inspire	-	War of the Red Snow	红雪旗帜之争	27874
+western-item	-	Mistguard	雾卫士	27875
+western-item	-	Mistsong	雾之歌	27876
+western-item	-	Mistheart	雾之心	27877
+western-item	-	Mistbane	雾之灾	27878
+western-item	-	Mistblade	雾之刃	27879
+western-religion	-	Order of the Mist	雾教团	27880
+western-religion	-	Temple of the Mist	雾神殿	27881
+western-religion	-	Faith of the Mist	雾信仰	27882
+western-player	-	Mist Keeper	雾守护者	27883
+western-player	-	Mist Seeker	雾探寻者	27884
+western-player	-	Mist Bearer	雾使者	27885
+western-war-spite	-	Vengeance of the White Mist	白雾复仇战	27886
+western-war-spite	-	Vengeance of the Black Mist	黑雾复仇战	27887
+western-war-spite	-	Vengeance of the Red Mist	红雾复仇战	27888
+western-war-whisper-of-war	-	The Secret of the White Mist	白雾密战	27889
+western-war-whisper-of-war	-	The Secret of the Black Mist	黑雾密战	27890
+western-war-whisper-of-war	-	The Secret of the Red Mist	红雾密战	27891
+western-war-inspire	-	War of the White Mist	白雾旗帜之争	27892
+western-war-inspire	-	War of the Black Mist	黑雾旗帜之争	27893
+western-war-inspire	-	War of the Red Mist	红雾旗帜之争	27894
+western-item	-	Cloudguard	云卫士	27895
+western-item	-	Cloudsong	云之歌	27896
+western-item	-	Cloudheart	云之心	27897
+western-item	-	Cloudbane	云之灾	27898
+western-item	-	Cloudblade	云之刃	27899
+western-religion	-	Order of the Cloud	云教团	27900
+western-religion	-	Temple of the Cloud	云神殿	27901
+western-religion	-	Faith of the Cloud	云信仰	27902
+western-player	-	Cloud Keeper	云守护者	27903
+western-player	-	Cloud Seeker	云探寻者	27904
+western-player	-	Cloud Bearer	云使者	27905
+western-war-spite	-	Vengeance of the White Cloud	白云复仇战	27906
+western-war-spite	-	Vengeance of the Black Cloud	黑云复仇战	27907
+western-war-spite	-	Vengeance of the Red Cloud	红云复仇战	27908
+western-war-whisper-of-war	-	The Secret of the White Cloud	白云密战	27909
+western-war-whisper-of-war	-	The Secret of the Black Cloud	黑云密战	27910
+western-war-whisper-of-war	-	The Secret of the Red Cloud	红云密战	27911
+western-war-inspire	-	War of the White Cloud	白云旗帜之争	27912
+western-war-inspire	-	War of the Black Cloud	黑云旗帜之争	27913
+western-war-inspire	-	War of the Red Cloud	红云旗帜之争	27914
+western-item	-	Shadowguard	暗影卫士	27915
+western-item	-	Shadowsong	暗影之歌	27916
+western-item	-	Shadowheart	暗影之心	27917
+western-item	-	Shadowbane	暗影之灾	27918
+western-item	-	Shadowblade	暗影之刃	27919
+western-religion	-	Order of the Shadow	暗影教团	27920
+western-religion	-	Temple of the Shadow	暗影神殿	27921
+western-religion	-	Faith of the Shadow	暗影信仰	27922
+western-player	-	Shadow Keeper	暗影守护者	27923
+western-player	-	Shadow Seeker	暗影探寻者	27924
+western-player	-	Shadow Bearer	暗影使者	27925
+western-war-spite	-	Vengeance of the White Shadow	白暗影复仇战	27926
+western-war-spite	-	Vengeance of the Black Shadow	黑暗影复仇战	27927
+western-war-spite	-	Vengeance of the Red Shadow	红暗影复仇战	27928
+western-war-whisper-of-war	-	The Secret of the White Shadow	白暗影密战	27929
+western-war-whisper-of-war	-	The Secret of the Black Shadow	黑暗影密战	27930
+western-war-whisper-of-war	-	The Secret of the Red Shadow	红暗影密战	27931
+western-war-inspire	-	War of the White Shadow	白暗影旗帜之争	27932
+western-war-inspire	-	War of the Black Shadow	黑暗影旗帜之争	27933
+western-war-inspire	-	War of the Red Shadow	红暗影旗帜之争	27934
+western-book-economy-manual	-	A Study of Trade	贸易研究	27935
+western-book-economy-manual	-	An Introduction to Trade	贸易入门	27936
+western-book-economy-manual	-	Notes on Trade	贸易札记	27937
+western-book-economy-manual	-	The Book of Trade	贸易之书	27938
+western-book-economy-manual	-	A Guide to Trade	贸易指南	27939
+western-book-economy-manual	-	A Study of Taxes	税赋研究	27940
+western-book-economy-manual	-	An Introduction to Taxes	税赋入门	27941
+western-book-economy-manual	-	Notes on Taxes	税赋札记	27942
+western-book-economy-manual	-	The Book of Taxes	税赋之书	27943
+western-book-economy-manual	-	A Guide to Taxes	税赋指南	27944
+western-book-economy-manual	-	A Study of Coinage	铸币研究	27945
+western-book-economy-manual	-	An Introduction to Coinage	铸币入门	27946
+western-book-economy-manual	-	Notes on Coinage	铸币札记	27947
+western-book-economy-manual	-	The Book of Coinage	铸币之书	27948
+western-book-economy-manual	-	A Guide to Coinage	铸币指南	27949
+western-book-economy-manual	-	A Study of Markets	市场研究	27950
+western-book-economy-manual	-	An Introduction to Markets	市场入门	27951
+western-book-economy-manual	-	Notes on Markets	市场札记	27952
+western-book-economy-manual	-	The Book of Markets	市场之书	27953
+western-book-economy-manual	-	A Guide to Markets	市场指南	27954
+western-book-economy-manual	-	A Study of Grain	粮食研究	27955
+western-book-economy-manual	-	An Introduction to Grain	粮食入门	27956
+western-book-economy-manual	-	Notes on Grain	粮食札记	27957
+western-book-economy-manual	-	The Book of Grain	粮食之书	27958
+western-book-economy-manual	-	A Guide to Grain	粮食指南	27959
+western-book-economy-manual	-	A Study of Salt	食盐研究	27960
+western-book-economy-manual	-	An Introduction to Salt	食盐入门	27961
+western-book-economy-manual	-	Notes on Salt	食盐札记	27962
+western-book-economy-manual	-	The Book of Salt	食盐之书	27963
+western-book-economy-manual	-	A Guide to Salt	食盐指南	27964
+western-book-economy-manual	-	A Study of Money	货币研究	27965
+western-book-economy-manual	-	An Introduction to Money	货币入门	27966
+western-book-economy-manual	-	Notes on Money	货币札记	27967
+western-book-economy-manual	-	The Book of Money	货币之书	27968
+western-book-economy-manual	-	A Guide to Money	货币指南	27969
+western-book-economy-manual	-	A Study of Banking	银行研究	27970
+western-book-economy-manual	-	An Introduction to Banking	银行入门	27971
+western-book-economy-manual	-	Notes on Banking	银行札记	27972
+western-book-economy-manual	-	The Book of Banking	银行之书	27973
+western-book-economy-manual	-	A Guide to Banking	银行指南	27974
+western-book-economy-manual	-	A Study of Wool	羊毛研究	27975
+western-book-economy-manual	-	An Introduction to Wool	羊毛入门	27976
+western-book-economy-manual	-	Notes on Wool	羊毛札记	27977
+western-book-economy-manual	-	The Book of Wool	羊毛之书	27978
+western-book-economy-manual	-	A Guide to Wool	羊毛指南	27979
+western-book-economy-manual	-	A Study of Ports	港口研究	27980
+western-book-economy-manual	-	An Introduction to Ports	港口入门	27981
+western-book-economy-manual	-	Notes on Ports	港口札记	27982
+western-book-economy-manual	-	The Book of Ports	港口之书	27983
+western-book-economy-manual	-	A Guide to Ports	港口指南	27984
+western-book-stewardship-manual	-	A Study of Roads	道路研究	27985
+western-book-stewardship-manual	-	An Introduction to Roads	道路入门	27986
+western-book-stewardship-manual	-	Notes on Roads	道路札记	27987
+western-book-stewardship-manual	-	The Book of Roads	道路之书	27988
+western-book-stewardship-manual	-	A Guide to Roads	道路指南	27989
+western-book-stewardship-manual	-	A Study of Rivers	河道研究	27990
+western-book-stewardship-manual	-	An Introduction to Rivers	河道入门	27991
+western-book-stewardship-manual	-	Notes on Rivers	河道札记	27992
+western-book-stewardship-manual	-	The Book of Rivers	河道之书	27993
+western-book-stewardship-manual	-	A Guide to Rivers	河道指南	27994
+western-book-stewardship-manual	-	A Study of Law	律法研究	27995
+western-book-stewardship-manual	-	An Introduction to Law	律法入门	27996
+western-book-stewardship-manual	-	Notes on Law	律法札记	27997
+western-book-stewardship-manual	-	The Book of Law	律法之书	27998
+western-book-stewardship-manual	-	A Guide to Law	律法指南	27999
+western-book-stewardship-manual	-	A Study of Estates	领地研究	28000
+western-book-stewardship-manual	-	An Introduction to Estates	领地入门	28001
+western-book-stewardship-manual	-	Notes on Estates	领地札记	28002
+western-book-stewardship-manual	-	The Book of Estates	领地之书	28003
+western-book-stewardship-manual	-	A Guide to Estates	领地指南	28004
+western-book-stewardship-manual	-	A Study of Towns	城镇研究	28005
+western-book-stewardship-manual	-	An Introduction to Towns	城镇入门	28006
+western-book-stewardship-manual	-	Notes on Towns	城镇札记	28007
+western-book-stewardship-manual	-	The Book of Towns	城镇之书	28008
+western-book-stewardship-manual	-	A Guide to Towns	城镇指南	28009
+western-book-stewardship-manual	-	A Study of Farms	农庄研究	28010
+western-book-stewardship-manual	-	An Introduction to Farms	农庄入门	28011
+western-book-stewardship-manual	-	Notes on Farms	农庄札记	28012
+western-book-stewardship-manual	-	The Book of Farms	农庄之书	28013
+western-book-stewardship-manual	-	A Guide to Farms	农庄指南	28014
+western-book-stewardship-manual	-	A Study of Justice	司法研究	28015
+western-book-stewardship-manual	-	An Introduction to Justice	司法入门	28016
+western-book-stewardship-manual	-	Notes on Justice	司法札记	28017
+western-book-stewardship-manual	-	The Book of Justice	司法之书	28018
+western-book-stewardship-manual	-	A Guide to Justice	司法指南	28019
+western-book-stewardship-manual	-	A Study of Canals	运河研究	28020
+western-book-stewardship-manual	-	An Introduction to Canals	运河入门	28021
+western-book-stewardship-manual	-	Notes on Canals	运河札记	28022
+western-book-stewardship-manual	-	The Book of Canals	运河之书	28023
+western-book-stewardship-manual	-	A Guide to Canals	运河指南	28024
+western-book-stewardship-manual	-	A Study of Guilds	行会研究	28025
+western-book-stewardship-manual	-	An Introduction to Guilds	行会入门	28026
+western-book-stewardship-manual	-	Notes on Guilds	行会札记	28027
+western-book-stewardship-manual	-	The Book of Guilds	行会之书	28028
+western-book-stewardship-manual	-	A Guide to Guilds	行会指南	28029
+western-book-stewardship-manual	-	A Study of Schools	学校研究	28030
+western-book-stewardship-manual	-	An Introduction to Schools	学校入门	28031
+western-book-stewardship-manual	-	Notes on Schools	学校札记	28032
+western-book-stewardship-manual	-	The Book of Schools	学校之书	28033
+western-book-stewardship-manual	-	A Guide to Schools	学校指南	28034
+western-book-diplomacy-manual	-	A Study of Treaties	缔约研究	28035
+western-book-diplomacy-manual	-	An Introduction to Treaties	缔约入门	28036
+western-book-diplomacy-manual	-	Notes on Treaties	缔约札记	28037
+western-book-diplomacy-manual	-	The Book of Treaties	缔约之书	28038
+western-book-diplomacy-manual	-	A Guide to Treaties	缔约指南	28039
+western-book-diplomacy-manual	-	A Study of Envoys	使臣研究	28040
+western-book-diplomacy-manual	-	An Introduction to Envoys	使臣入门	28041
+western-book-diplomacy-manual	-	Notes on Envoys	使臣札记	28042
+western-book-diplomacy-manual	-	The Book of Envoys	使臣之书	28043
+western-book-diplomacy-manual	-	A Guide to Envoys	使臣指南	28044
+western-book-diplomacy-manual	-	A Study of Truces	休战研究	28045
+western-book-diplomacy-manual	-	An Introduction to Truces	休战入门	28046
+western-book-diplomacy-manual	-	Notes on Truces	休战札记	28047
+western-book-diplomacy-manual	-	The Book of Truces	休战之书	28048
+western-book-diplomacy-manual	-	A Guide to Truces	休战指南	28049
+western-book-diplomacy-manual	-	A Study of Embassies	使馆研究	28050
+western-book-diplomacy-manual	-	An Introduction to Embassies	使馆入门	28051
+western-book-diplomacy-manual	-	Notes on Embassies	使馆札记	28052
+western-book-diplomacy-manual	-	The Book of Embassies	使馆之书	28053
+western-book-diplomacy-manual	-	A Guide to Embassies	使馆指南	28054
+western-book-diplomacy-manual	-	A Study of Diplomacy	外交研究	28055
+western-book-diplomacy-manual	-	An Introduction to Diplomacy	外交入门	28056
+western-book-diplomacy-manual	-	Notes on Diplomacy	外交札记	28057
+western-book-diplomacy-manual	-	The Book of Diplomacy	外交之书	28058
+western-book-diplomacy-manual	-	A Guide to Diplomacy	外交指南	28059
+western-book-diplomacy-manual	-	A Study of Alliances	结盟研究	28060
+western-book-diplomacy-manual	-	An Introduction to Alliances	结盟入门	28061
+western-book-diplomacy-manual	-	Notes on Alliances	结盟札记	28062
+western-book-diplomacy-manual	-	The Book of Alliances	结盟之书	28063
+western-book-diplomacy-manual	-	A Guide to Alliances	结盟指南	28064
+western-book-diplomacy-manual	-	A Study of Mediation	调停研究	28065
+western-book-diplomacy-manual	-	An Introduction to Mediation	调停入门	28066
+western-book-diplomacy-manual	-	Notes on Mediation	调停札记	28067
+western-book-diplomacy-manual	-	The Book of Mediation	调停之书	28068
+western-book-diplomacy-manual	-	A Guide to Mediation	调停指南	28069
+western-book-diplomacy-manual	-	A Study of Peace	和平研究	28070
+western-book-diplomacy-manual	-	An Introduction to Peace	和平入门	28071
+western-book-diplomacy-manual	-	Notes on Peace	和平札记	28072
+western-book-diplomacy-manual	-	The Book of Peace	和平之书	28073
+western-book-diplomacy-manual	-	A Guide to Peace	和平指南	28074
+western-book-diplomacy-manual	-	A Study of Courts	宫廷研究	28075
+western-book-diplomacy-manual	-	An Introduction to Courts	宫廷入门	28076
+western-book-diplomacy-manual	-	Notes on Courts	宫廷札记	28077
+western-book-diplomacy-manual	-	The Book of Courts	宫廷之书	28078
+western-book-diplomacy-manual	-	A Guide to Courts	宫廷指南	28079
+western-book-diplomacy-manual	-	A Study of Pacts	盟约研究	28080
+western-book-diplomacy-manual	-	An Introduction to Pacts	盟约入门	28081
+western-book-diplomacy-manual	-	Notes on Pacts	盟约札记	28082
+western-book-diplomacy-manual	-	The Book of Pacts	盟约之书	28083
+western-book-diplomacy-manual	-	A Guide to Pacts	盟约指南	28084
+western-book-warfare-manual	-	A Study of Sieges	围城研究	28085
+western-book-warfare-manual	-	An Introduction to Sieges	围城入门	28086
+western-book-warfare-manual	-	Notes on Sieges	围城札记	28087
+western-book-warfare-manual	-	The Book of Sieges	围城之书	28088
+western-book-warfare-manual	-	A Guide to Sieges	围城指南	28089
+western-book-warfare-manual	-	A Study of Scouts	斥候研究	28090
+western-book-warfare-manual	-	An Introduction to Scouts	斥候入门	28091
+western-book-warfare-manual	-	Notes on Scouts	斥候札记	28092
+western-book-warfare-manual	-	The Book of Scouts	斥候之书	28093
+western-book-warfare-manual	-	A Guide to Scouts	斥候指南	28094
+western-book-warfare-manual	-	A Study of Forts	要塞研究	28095
+western-book-warfare-manual	-	An Introduction to Forts	要塞入门	28096
+western-book-warfare-manual	-	Notes on Forts	要塞札记	28097
+western-book-warfare-manual	-	The Book of Forts	要塞之书	28098
+western-book-warfare-manual	-	A Guide to Forts	要塞指南	28099
+western-book-warfare-manual	-	A Study of Strategy	战略研究	28100
+western-book-warfare-manual	-	An Introduction to Strategy	战略入门	28101
+western-book-warfare-manual	-	Notes on Strategy	战略札记	28102
+western-book-warfare-manual	-	The Book of Strategy	战略之书	28103
+western-book-warfare-manual	-	A Guide to Strategy	战略指南	28104
+western-book-warfare-manual	-	A Study of Archery	射术研究	28105
+western-book-warfare-manual	-	An Introduction to Archery	射术入门	28106
+western-book-warfare-manual	-	Notes on Archery	射术札记	28107
+western-book-warfare-manual	-	The Book of Archery	射术之书	28108
+western-book-warfare-manual	-	A Guide to Archery	射术指南	28109
+western-book-warfare-manual	-	A Study of Armies	军队研究	28110
+western-book-warfare-manual	-	An Introduction to Armies	军队入门	28111
+western-book-warfare-manual	-	Notes on Armies	军队札记	28112
+western-book-warfare-manual	-	The Book of Armies	军队之书	28113
+western-book-warfare-manual	-	A Guide to Armies	军队指南	28114
+western-book-warfare-manual	-	A Study of Ships	战舰研究	28115
+western-book-warfare-manual	-	An Introduction to Ships	战舰入门	28116
+western-book-warfare-manual	-	Notes on Ships	战舰札记	28117
+western-book-warfare-manual	-	The Book of Ships	战舰之书	28118
+western-book-warfare-manual	-	A Guide to Ships	战舰指南	28119
+western-book-warfare-manual	-	A Study of Cavalry	骑兵研究	28120
+western-book-warfare-manual	-	An Introduction to Cavalry	骑兵入门	28121
+western-book-warfare-manual	-	Notes on Cavalry	骑兵札记	28122
+western-book-warfare-manual	-	The Book of Cavalry	骑兵之书	28123
+western-book-warfare-manual	-	A Guide to Cavalry	骑兵指南	28124
+western-book-warfare-manual	-	A Study of Infantry	步兵研究	28125
+western-book-warfare-manual	-	An Introduction to Infantry	步兵入门	28126
+western-book-warfare-manual	-	Notes on Infantry	步兵札记	28127
+western-book-warfare-manual	-	The Book of Infantry	步兵之书	28128
+western-book-warfare-manual	-	A Guide to Infantry	步兵指南	28129
+western-book-warfare-manual	-	A Study of Logistics	补给研究	28130
+western-book-warfare-manual	-	An Introduction to Logistics	补给入门	28131
+western-book-warfare-manual	-	Notes on Logistics	补给札记	28132
+western-book-warfare-manual	-	The Book of Logistics	补给之书	28133
+western-book-warfare-manual	-	A Guide to Logistics	补给指南	28134
+western-book-math	-	A Study of Numbers	数论研究	28135
+western-book-math	-	An Introduction to Numbers	数论入门	28136
+western-book-math	-	Notes on Numbers	数论札记	28137
+western-book-math	-	The Book of Numbers	数论之书	28138
+western-book-math	-	A Guide to Numbers	数论指南	28139
+western-book-math	-	A Study of Measures	度量研究	28140
+western-book-math	-	An Introduction to Measures	度量入门	28141
+western-book-math	-	Notes on Measures	度量札记	28142
+western-book-math	-	The Book of Measures	度量之书	28143
+western-book-math	-	A Guide to Measures	度量指南	28144
+western-book-math	-	A Study of Geometry	几何研究	28145
+western-book-math	-	An Introduction to Geometry	几何入门	28146
+western-book-math	-	Notes on Geometry	几何札记	28147
+western-book-math	-	The Book of Geometry	几何之书	28148
+western-book-math	-	A Guide to Geometry	几何指南	28149
+western-book-math	-	A Study of Arithmetic	算术研究	28150
+western-book-math	-	An Introduction to Arithmetic	算术入门	28151
+western-book-math	-	Notes on Arithmetic	算术札记	28152
+western-book-math	-	The Book of Arithmetic	算术之书	28153
+western-book-math	-	A Guide to Arithmetic	算术指南	28154
+western-book-math	-	A Study of Algebra	代数研究	28155
+western-book-math	-	An Introduction to Algebra	代数入门	28156
+western-book-math	-	Notes on Algebra	代数札记	28157
+western-book-math	-	The Book of Algebra	代数之书	28158
+western-book-math	-	A Guide to Algebra	代数指南	28159
+western-book-math	-	A Study of Fractions	分数研究	28160
+western-book-math	-	An Introduction to Fractions	分数入门	28161
+western-book-math	-	Notes on Fractions	分数札记	28162
+western-book-math	-	The Book of Fractions	分数之书	28163
+western-book-math	-	A Guide to Fractions	分数指南	28164
+western-book-math	-	A Study of Proportion	比例研究	28165
+western-book-math	-	An Introduction to Proportion	比例入门	28166
+western-book-math	-	Notes on Proportion	比例札记	28167
+western-book-math	-	The Book of Proportion	比例之书	28168
+western-book-math	-	A Guide to Proportion	比例指南	28169
+western-book-math	-	A Study of Triangles	三角形研究	28170
+western-book-math	-	An Introduction to Triangles	三角形入门	28171
+western-book-math	-	Notes on Triangles	三角形札记	28172
+western-book-math	-	The Book of Triangles	三角形之书	28173
+western-book-math	-	A Guide to Triangles	三角形指南	28174
+western-book-math	-	A Study of Angles	角度研究	28175
+western-book-math	-	An Introduction to Angles	角度入门	28176
+western-book-math	-	Notes on Angles	角度札记	28177
+western-book-math	-	The Book of Angles	角度之书	28178
+western-book-math	-	A Guide to Angles	角度指南	28179
+western-book-math	-	A Study of Circles	圆形研究	28180
+western-book-math	-	An Introduction to Circles	圆形入门	28181
+western-book-math	-	Notes on Circles	圆形札记	28182
+western-book-math	-	The Book of Circles	圆形之书	28183
+western-book-math	-	A Guide to Circles	圆形指南	28184
+western-book-biology	-	A Study of Beasts	走兽研究	28185
+western-book-biology	-	An Introduction to Beasts	走兽入门	28186
+western-book-biology	-	Notes on Beasts	走兽札记	28187
+western-book-biology	-	The Book of Beasts	走兽之书	28188
+western-book-biology	-	A Guide to Beasts	走兽指南	28189
+western-book-biology	-	A Study of Fishes	鱼类研究	28190
+western-book-biology	-	An Introduction to Fishes	鱼类入门	28191
+western-book-biology	-	Notes on Fishes	鱼类札记	28192
+western-book-biology	-	The Book of Fishes	鱼类之书	28193
+western-book-biology	-	A Guide to Fishes	鱼类指南	28194
+western-book-biology	-	A Study of Herbs	药草研究	28195
+western-book-biology	-	An Introduction to Herbs	药草入门	28196
+western-book-biology	-	Notes on Herbs	药草札记	28197
+western-book-biology	-	The Book of Herbs	药草之书	28198
+western-book-biology	-	A Guide to Herbs	药草指南	28199
+western-book-biology	-	A Study of Birds	鸟类研究	28200
+western-book-biology	-	An Introduction to Birds	鸟类入门	28201
+western-book-biology	-	Notes on Birds	鸟类札记	28202
+western-book-biology	-	The Book of Birds	鸟类之书	28203
+western-book-biology	-	A Guide to Birds	鸟类指南	28204
+western-book-biology	-	A Study of Flowers	鲜花研究	28205
+western-book-biology	-	An Introduction to Flowers	鲜花入门	28206
+western-book-biology	-	Notes on Flowers	鲜花札记	28207
+western-book-biology	-	The Book of Flowers	鲜花之书	28208
+western-book-biology	-	A Guide to Flowers	鲜花指南	28209
+western-book-biology	-	A Study of Whales	鲸类研究	28210
+western-book-biology	-	An Introduction to Whales	鲸类入门	28211
+western-book-biology	-	Notes on Whales	鲸类札记	28212
+western-book-biology	-	The Book of Whales	鲸类之书	28213
+western-book-biology	-	A Guide to Whales	鲸类指南	28214
+western-book-biology	-	A Study of Insects	昆虫研究	28215
+western-book-biology	-	An Introduction to Insects	昆虫入门	28216
+western-book-biology	-	Notes on Insects	昆虫札记	28217
+western-book-biology	-	The Book of Insects	昆虫之书	28218
+western-book-biology	-	A Guide to Insects	昆虫指南	28219
+western-book-biology	-	A Study of Butterflies	蝴蝶研究	28220
+western-book-biology	-	An Introduction to Butterflies	蝴蝶入门	28221
+western-book-biology	-	Notes on Butterflies	蝴蝶札记	28222
+western-book-biology	-	The Book of Butterflies	蝴蝶之书	28223
+western-book-biology	-	A Guide to Butterflies	蝴蝶指南	28224
+western-book-biology	-	A Study of Spiders	蜘蛛研究	28225
+western-book-biology	-	An Introduction to Spiders	蜘蛛入门	28226
+western-book-biology	-	Notes on Spiders	蜘蛛札记	28227
+western-book-biology	-	The Book of Spiders	蜘蛛之书	28228
+western-book-biology	-	A Guide to Spiders	蜘蛛指南	28229
+western-book-biology	-	A Study of Snakes	蛇类研究	28230
+western-book-biology	-	An Introduction to Snakes	蛇类入门	28231
+western-book-biology	-	Notes on Snakes	蛇类札记	28232
+western-book-biology	-	The Book of Snakes	蛇类之书	28233
+western-book-biology	-	A Guide to Snakes	蛇类指南	28234
+western-book-fable	-	The Fox and the Bear	狐狸与熊	28235
+western-book-fable	-	The Fox and the Lion	狐狸与狮子	28236
+western-book-fable	-	The Fox and the King	狐狸与国王	28237
+western-book-fable	-	The Fox and the Hunter	狐狸与猎人	28238
+western-book-fable	-	The Fox and the Crow	狐狸与乌鸦	28239
+western-book-fable	-	The Fox and the Goat	狐狸与山羊	28240
+western-book-fable	-	The Stag and the Bear	雄鹿与熊	28241
+western-book-fable	-	The Stag and the Lion	雄鹿与狮子	28242
+western-book-fable	-	The Stag and the King	雄鹿与国王	28243
+western-book-fable	-	The Stag and the Hunter	雄鹿与猎人	28244
+western-book-fable	-	The Stag and the Crow	雄鹿与乌鸦	28245
+western-book-fable	-	The Stag and the Goat	雄鹿与山羊	28246
+western-book-fable	-	The Toad and the Bear	蟾蜍与熊	28247
+western-book-fable	-	The Toad and the Lion	蟾蜍与狮子	28248
+western-book-fable	-	The Toad and the King	蟾蜍与国王	28249
+western-book-fable	-	The Toad and the Hunter	蟾蜍与猎人	28250
+western-book-fable	-	The Toad and the Crow	蟾蜍与乌鸦	28251
+western-book-fable	-	The Toad and the Goat	蟾蜍与山羊	28252
+western-book-fable	-	The Sparrow and the Bear	麻雀与熊	28253
+western-book-fable	-	The Sparrow and the Lion	麻雀与狮子	28254
+western-book-fable	-	The Sparrow and the King	麻雀与国王	28255
+western-book-fable	-	The Sparrow and the Hunter	麻雀与猎人	28256
+western-book-fable	-	The Sparrow and the Crow	麻雀与乌鸦	28257
+western-book-fable	-	The Sparrow and the Goat	麻雀与山羊	28258
+western-book-fable	-	The Wolf and the Bear	狼与熊	28259
+western-book-fable	-	The Wolf and the Lion	狼与狮子	28260
+western-book-fable	-	The Wolf and the King	狼与国王	28261
+western-book-fable	-	The Wolf and the Hunter	狼与猎人	28262
+western-book-fable	-	The Wolf and the Crow	狼与乌鸦	28263
+western-book-fable	-	The Wolf and the Goat	狼与山羊	28264
+western-book-fable	-	The Owl and the Bear	猫头鹰与熊	28265
+western-book-fable	-	The Owl and the Lion	猫头鹰与狮子	28266
+western-book-fable	-	The Owl and the King	猫头鹰与国王	28267
+western-book-fable	-	The Owl and the Hunter	猫头鹰与猎人	28268
+western-book-fable	-	The Owl and the Crow	猫头鹰与乌鸦	28269
+western-book-fable	-	The Owl and the Goat	猫头鹰与山羊	28270
+western-book-fable	-	The Dog and the Bear	狗与熊	28271
+western-book-fable	-	The Dog and the Lion	狗与狮子	28272
+western-book-fable	-	The Dog and the King	狗与国王	28273
+western-book-fable	-	The Dog and the Hunter	狗与猎人	28274
+western-book-fable	-	The Dog and the Crow	狗与乌鸦	28275
+western-book-fable	-	The Dog and the Goat	狗与山羊	28276
+western-book-fable	-	The Mouse and the Bear	老鼠与熊	28277
+western-book-fable	-	The Mouse and the Lion	老鼠与狮子	28278
+western-book-fable	-	The Mouse and the King	老鼠与国王	28279
+western-book-fable	-	The Mouse and the Hunter	老鼠与猎人	28280
+western-book-fable	-	The Mouse and the Crow	老鼠与乌鸦	28281
+western-book-fable	-	The Mouse and the Goat	老鼠与山羊	28282
+western-motto-clan	-	Remember Our Hearth	铭记我们的炉火	28283
+western-motto	-	Remember Our Hearth	铭记我们的炉火	28284
+western-motto-clan	-	Defend Our Hearth	守护我们的炉火	28285
+western-motto	-	Defend Our Hearth	守护我们的炉火	28286
+western-motto-clan	-	Honour Our Hearth	尊重我们的炉火	28287
+western-motto	-	Honour Our Hearth	尊重我们的炉火	28288
+western-motto-clan	-	Protect Our Hearth	保护我们的炉火	28289
+western-motto	-	Protect Our Hearth	保护我们的炉火	28290
+western-motto-clan	-	Cherish Our Hearth	珍惜我们的炉火	28291
+western-motto	-	Cherish Our Hearth	珍惜我们的炉火	28292
+western-motto-clan	-	Remember Our Kin	铭记我们的亲族	28293
+western-motto	-	Remember Our Kin	铭记我们的亲族	28294
+western-motto-clan	-	Defend Our Kin	守护我们的亲族	28295
+western-motto	-	Defend Our Kin	守护我们的亲族	28296
+western-motto-clan	-	Honour Our Kin	尊重我们的亲族	28297
+western-motto	-	Honour Our Kin	尊重我们的亲族	28298
+western-motto-clan	-	Protect Our Kin	保护我们的亲族	28299
+western-motto	-	Protect Our Kin	保护我们的亲族	28300
+western-motto-clan	-	Cherish Our Kin	珍惜我们的亲族	28301
+western-motto	-	Cherish Our Kin	珍惜我们的亲族	28302
+western-motto-clan	-	Remember Our Ancestors	铭记我们的先辈	28303
+western-motto	-	Remember Our Ancestors	铭记我们的先辈	28304
+western-motto-clan	-	Defend Our Ancestors	守护我们的先辈	28305
+western-motto	-	Defend Our Ancestors	守护我们的先辈	28306
+western-motto-clan	-	Honour Our Ancestors	尊重我们的先辈	28307
+western-motto	-	Honour Our Ancestors	尊重我们的先辈	28308
+western-motto-clan	-	Protect Our Ancestors	保护我们的先辈	28309
+western-motto	-	Protect Our Ancestors	保护我们的先辈	28310
+western-motto-clan	-	Cherish Our Ancestors	珍惜我们的先辈	28311
+western-motto	-	Cherish Our Ancestors	珍惜我们的先辈	28312
+western-motto-clan	-	Remember Our Home	铭记我们的家园	28313
+western-motto	-	Remember Our Home	铭记我们的家园	28314
+western-motto-clan	-	Defend Our Home	守护我们的家园	28315
+western-motto	-	Defend Our Home	守护我们的家园	28316
+western-motto-clan	-	Honour Our Home	尊重我们的家园	28317
+western-motto	-	Honour Our Home	尊重我们的家园	28318
+western-motto-clan	-	Protect Our Home	保护我们的家园	28319
+western-motto	-	Protect Our Home	保护我们的家园	28320
+western-motto-clan	-	Cherish Our Home	珍惜我们的家园	28321
+western-motto	-	Cherish Our Home	珍惜我们的家园	28322
+western-motto-clan	-	Remember Our Name	铭记我们的家名	28323
+western-motto	-	Remember Our Name	铭记我们的家名	28324
+western-motto-clan	-	Defend Our Name	守护我们的家名	28325
+western-motto	-	Defend Our Name	守护我们的家名	28326
+western-motto-clan	-	Honour Our Name	尊重我们的家名	28327
+western-motto	-	Honour Our Name	尊重我们的家名	28328
+western-motto-clan	-	Protect Our Name	保护我们的家名	28329
+western-motto	-	Protect Our Name	保护我们的家名	28330
+western-motto-clan	-	Cherish Our Name	珍惜我们的家名	28331
+western-motto	-	Cherish Our Name	珍惜我们的家名	28332
+western-motto-clan	-	Remember Our Honour	铭记我们的荣耀	28333
+western-motto	-	Remember Our Honour	铭记我们的荣耀	28334
+western-motto-clan	-	Defend Our Honour	守护我们的荣耀	28335
+western-motto	-	Defend Our Honour	守护我们的荣耀	28336
+western-motto-clan	-	Honour Our Honour	尊重我们的荣耀	28337
+western-motto	-	Honour Our Honour	尊重我们的荣耀	28338
+western-motto-clan	-	Protect Our Honour	保护我们的荣耀	28339
+western-motto	-	Protect Our Honour	保护我们的荣耀	28340
+western-motto-clan	-	Cherish Our Honour	珍惜我们的荣耀	28341
+western-motto	-	Cherish Our Honour	珍惜我们的荣耀	28342
+western-motto-clan	-	Remember Our Pledge	铭记我们的承诺	28343
+western-motto	-	Remember Our Pledge	铭记我们的承诺	28344
+western-motto-clan	-	Defend Our Pledge	守护我们的承诺	28345
+western-motto	-	Defend Our Pledge	守护我们的承诺	28346
+western-motto-clan	-	Honour Our Pledge	尊重我们的承诺	28347
+western-motto	-	Honour Our Pledge	尊重我们的承诺	28348
+western-motto-clan	-	Protect Our Pledge	保护我们的承诺	28349
+western-motto	-	Protect Our Pledge	保护我们的承诺	28350
+western-motto-clan	-	Cherish Our Pledge	珍惜我们的承诺	28351
+western-motto	-	Cherish Our Pledge	珍惜我们的承诺	28352
+western-motto-kingdom	-	Remember Our Crown	铭记我们的王冠	28353
+western-motto	-	Remember Our Crown	铭记我们的王冠	28354
+western-motto-kingdom	-	Defend Our Crown	守护我们的王冠	28355
+western-motto	-	Defend Our Crown	守护我们的王冠	28356
+western-motto-kingdom	-	Honour Our Crown	尊重我们的王冠	28357
+western-motto	-	Honour Our Crown	尊重我们的王冠	28358
+western-motto-kingdom	-	Protect Our Crown	保护我们的王冠	28359
+western-motto	-	Protect Our Crown	保护我们的王冠	28360
+western-motto-kingdom	-	Cherish Our Crown	珍惜我们的王冠	28361
+western-motto	-	Cherish Our Crown	珍惜我们的王冠	28362
+western-motto-kingdom	-	Remember Our Realm	铭记我们的王国	28363
+western-motto	-	Remember Our Realm	铭记我们的王国	28364
+western-motto-kingdom	-	Defend Our Realm	守护我们的王国	28365
+western-motto	-	Defend Our Realm	守护我们的王国	28366
+western-motto-kingdom	-	Honour Our Realm	尊重我们的王国	28367
+western-motto	-	Honour Our Realm	尊重我们的王国	28368
+western-motto-kingdom	-	Protect Our Realm	保护我们的王国	28369
+western-motto	-	Protect Our Realm	保护我们的王国	28370
+western-motto-kingdom	-	Cherish Our Realm	珍惜我们的王国	28371
+western-motto	-	Cherish Our Realm	珍惜我们的王国	28372
+western-motto-kingdom	-	Remember Our Land	铭记我们的国土	28373
+western-motto	-	Remember Our Land	铭记我们的国土	28374
+western-motto-kingdom	-	Defend Our Land	守护我们的国土	28375
+western-motto	-	Defend Our Land	守护我们的国土	28376
+western-motto-kingdom	-	Honour Our Land	尊重我们的国土	28377
+western-motto	-	Honour Our Land	尊重我们的国土	28378
+western-motto-kingdom	-	Protect Our Land	保护我们的国土	28379
+western-motto	-	Protect Our Land	保护我们的国土	28380
+western-motto-kingdom	-	Cherish Our Land	珍惜我们的国土	28381
+western-motto	-	Cherish Our Land	珍惜我们的国土	28382
+western-motto-kingdom	-	Remember Our People	铭记我们的人民	28383
+western-motto	-	Remember Our People	铭记我们的人民	28384
+western-motto-kingdom	-	Defend Our People	守护我们的人民	28385
+western-motto	-	Defend Our People	守护我们的人民	28386
+western-motto-kingdom	-	Honour Our People	尊重我们的人民	28387
+western-motto	-	Honour Our People	尊重我们的人民	28388
+western-motto-kingdom	-	Protect Our People	保护我们的人民	28389
+western-motto	-	Protect Our People	保护我们的人民	28390
+western-motto-kingdom	-	Cherish Our People	珍惜我们的人民	28391
+western-motto	-	Cherish Our People	珍惜我们的人民	28392
+western-motto-kingdom	-	Remember Our Shores	铭记我们的海岸	28393
+western-motto	-	Remember Our Shores	铭记我们的海岸	28394
+western-motto-kingdom	-	Defend Our Shores	守护我们的海岸	28395
+western-motto	-	Defend Our Shores	守护我们的海岸	28396
+western-motto-kingdom	-	Honour Our Shores	尊重我们的海岸	28397
+western-motto	-	Honour Our Shores	尊重我们的海岸	28398
+western-motto-kingdom	-	Protect Our Shores	保护我们的海岸	28399
+western-motto	-	Protect Our Shores	保护我们的海岸	28400
+western-motto-kingdom	-	Cherish Our Shores	珍惜我们的海岸	28401
+western-motto	-	Cherish Our Shores	珍惜我们的海岸	28402
+western-motto-kingdom	-	Remember Our Laws	铭记我们的律法	28403
+western-motto	-	Remember Our Laws	铭记我们的律法	28404
+western-motto-kingdom	-	Defend Our Laws	守护我们的律法	28405
+western-motto	-	Defend Our Laws	守护我们的律法	28406
+western-motto-kingdom	-	Honour Our Laws	尊重我们的律法	28407
+western-motto	-	Honour Our Laws	尊重我们的律法	28408
+western-motto-kingdom	-	Protect Our Laws	保护我们的律法	28409
+western-motto	-	Protect Our Laws	保护我们的律法	28410
+western-motto-kingdom	-	Cherish Our Laws	珍惜我们的律法	28411
+western-motto	-	Cherish Our Laws	珍惜我们的律法	28412
+western-motto-kingdom	-	Remember Our Freedom	铭记我们的自由	28413
+western-motto	-	Remember Our Freedom	铭记我们的自由	28414
+western-motto-kingdom	-	Defend Our Freedom	守护我们的自由	28415
+western-motto	-	Defend Our Freedom	守护我们的自由	28416
+western-motto-kingdom	-	Honour Our Freedom	尊重我们的自由	28417
+western-motto	-	Honour Our Freedom	尊重我们的自由	28418
+western-motto-kingdom	-	Protect Our Freedom	保护我们的自由	28419
+western-motto	-	Protect Our Freedom	保护我们的自由	28420
+western-motto-kingdom	-	Cherish Our Freedom	珍惜我们的自由	28421
+western-motto	-	Cherish Our Freedom	珍惜我们的自由	28422
+western-motto-alliance	-	Remember Our Oath	铭记我们的誓约	28423
+western-motto	-	Remember Our Oath	铭记我们的誓约	28424
+western-motto-alliance	-	Defend Our Oath	守护我们的誓约	28425
+western-motto	-	Defend Our Oath	守护我们的誓约	28426
+western-motto-alliance	-	Honour Our Oath	尊重我们的誓约	28427
+western-motto	-	Honour Our Oath	尊重我们的誓约	28428
+western-motto-alliance	-	Protect Our Oath	保护我们的誓约	28429
+western-motto	-	Protect Our Oath	保护我们的誓约	28430
+western-motto-alliance	-	Cherish Our Oath	珍惜我们的誓约	28431
+western-motto	-	Cherish Our Oath	珍惜我们的誓约	28432
+western-motto-alliance	-	Remember Our Peace	铭记我们的和平	28433
+western-motto	-	Remember Our Peace	铭记我们的和平	28434
+western-motto-alliance	-	Defend Our Peace	守护我们的和平	28435
+western-motto	-	Defend Our Peace	守护我们的和平	28436
+western-motto-alliance	-	Honour Our Peace	尊重我们的和平	28437
+western-motto	-	Honour Our Peace	尊重我们的和平	28438
+western-motto-alliance	-	Protect Our Peace	保护我们的和平	28439
+western-motto	-	Protect Our Peace	保护我们的和平	28440
+western-motto-alliance	-	Cherish Our Peace	珍惜我们的和平	28441
+western-motto	-	Cherish Our Peace	珍惜我们的和平	28442
+western-motto-alliance	-	Remember Our Pact	铭记我们的盟约	28443
+western-motto	-	Remember Our Pact	铭记我们的盟约	28444
+western-motto-alliance	-	Defend Our Pact	守护我们的盟约	28445
+western-motto	-	Defend Our Pact	守护我们的盟约	28446
+western-motto-alliance	-	Honour Our Pact	尊重我们的盟约	28447
+western-motto	-	Honour Our Pact	尊重我们的盟约	28448
+western-motto-alliance	-	Protect Our Pact	保护我们的盟约	28449
+western-motto	-	Protect Our Pact	保护我们的盟约	28450
+western-motto-alliance	-	Cherish Our Pact	珍惜我们的盟约	28451
+western-motto	-	Cherish Our Pact	珍惜我们的盟约	28452
+western-motto-alliance	-	Remember Our Friends	铭记我们的朋友	28453
+western-motto	-	Remember Our Friends	铭记我们的朋友	28454
+western-motto-alliance	-	Defend Our Friends	守护我们的朋友	28455
+western-motto	-	Defend Our Friends	守护我们的朋友	28456
+western-motto-alliance	-	Honour Our Friends	尊重我们的朋友	28457
+western-motto	-	Honour Our Friends	尊重我们的朋友	28458
+western-motto-alliance	-	Protect Our Friends	保护我们的朋友	28459
+western-motto	-	Protect Our Friends	保护我们的朋友	28460
+western-motto-alliance	-	Cherish Our Friends	珍惜我们的朋友	28461
+western-motto	-	Cherish Our Friends	珍惜我们的朋友	28462
+western-motto-alliance	-	Remember Our Unity	铭记我们的团结	28463
+western-motto	-	Remember Our Unity	铭记我们的团结	28464
+western-motto-alliance	-	Defend Our Unity	守护我们的团结	28465
+western-motto	-	Defend Our Unity	守护我们的团结	28466
+western-motto-alliance	-	Honour Our Unity	尊重我们的团结	28467
+western-motto	-	Honour Our Unity	尊重我们的团结	28468
+western-motto-alliance	-	Protect Our Unity	保护我们的团结	28469
+western-motto	-	Protect Our Unity	保护我们的团结	28470
+western-motto-alliance	-	Cherish Our Unity	珍惜我们的团结	28471
+western-motto	-	Cherish Our Unity	珍惜我们的团结	28472
+western-motto-alliance	-	Remember Our Cause	铭记我们的事业	28473
+western-motto	-	Remember Our Cause	铭记我们的事业	28474
+western-motto-alliance	-	Defend Our Cause	守护我们的事业	28475
+western-motto	-	Defend Our Cause	守护我们的事业	28476
+western-motto-alliance	-	Honour Our Cause	尊重我们的事业	28477
+western-motto	-	Honour Our Cause	尊重我们的事业	28478
+western-motto-alliance	-	Protect Our Cause	保护我们的事业	28479
+western-motto	-	Protect Our Cause	保护我们的事业	28480
+western-motto-alliance	-	Cherish Our Cause	珍惜我们的事业	28481
+western-motto	-	Cherish Our Cause	珍惜我们的事业	28482
+western-motto-alliance	-	Remember Our Faith	铭记我们的信念	28483
+western-motto	-	Remember Our Faith	铭记我们的信念	28484
+western-motto-alliance	-	Defend Our Faith	守护我们的信念	28485
+western-motto	-	Defend Our Faith	守护我们的信念	28486
+western-motto-alliance	-	Honour Our Faith	尊重我们的信念	28487
+western-motto	-	Honour Our Faith	尊重我们的信念	28488
+western-motto-alliance	-	Protect Our Faith	保护我们的信念	28489
+western-motto	-	Protect Our Faith	保护我们的信念	28490
+western-motto-alliance	-	Cherish Our Faith	珍惜我们的信念	28491
+western-motto	-	Cherish Our Faith	珍惜我们的信念	28492

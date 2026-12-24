@@ -1,0 +1,15 @@
+label = "蒙古草原"
+humanCultureDefault = true
+shared = "steppe"
+
+[pools]
+given = { label = "蒙古草原给名" }
+city = { label = "蒙古草原城市名" }
+realm = { label = "蒙古草原国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "蒙古语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "realm" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "氏族" }]

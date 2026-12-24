@@ -1,0 +1,13 @@
+label = "鬣狗"
+shared = "species"
+members = ["hyena", "civ_hyena"]
+
+[pools]
+given = { label = "鬣狗个体名" }
+place = { label = "鬣狗地名词根" }
+motto = { label = "鬣狗格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

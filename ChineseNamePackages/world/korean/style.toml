@@ -1,0 +1,15 @@
+label = "朝鲜语风格"
+humanCultureDefault = true
+shared = "east-asia"
+separator = ["", ""]
+
+[pools]
+given = { label = "朝鲜语风格给名" }
+surname = { label = "朝鲜语风格姓氏" }
+city = { label = "朝鲜语风格城市名" }
+realm = { label = "朝鲜语风格国号词根" }
+
+[rules]
+person = [{ id = "surname", pool = "surname" }, { id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "朝鲜语" }]

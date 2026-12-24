@@ -1,0 +1,15 @@
+label = "安第斯克丘亚"
+humanCultureDefault = true
+shared = "americas"
+
+[pools]
+given = { label = "安第斯克丘亚给名" }
+city = { label = "安第斯克丘亚城市名" }
+realm = { label = "安第斯克丘亚国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "联邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "克丘亚语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "realm" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "氏族" }]

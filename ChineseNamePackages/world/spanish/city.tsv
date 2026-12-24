@@ -1,0 +1,331 @@
+group	text	chinese
+inland	Toledo	托莱多
+inland	León	莱昂
+inland	Burgos	布尔戈斯
+inland	Segovia	塞哥维亚
+maritime	Cádiz	加的斯
+maritime	Valencia	巴伦西亚
+maritime	Santander	桑坦德
+maritime	Málaga	马拉加
+gazetteer	Madrid	马德里
+gazetteer	Barcelona	巴塞罗那
+gazetteer	Zaragoza	萨拉戈萨
+gazetteer	Sevilla	塞维亚
+gazetteer	Murcia	穆尔西亚
+gazetteer	Palma	帕尔马
+gazetteer	Alicante	阿利坎特
+gazetteer	Bilbao	毕尔巴鄂
+gazetteer	Córdoba	哥多华
+gazetteer	Valladolid	巴利亚多利德
+gazetteer	Vigo	维戈
+gazetteer	Gijón	希洪
+gazetteer	A Coruña	拉科鲁尼亚
+gazetteer	Elche	埃尔切
+gazetteer	Granada	格拉纳达
+gazetteer	Oviedo	奥维耶多
+gazetteer	Badalona	巴达洛纳
+gazetteer	Cartagena	卡塔赫纳
+gazetteer	Pamplona	潘普洛纳
+gazetteer	Móstoles	莫斯托莱斯
+gazetteer	Almería	阿尔梅里亚
+gazetteer	Alcalá de Henares	埃纳雷斯堡
+gazetteer	Fuenlabrada	丰拉夫拉达
+gazetteer	Leganés	莱加内斯
+gazetteer	Getafe	赫塔费
+gazetteer	Albacete	阿尔瓦塞特
+gazetteer	Alcorcón	阿尔科尔孔
+gazetteer	Marbella	马贝拉
+gazetteer	Logroño	洛格罗尼奥
+gazetteer	Arganzuela	阿尔甘苏埃拉
+gazetteer	Chamartín	查马丁区
+gazetteer	Mataró	马塔罗
+gazetteer	Telde	特尔德
+gazetteer	Algeciras	阿尔赫西拉斯
+gazetteer	Torrejón de Ardoz	托雷洪德亚尔多斯
+gazetteer	Alcobendas	阿尔科文达斯
+gazetteer	Parla	帕尔拉
+gazetteer	Orihuela	奥里韦拉
+gazetteer	Cáceres	卡塞雷斯
+gazetteer	San Fernando	圣费尔南多
+gazetteer	Roquetas de Mar	罗克塔斯德马尔
+gazetteer	Melilla	梅利利亚
+gazetteer	El Ejido	埃莱希多
+gazetteer	Torrevieja	托雷维耶哈
+gazetteer	Coslada	科斯拉达
+gazetteer	Mijas	米哈斯
+gazetteer	Avilés	阿维莱斯
+gazetteer	Palencia	帕伦西亚
+gazetteer	Arona	阿罗纳
+gazetteer	Valdemoro	巴尔德莫罗
+gazetteer	Santa Lucía	圣卢西亚
+gazetteer	Fuengirola	丰希罗拉
+gazetteer	Benidorm	贝尼多尔姆
+gazetteer	Ponferrada	蓬费拉达
+gazetteer	Majadahonda	马哈达翁达
+gazetteer	Estepona	埃斯特波纳
+gazetteer	Viladecans	比拉德坎斯
+gazetteer	Torremolinos	托雷莫利诺斯
+gazetteer	Molina de Segura	莫利纳德塞古拉
+gazetteer	Paterna	帕特尔纳
+gazetteer	Irun	伊伦
+gazetteer	Alcoy	阿尔科伊
+gazetteer	Motril	莫特里尔
+gazetteer	Benalmádena	贝纳尔马德纳
+gazetteer	Torrelavega	托雷拉韦加
+gazetteer	Elda	埃尔达
+gazetteer	Cuenca	昆卡
+gazetteer	Aranjuez	阿兰胡埃斯
+gazetteer	Huesca	韦斯卡
+gazetteer	Puertollano	普埃尔托利亚诺
+gazetteer	Calvià	卡尔维亚
+gazetteer	Mislata	米斯拉塔
+gazetteer	Portugalete	波尔图加莱特
+gazetteer	Antequera	安特克拉
+gazetteer	Lavapiés	拉瓦皮耶斯
+gazetteer	Alzira	阿尔西拉
+gazetteer	Colmenar Viejo	旧科尔梅纳尔
+gazetteer	Adeje	阿德赫
+gazetteer	Basauri	巴绍里
+gazetteer	Tres Cantos	特雷斯坎托斯
+gazetteer	La Orotava	劳罗塔瓦
+gazetteer	Plasencia	普拉森西亚
+gazetteer	Écija	埃西哈
+gazetteer	Miranda de Ebro	埃布罗河畔米兰达
+gazetteer	Soria	索里亚
+gazetteer	Ripollet	里波列特
+gazetteer	Andújar	安杜哈尔
+gazetteer	Don Benito	东韦尼托
+gazetteer	Los Realejos	洛斯雷亚莱霍斯
+gazetteer	Teruel	特鲁埃尔
+gazetteer	Tomelloso	托梅略索
+gazetteer	Maspalomas	马斯帕洛马斯
+gazetteer	La Rinconada	拉林科纳达
+gazetteer	Oleiros	奥莱罗斯
+gazetteer	Tortosa	托尔托萨
+gazetteer	Yecla	耶克拉
+gazetteer	Cieza	希耶萨
+gazetteer	Úbeda	乌韦达
+gazetteer	Burriana	布里亚纳
+gazetteer	Águilas	阿吉拉斯
+gazetteer	Olot	奥洛特
+gazetteer	Almendralejo	阿尔门德拉莱霍
+gazetteer	Aranda de Duero	杜罗河畔阿兰达
+gazetteer	Cambrils	坎夫里尔斯
+gazetteer	Galapagar	加拉帕加尔
+gazetteer	Santa Pola	圣波拉
+gazetteer	Leioa	莱奥阿
+gazetteer	Hellín	埃林
+gazetteer	Culleredo	库列雷多
+gazetteer	Camas	卡马斯
+gazetteer	Martorell	马尔托雷利
+gazetteer	Almuñécar	阿尔穆涅卡尔
+gazetteer	Sestao	塞斯陶
+gazetteer	Algemesí	阿尔赫梅西
+gazetteer	Salou	萨洛
+gazetteer	Almonte	阿尔蒙特
+gazetteer	Jumilla	胡米利亚
+gazetteer	Onda	翁达
+gazetteer	Calahorra	卡拉奥拉
+gazetteer	Martos	马尔托斯
+gazetteer	Almansa	阿尔曼萨
+gazetteer	Candelaria	坎德拉里亚
+gazetteer	Erandio	埃兰迪奥
+gazetteer	Alboraya	阿尔沃赖阿
+gazetteer	Cullera	库列拉
+gazetteer	Ibi	伊维
+gazetteer	Icod de los Vinos	伊科德洛斯维诺斯
+gazetteer	Tacoronte	塔科龙特
+gazetteer	Los Barrios	洛斯巴里奥斯
+gazetteer	Calp	卡尔佩
+gazetteer	Montilla	蒙蒂利亚
+gazetteer	Vícar	比卡尔
+gazetteer	Alcalá la Real	阿尔卡拉拉雷亚尔
+gazetteer	Priego de Córdoba	普列戈德科尔多瓦
+gazetteer	Navalcarnero	纳瓦尔卡尔内罗
+gazetteer	Medina del Campo	梅迪纳德尔坎波
+gazetteer	Armilla	阿尔米利亚
+gazetteer	Isla Cristina	伊斯拉克里斯蒂纳
+gazetteer	Cártama	卡尔塔马
+gazetteer	Illescas	伊列斯卡斯
+gazetteer	Palma del Río	帕尔马德尔里奥
+gazetteer	Baena	拜纳
+gazetteer	Ayamonte	艾阿蒙特
+gazetteer	Alfafar	阿尔法法尔
+gazetteer	Manlleu	曼列乌
+gazetteer	Almoradí	阿尔莫拉迪
+gazetteer	Guía de Isora	吉亚德索拉
+gazetteer	Rojales	罗哈莱斯
+gazetteer	Requena	雷克纳
+gazetteer	Hernani	埃尔纳尼
+gazetteer	Aspe	阿斯佩
+gazetteer	Calatayud	卡拉泰乌德
+gazetteer	Moguer	莫格尔
+gazetteer	Monforte de Lemos	蒙福尔特德莱莫斯
+gazetteer	Chipiona	奇皮奥纳
+gazetteer	Lora del Río	洛拉德尔里奥
+gazetteer	Moaña	莫阿尼亚
+gazetteer	Bailén	拜伦
+gazetteer	Guadix	瓜迪斯
+gazetteer	Daimiel	代米耶尔
+gazetteer	Tarifa	塔里法
+gazetteer	El Astillero	埃拉斯蒂列罗
+gazetteer	Nigrán	尼格兰
+gazetteer	Callosa de Segura	卡略萨德塞古拉
+gazetteer	Osuna	奥苏纳
+gazetteer	La Unión	劳尼翁
+gazetteer	Pozoblanco	波索夫兰科
+gazetteer	Villaquilambre	比利亚基兰夫雷
+gazetteer	Bermeo	贝尔梅奥
+gazetteer	Barbastro	巴尔瓦斯特罗
+gazetteer	Torrox	托罗斯
+gazetteer	Zafra	萨夫拉
+gazetteer	Alcañiz	阿尔卡尼伊斯
+gazetteer	Ermua	埃尔穆阿
+gazetteer	La Roda	拉罗达
+gazetteer	Pasaia	帕赛阿
+gazetteer	El Escorial	埃尔埃斯科里亚尔
+gazetteer	Tarancón	塔兰孔
+gazetteer	Carlet	卡尔莱特
+gazetteer	Miguelturra	米格尔图拉
+gazetteer	Arenys de Mar	滨海阿雷尼斯
+gazetteer	Berja	贝尔哈
+gazetteer	Béjar	贝哈尔
+gazetteer	Campo de Criptana	坎波德克里普塔纳
+gazetteer	Azpeitia	阿斯佩蒂亚
+gazetteer	Arnedo	阿尔内多
+gazetteer	Estella-Lizarra	埃斯特利亚
+gazetteer	Torredonjimeno	托雷东希梅诺
+gazetteer	Torelló	托雷略
+gazetteer	Chiva	奇瓦
+gazetteer	Sóller	索列尔
+gazetteer	Llanes	利亚内斯
+gazetteer	Corralejo	科拉莱霍
+gazetteer	Pinos Puente	皮诺斯蓬特
+gazetteer	Sarria	萨里亚
+gazetteer	Jaca	哈卡
+gazetteer	Socuéllamos	索库埃利亚莫斯
+gazetteer	Estepa	埃斯特帕
+gazetteer	Brenes	布雷内斯
+gazetteer	Teror	特罗尔
+gazetteer	Arrigorriaga	阿里戈里亚加
+gazetteer	Utiel	乌铁尔
+gazetteer	Cunit	库尼特
+gazetteer	Gibraleón	希夫拉莱翁
+gazetteer	Son Servera	松塞尔韦拉
+gazetteer	Monóvar	莫诺瓦尔
+gazetteer	Castellbisbal	比斯瓦尔堡
+gazetteer	Olivenza	奥利文萨
+gazetteer	Capdepera	卡普德佩拉
+gazetteer	Albatera	阿尔瓦特拉
+gazetteer	Santoña	桑托尼亚
+gazetteer	Cocentaina	科森泰纳
+gazetteer	Madridejos	马德里德霍斯
+gazetteer	Tafalla	塔法利亚
+gazetteer	Villacarrillo	比利亚卡里略
+gazetteer	Tarazona	塔拉索纳
+gazetteer	Tineo	蒂内奥
+gazetteer	Pego	佩戈
+gazetteer	La Bañeza	拉瓦涅萨
+gazetteer	Consuegra	孔苏埃格拉
+gazetteer	O Grove	奥格罗韦
+gazetteer	Sabiñánigo	萨维尼亚尼戈
+gazetteer	Miajadas	米亚哈达斯
+gazetteer	Castalla	卡斯塔利亚
+gazetteer	Reinosa	雷诺萨
+gazetteer	Amurrio	阿穆里奥
+gazetteer	Calasparra	卡拉斯帕拉
+gazetteer	Bembibre	本维夫雷
+gazetteer	Grado	格拉多
+gazetteer	Zumarraga	苏马拉加
+gazetteer	Cuéllar	库埃利亚尔
+gazetteer	Buñol	布尼奥尔
+gazetteer	Villablino	比利亚夫利诺
+gazetteer	Olivares	奥利瓦雷斯
+gazetteer	Olvera	奥尔维拉
+gazetteer	Archidona	阿尔奇多纳
+gazetteer	Zalla	萨利亚
+gazetteer	Ortuella	奥尔图埃利亚
+gazetteer	Tordesillas	托尔德西利亚斯
+gazetteer	Azuaga	阿苏阿加
+gazetteer	Castro del Río	卡斯特罗德尔里奥
+gazetteer	Cabezón de la Sal	卡韦松德拉萨尔
+gazetteer	Caspe	卡斯佩
+gazetteer	Cazorla	卡索尔拉
+gazetteer	Malagón	马拉贡
+gazetteer	Guardo	瓜尔多
+gazetteer	Outes	欧特斯
+gazetteer	Bujalance	布哈兰塞
+gazetteer	Pinoso	皮诺索
+gazetteer	Nájera	纳赫拉
+gazetteer	Arévalo	阿雷瓦洛
+gazetteer	Marmolejo	马尔莫莱霍
+gazetteer	Corella	科雷利亚
+gazetteer	Cee	塞埃
+gazetteer	El Paso	埃尔帕索
+gazetteer	Onil	奥尼尔
+gazetteer	Cedeira	塞德拉
+gazetteer	Altsasu	阿尔特萨苏
+gazetteer	La Rambla	拉兰夫拉
+gazetteer	Huéscar	韦斯卡尔
+gazetteer	Aracena	阿拉塞纳
+gazetteer	Talayuela	塔莱韦拉
+gazetteer	Tauste	陶斯特
+gazetteer	Trigueros	特里格罗斯
+gazetteer	Carboneras	卡尔沃内拉斯
+gazetteer	Colindres	科林德雷斯
+gazetteer	Argés	阿尔赫斯
+gazetteer	Nuevo Baztán	新巴斯坦
+gazetteer	Sant Lluís	桑特柳伊斯
+gazetteer	Briviesca	布里维耶斯卡
+gazetteer	Constantina	孔斯坦蒂纳
+gazetteer	Güeñes	格涅斯
+gazetteer	Arroyo de la Luz	阿罗约德拉卢斯
+gazetteer	Montefrío	蒙特夫里奥
+gazetteer	Cangas de Onís	坎加斯德奥尼斯
+gazetteer	Abanilla	阿瓦尼利亚
+gazetteer	Redován	雷多万
+gazetteer	Camariñas	卡马里尼亚斯
+gazetteer	Artà	阿尔塔
+gazetteer	Herrera	埃雷拉
+gazetteer	Lardero	拉尔德罗
+gazetteer	Catral	卡特拉尔
+gazetteer	Alagón	阿拉贡
+gazetteer	Zuera	苏埃拉
+gazetteer	Macael	马凯尔
+gazetteer	Monforte del Cid	蒙福尔特德尔西德
+gazetteer	Castuera	卡斯图埃拉
+gazetteer	Venta de Baños	本塔德瓦尼奥斯
+gazetteer	Almazán	爱尔玛詹镇
+gazetteer	Ribadesella	里瓦德塞利亚
+gazetteer	Peralta	佩拉尔塔
+gazetteer	Llerena	列雷纳
+gazetteer	Montehermoso	蒙特埃尔莫索
+gazetteer	Tazacorte	塔萨科尔特
+gazetteer	Chinchón	钦琼
+gazetteer	Arjona	阿尔霍纳
+gazetteer	Cabeza del Buey	卡韦萨德尔武埃
+gazetteer	Umbrete	温夫雷特
+gazetteer	Medina de Pomar	梅迪纳德波马尔
+gazetteer	Campanario	坎帕纳里奥
+gazetteer	Mugardos	穆加尔多斯
+gazetteer	Ayora	艾奥拉
+gazetteer	La Muela	拉穆埃拉
+gazetteer	Agaete	阿盖特
+gazetteer	San Ildefonso	圣伊尔德丰索
+gazetteer	Casariche	卡萨里切
+gazetteer	Alcalá del Valle	巴列堡
+gazetteer	Dosrius	多斯留斯
+gazetteer	Deba	德瓦
+gazetteer	Beas de Segura	贝亚斯德塞古拉
+gazetteer	Guijuelo	吉胡埃洛
+gazetteer	Cudillero	库迪列罗
+gazetteer	Candeleda	坎德莱达
+gazetteer	Pedrera	佩德雷拉
+gazetteer	Vilches	比尔切斯
+gazetteer	Almadén	阿尔马登
+gazetteer	Los Montesinos	洛斯蒙特西诺斯
+gazetteer	Sigüenza	西贡萨
+gazetteer	Yepes	耶佩斯
+gazetteer	La Robla	拉罗夫拉
+gazetteer	Noreña	诺雷尼亚
+gazetteer	Agost	阿戈斯特

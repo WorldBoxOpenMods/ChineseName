@@ -1,0 +1,14 @@
+label = "火脉"
+shared = "species"
+members = ["dragon", "demon", "fire_skull", "fire_elemental"]
+prefixes = ["fire_elemental_"]
+
+[pools]
+given = { label = "火脉个体名" }
+place = { label = "火脉地名词根" }
+motto = { label = "火脉格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "关" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "火领" }]

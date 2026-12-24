@@ -1,0 +1,13 @@
+label = "菌丝"
+shared = "species"
+members = ["mush_animal", "mush_unit", "living_plants"]
+
+[pools]
+given = { label = "菌丝个体名" }
+place = { label = "菌丝地名词根" }
+motto = { label = "菌丝格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "庭" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "菌庭" }]

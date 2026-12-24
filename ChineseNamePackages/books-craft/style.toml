@@ -1,0 +1,21 @@
+label = "书志与器物词库"
+credits = ["中文名项目 · 现版选词与整理", "《全文明种族版中文名》2.0 与《中文名宗法制》2.2 · 题名与器物词表参考"]
+
+[pools]
+history-ending = { label = "史书题名尾字" }
+biology-ending = { label = "博物书题名尾字" }
+strategy-ending = { label = "兵书题名尾字" }
+scholar-ending = { label = "学术书题名尾字" }
+fiction-ending = { label = "故事题名尾字" }
+author-ending = { label = "著述题名尾字" }
+military-token = { label = "军号主体" }
+military-ending = { label = "军号后缀" }
+alliance-token = { label = "盟约主体" }
+alliance-ending = { label = "盟约后缀" }
+blade = { label = "刃器名号" }
+staff = { label = "法器名号" }
+armor = { label = "甲衣名号" }
+ornament = { label = "饰物名号" }
+metal = { label = "器物金材" }
+jade = { label = "器物玉材" }
+wood-bone = { label = "器物木骨材" }

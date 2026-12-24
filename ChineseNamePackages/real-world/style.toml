@@ -1,0 +1,18 @@
+label = "地域译名词库"
+credits = ["中文名项目 · 现版选词与整理", "《中文名宗法制》2.2 · 部分古埃及与草原词表参考", "GeoNames（CC BY，geonames.org）· 部分地名经筛选、转写与改编", "Wikidata Names（CC0）· 部分译名参考"]
+
+[pools]
+persian-given = { label = "古波斯人名" }
+persian-places = { label = "古波斯地名" }
+persian-epithets = { label = "古波斯称号" }
+egyptian-given = { label = "古埃及人名" }
+egyptian-places = { label = "古埃及地名" }
+egyptian-epithets = { label = "古埃及称号" }
+latin-given = { label = "拉丁人名" }
+latin-house = { label = "拉丁族名" }
+latin-places = { label = "拉丁地名" }
+steppe-given = { label = "草原人名" }
+steppe-places = { label = "草原地名" }
+steppe-ending = { label = "草原国号后缀" }
+british-places = { label = "不列颠地名" }
+central-europe-places = { label = "中欧地名" }

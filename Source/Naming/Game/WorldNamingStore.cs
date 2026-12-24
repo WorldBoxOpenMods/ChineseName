@@ -56,7 +56,7 @@ public static class WorldNamingStore
 
     private static NamingPack ReadPack(string file)
     {
-        if (new FileInfo(file).Length > 16_000_000) throw new FormatException("Naming package exceeds the file limit.");
+        if (new FileInfo(file).Length > NamingJson.MaxPackageBytes) throw new FormatException("Naming package exceeds the file limit.");
         return NamingJson.Read<NamingPack>(File.ReadAllText(file));
     }
 
@@ -107,6 +107,7 @@ public static class WorldNamingStore
                 var pack = ReadPack(file);
                 if (pack?.Id == _bundledSpeciesPack) continue;
                 Configuration.Validate(pack);
+                pack.IndexWords();
                 candidates.Add((file, pack));
             }
             catch (Exception error)

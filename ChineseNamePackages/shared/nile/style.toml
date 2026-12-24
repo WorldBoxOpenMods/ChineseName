@@ -1,0 +1,10 @@
+label = "尼罗河与高原"
+
+[pools]
+war-ending = { label = "尼罗河与高原战事称谓" }
+alliance-ending = { label = "尼罗河与高原盟约称谓" }
+army-ending = { label = "尼罗河与高原军号后缀" }
+book-ending = { label = "尼罗河与高原书名后缀" }
+artifact = { label = "尼罗河与高原器物名号" }
+motto = { label = "尼罗河与高原格言" }
+creed = { label = "尼罗河与高原宗教名" }

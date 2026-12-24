@@ -1,0 +1,301 @@
+group	text	chinese
+inland	Chiang Mai	清迈
+inland	Lampang	南邦
+inland	Sukhothai	素可泰
+inland	Ayutthaya	大城
+rivers	Phitsanulok	彭世洛
+rivers	Lop Buri	华富里
+rivers	Nakhon Pathom	佛统
+rivers	Songkhla	宋卡
+gazetteer	Bangkok	曼谷
+gazetteer	Samut Prakan	沙没巴干府
+gazetteer	Hat Yai	合艾
+gazetteer	Surat Thani	素叻他尼
+gazetteer	Udon Thani	乌隆他尼
+gazetteer	Nakhon Ratchasima	呵叻
+gazetteer	Ubon Ratchathani	乌汶叻差他尼
+gazetteer	Pattaya	芭达亚
+gazetteer	Khon Kaen	孔敬
+gazetteer	Chanthaburi	庄他武里
+gazetteer	Nakhon Sawan	北榄坡
+gazetteer	Chiang Rai	清莱
+gazetteer	Uttaradit	程逸
+gazetteer	Chachoengsao	差春骚府
+gazetteer	Krabi	甲米
+gazetteer	Ko Pha Ngan	帕岸岛
+phonetic	Latkrabang	拉特克拉班格
+phonetic	Watthana	瓦塔纳
+phonetic	Chatuchak	恰图恰克
+phonetic	Dusit	杜西特
+phonetic	Rayong	拉约恩格
+phonetic	Anusawari	阿努萨瓦里
+phonetic	Yala	亚拉
+phonetic	Ratchaburi	拉特恰布里
+phonetic	Sathon	萨通
+phonetic	Sathorn	萨托尔恩
+phonetic	Phuket	富凯特
+phonetic	Ratchathewi	拉特恰特维
+phonetic	Huamak	胡阿马克
+phonetic	Saraburi	萨拉布里
+phonetic	Trang	特兰格
+phonetic	Sattahip	萨塔希普
+phonetic	Chaiyaphum	恰伊娅富姆
+phonetic	Chumphon	丘姆福恩
+phonetic	Klaeng	克拉埃恩格
+phonetic	Kalasin	卡拉西恩
+phonetic	Phetchabun	费特恰布恩
+phonetic	Cha-am	恰姆
+phonetic	Narathiwat	纳拉蒂瓦特
+phonetic	Surin	苏林
+phonetic	Phetchaburi	费特恰布里
+phonetic	Sadao	萨达奥
+phonetic	Pattani	帕塔尼
+phonetic	Phatthalung	法塔卢恩格
+phonetic	Lamphun	拉姆富恩
+phonetic	Mukdahan	穆克达汉
+phonetic	Wichit	维奇特
+phonetic	Phrae	夫拉埃
+phonetic	Photharam	福塔拉姆
+phonetic	Phichit	菲奇特
+phonetic	Loei	洛艾
+phonetic	Kathu	卡图
+phonetic	Satun	萨图恩
+phonetic	Chomphon	乔姆福恩
+phonetic	Yaring	亚林格
+phonetic	Betong	贝通格
+phonetic	Bangbontai	班格邦塔伊
+phonetic	Nan	纳恩
+phonetic	Ranong	拉诺恩格
+phonetic	Tak	塔克
+phonetic	Kamalasai	卡马拉萨伊
+phonetic	Yasothon	亚索通
+phonetic	Trat	特拉特
+phonetic	Phayao	法亚奥
+phonetic	Kuchinarai	库奇纳拉伊
+phonetic	Sawankhalok	萨瓦恩哈洛克
+phonetic	Ranot	拉诺特
+phonetic	Thoen	托埃恩
+phonetic	Ra-ngae	兰加埃
+phonetic	Seka	塞卡
+phonetic	Makkasan	马卡桑
+phonetic	Warichaphum	瓦里恰富姆
+phonetic	Erawan	埃拉瓦恩
+phonetic	Patong	帕通格
+phonetic	Phon	福恩
+phonetic	Pong	波恩格
+phonetic	Kantang	坎坦格
+phonetic	Rawai	拉瓦伊
+phonetic	Kranuan	克拉努安
+phonetic	Siriraj	西里拉吉
+phonetic	Ongkharak	奥恩加拉克
+phonetic	Waeng	瓦埃恩格
+phonetic	Khlung	赫卢恩格
+phonetic	Chaiyo	恰伊约
+phonetic	Phimai	菲马伊
+phonetic	Chaiya	恰伊娅
+phonetic	Suwannaphum	苏瓦纳富姆
+phonetic	Long	洛恩格
+phonetic	Satuek	萨图埃克
+phonetic	Chawang	恰瓦恩格
+phonetic	Saladan	萨拉丹
+phonetic	Fang	法恩格
+phonetic	Moeiwadi	莫艾瓦迪
+phonetic	Phrao	夫拉奥
+phonetic	Godown	戈多乌恩
+phonetic	Sangkhom	桑戈姆
+phonetic	Pai	帕伊
+phonetic	Son	索恩
+phonetic	Nopphitam	诺普菲塔姆
+phonetic	Umphang	乌姆法恩格
+phonetic	Thalang	塔兰格
+phonetic	Sikao	西卡奥
+phonetic	Sawi	萨维
+phonetic	Saraphi	萨拉菲
+phonetic	Samoeng	萨莫埃恩格
+phonetic	Phrasaeng	夫拉萨埃恩格
+phonetic	Phipun	菲普恩
+phonetic	Phato	法托
+phonetic	Phanom	法诺姆
+phonetic	Phan	法恩
+phonetic	Pathio	帕蒂奥
+phonetic	Palian	帕利安
+phonetic	Ngao	恩加奥
+phonetic	La-Un	拉乌恩
+phonetic	La-ngu	兰古
+phonetic	Lamae	拉马埃
+phonetic	Kapong	卡波恩格
+phonetic	Kapoe	卡波埃
+phonetic	Kanchanadit	坎恰纳迪特
+phonetic	Hot	霍特
+phonetic	Amphawa	阿姆法瓦
+phonetic	Siao	西阿奥
+phonetic	Samran	萨姆兰
+phonetic	Thepharak	特法拉克
+phonetic	Phayu	法尤
+phonetic	Thepha	特法
+phonetic	Bacho	巴乔
+phonetic	Yi-ngo	伊恩戈
+phonetic	Yarang	亚兰格
+phonetic	Yaha	亚哈
+phonetic	Uthai	乌塔伊
+phonetic	Tron	特罗恩
+phonetic	Thoeng	托埃恩格
+phonetic	Thanyaburi	坦亚布里
+phonetic	Tamot	塔莫特
+phonetic	Takhli	塔赫利
+phonetic	Sukhirin	苏希林
+phonetic	Song	索恩格
+phonetic	Somdet	索姆德特
+phonetic	Sikhio	西希奥
+phonetic	Sena	塞纳
+phonetic	Selaphum	塞拉富姆
+phonetic	Sawaengha	萨瓦埃恩加
+phonetic	Sapphaya	萨普法亚
+phonetic	Sanom	萨诺姆
+phonetic	Sankhaburi	桑哈布里
+phonetic	Sangkha	桑加
+phonetic	Samko	萨姆科
+phonetic	Sahatsakhan	萨哈特萨汉
+phonetic	Rueso	鲁埃索
+phonetic	Rattaphum	拉塔富姆
+phonetic	Rattanaburi	拉塔纳布里
+phonetic	Raman	拉曼
+phonetic	Pua	普阿
+phonetic	Prathai	普拉塔伊
+phonetic	Prasat	普拉萨特
+phonetic	Pakham	帕哈姆
+phonetic	Phichai	菲恰伊
+phonetic	Phen	费恩
+phonetic	Phana	法纳
+phonetic	Phachi	法奇
+phonetic	Panare	帕纳雷
+phonetic	Mayo	马约
+phonetic	Manorom	马诺罗姆
+phonetic	Makham	马哈姆
+phonetic	Lamduan	拉姆杜安
+phonetic	Kusuman	库苏曼
+phonetic	Kumphawapi	库姆法瓦皮
+phonetic	Krasang	克拉桑格
+phonetic	Khong	霍恩格
+phonetic	Khemarat	赫马拉特
+phonetic	Khamcha-i	哈姆恰伊
+phonetic	Kanthararom	坎塔拉罗姆
+phonetic	Cho-airong	乔艾罗恩格
+phonetic	Hankha	汉哈
+phonetic	Chonnabot	乔纳博特
+phonetic	Cha-uat	恰乌阿特
+phonetic	Chatturat	恰图拉特
+phonetic	Chanuman	恰努曼
+phonetic	Chanae	恰纳埃
+phonetic	Chana	恰纳
+phonetic	Chaiwan	恰伊瓦恩
+phonetic	Buntharik	布恩塔里克
+phonetic	Borabue	博拉布埃
+phonetic	Ratchasan	拉特恰桑
+phonetic	Kapho	卡福
+phonetic	Chamni	恰姆尼
+phonetic	Chakkarat	恰卡拉特
+phonetic	Samrong	萨姆罗恩格
+phonetic	Salaya	萨拉亚
+phonetic	Chun	丘恩
+phonetic	Manang	马纳恩格
+phonetic	Ratsada	拉特萨达
+phonetic	Chulabhorn	丘拉布霍尔恩
+phonetic	Chumsaeng	丘姆萨埃恩格
+phonetic	Laplae	拉普拉埃
+phonetic	Ubonratana	乌邦拉塔纳
+phonetic	Pakkhat	帕克哈特
+phonetic	Phonphisai	福恩菲萨伊
+phonetic	Changhan	恰恩加恩
+phonetic	Nathom	纳托姆
+phonetic	Benchalak	贝恩恰拉克
+phonetic	Sirindhorn	西林多尔恩
+phonetic	Sida	西达
+phonetic	Rattanawapi	拉塔纳瓦皮
+legend	Phra Mai	帕迈
+legend	Phra Phon	帕蓬
+legend	Hua Phon	华蓬
+legend	Pak Noi	巴诺伊
+legend	Phra Yai	帕艾
+legend	Chiang Noi	清诺伊
+legend	Ban Daeng	班登
+legend	Chiang Daeng	清登
+legend	Nong Thai	廊泰
+legend	Sai Thai	赛泰
+legend	Sai Chai	赛猜
+legend	Nong Khao	廊考
+legend	Phra Thai	帕泰
+legend	Hua Khao	华考
+legend	Tha Chai	他猜
+legend	Phra Chai	帕猜
+legend	Mae Daeng	湄登
+legend	Mae Yai	湄艾
+legend	Ban Thong	班通
+legend	Nakhon Daeng	那空登
+legend	Phra Thong	帕通
+legend	Nakhon Mai	那空迈
+legend	Mae Phon	湄蓬
+legend	Hua Yai	华艾
+legend	Phu Thong	普通
+legend	Sai Khao	赛考
+legend	Hua Noi	华诺伊
+legend	Sai Noi	赛诺伊
+legend	Hua Nan	华楠
+legend	Nakhon Thong	那空通
+legend	Nakhon Chai	那空猜
+legend	Tha Nan	他楠
+legend	Phra Noi	帕诺伊
+legend	Bang Chai	邦猜
+legend	Pak Thai	巴泰
+legend	Ban Nan	班楠
+legend	Chiang Yai	清艾
+legend	Nong Mai	廊迈
+legend	Nong Yai	廊艾
+legend	Sai Thong	赛通
+legend	Nong Noi	廊诺伊
+legend	Tha Daeng	他登
+legend	Mae Nan	湄楠
+legend	Ban Phon	班蓬
+legend	Sai Nan	赛楠
+legend	Hua Thai	华泰
+legend	Phu Nan	普楠
+legend	Hua Chai	华猜
+legend	Sai Daeng	赛登
+legend	Chiang Thai	清泰
+legend	Nong Daeng	廊登
+legend	Phra Daeng	帕登
+legend	Ban Noi	班诺伊
+legend	Mae Thai	湄泰
+legend	Ban Chai	班猜
+legend	Bang Phon	邦蓬
+legend	Bang Nan	邦楠
+legend	Phu Yai	普艾
+legend	Tha Noi	他诺伊
+legend	Phu Chai	普猜
+legend	Nakhon Noi	那空诺伊
+legend	Chiang Phon	清蓬
+legend	Sai Yai	赛艾
+legend	Ban Thai	班泰
+legend	Tha Mai	他迈
+legend	Phu Noi	普诺伊
+legend	Nakhon Phon	那空蓬
+legend	Ban Yai	班艾
+legend	Nakhon Yai	那空艾
+legend	Mae Mai	湄迈
+legend	Nong Chai	廊猜
+legend	Bang Noi	邦诺伊
+legend	Phu Khao	普考
+legend	Bang Thai	邦泰
+legend	Tha Thai	他泰
+legend	Phra Nan	帕楠
+legend	Pak Thong	巴通
+legend	Mae Thong	湄通
+legend	Pak Phon	巴蓬
+legend	Mae Noi	湄诺伊
+legend	Hua Daeng	华登
+legend	Tha Khao	他考
+legend	Pak Khao	巴考
+legend	Pak Mai	巴迈
+legend	Sai Mai	赛迈
+legend	Chiang Khao	清考
+legend	Bang Yai	邦艾

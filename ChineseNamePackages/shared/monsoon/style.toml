@@ -1,0 +1,10 @@
+label = "季风海路"
+
+[pools]
+war-ending = { label = "季风海路战事称谓" }
+alliance-ending = { label = "季风海路盟约称谓" }
+army-ending = { label = "季风海路军号后缀" }
+book-ending = { label = "季风海路书名后缀" }
+artifact = { label = "季风海路器物名号" }
+motto = { label = "季风海路格言" }
+creed = { label = "季风海路宗教名" }

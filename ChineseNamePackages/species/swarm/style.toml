@@ -1,0 +1,13 @@
+label = "虫群"
+shared = "species"
+members = ["ant_black", "ant_blue", "ant_green", "ant_red", "bee", "beetle", "civ_beetle", "butterfly", "fly", "grasshopper", "worm"]
+
+[pools]
+given = { label = "虫群个体名" }
+place = { label = "虫群地名词根" }
+motto = { label = "虫群格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "巢" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "巢群" }]

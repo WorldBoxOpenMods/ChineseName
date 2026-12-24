@@ -1,0 +1,10 @@
+label = "太平洋海岛"
+
+[pools]
+war-ending = { label = "太平洋海岛战事称谓" }
+alliance-ending = { label = "太平洋海岛盟约称谓" }
+army-ending = { label = "太平洋海岛军号后缀" }
+book-ending = { label = "太平洋海岛书名后缀" }
+artifact = { label = "太平洋海岛器物名号" }
+motto = { label = "太平洋海岛格言" }
+creed = { label = "太平洋海岛宗教名" }

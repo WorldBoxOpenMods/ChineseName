@@ -1,0 +1,8 @@
+pool	group	text	chinese	order
+place-suffix	city-administrative-endings	府	府	2026
+place-suffix	city-administrative-endings	州	州	2027
+place-suffix	city-fortified-endings	关	关	2028
+place-suffix	city-fortified-endings	城	城	2029
+place-suffix	city-administrative-endings	县	县	2030
+place-suffix	city-fortified-endings	镇	镇	2031
+place-suffix	city-administrative-endings	邑	邑	2032

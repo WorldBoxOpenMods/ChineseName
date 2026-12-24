@@ -1,0 +1,10 @@
+label = "东亚山海"
+
+[pools]
+war-ending = { label = "东亚山海战事称谓" }
+alliance-ending = { label = "东亚山海盟约称谓" }
+army-ending = { label = "东亚山海军号后缀" }
+book-ending = { label = "东亚山海书名后缀" }
+artifact = { label = "东亚山海器物名号" }
+motto = { label = "东亚山海格言" }
+creed = { label = "东亚山海宗教名" }

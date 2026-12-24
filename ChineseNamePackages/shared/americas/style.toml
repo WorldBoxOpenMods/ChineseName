@@ -1,0 +1,10 @@
+label = "美洲山河"
+
+[pools]
+war-ending = { label = "美洲山河战事称谓" }
+alliance-ending = { label = "美洲山河盟约称谓" }
+army-ending = { label = "美洲山河军号后缀" }
+book-ending = { label = "美洲山河书名后缀" }
+artifact = { label = "美洲山河器物名号" }
+motto = { label = "美洲山河格言" }
+creed = { label = "美洲山河宗教名" }

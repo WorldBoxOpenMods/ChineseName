@@ -27,6 +27,9 @@ public sealed class NamingPack
     public Dictionary<string, List<Rule>> Rules { get; set; } = new();
     public Dictionary<string, List<ConditionalArrangement>> Arrangements { get; set; } = new();
     public List<Word> Words { get; set; } = new();
+    internal Dictionary<string, Word> WordIndex { get; private set; }
+
+    internal void IndexWords() => WordIndex = Words.ToDictionary(word => word.Id, StringComparer.Ordinal);
     public Dictionary<string, Dictionary<string, double>> Pools { get; set; } = new();
     public List<PoolPatch> PoolPatches { get; set; } = new();
     public Dictionary<string, RuleEdit> RuleEdits { get; set; } = new();
@@ -37,6 +40,44 @@ public sealed class NamingPack
     public Dictionary<string, string> PoolAliases { get; set; } = new();
     public Dictionary<string, string> PoolRenames { get; set; } = new();
     public Dictionary<string, Dictionary<string, string>> PartRenames { get; set; } = new();
+
+    // The generated lexicons omit the repeated pool and word ID prefixes on disk.
+    [System.Runtime.Serialization.OnDeserialized]
+    private void ExpandGroups(System.Runtime.Serialization.StreamingContext context)
+    {
+        if (!WordGroups.Values.Any(group => group?.Entries != null)) return;
+        if (!Ids.Qualified(Id)) throw new FormatException("Invalid compact lexicon ID.");
+        var index = Words.ToDictionary(word => word.Id, StringComparer.Ordinal);
+        foreach (var group in WordGroups.Values)
+        {
+            if (group?.Entries == null) continue;
+            if (!Ids.Qualified(group.Pool) || group.Words.Count != 0)
+                throw new FormatException("Invalid compact group in " + Id);
+            if (!Pools.TryGetValue(group.Pool, out var pool))
+                Pools[group.Pool] = pool = new Dictionary<string, double>(StringComparer.Ordinal);
+            foreach (string entry in group.Entries.Split('|'))
+            {
+                var fields = entry.Split('=');
+                if (fields.Length is < 2 or > 3 || fields[0].Length != 20 || !fields[0].All(Uri.IsHexDigit) ||
+                    group.Words.Count >= NameEngine.MaxWords)
+                    throw new FormatException("Invalid compact word in " + group.Pool);
+                string id = Id + ".w-" + fields[0];
+                string chinese = fields.Length == 3 ? fields[2] : null;
+                if (!index.TryGetValue(id, out var word))
+                {
+                    word = new Word { Id = id, Text = fields[1], Chinese = chinese };
+                    Words.Add(word);
+                    index.Add(id, word);
+                }
+                else if (word.Text != fields[1] || word.Chinese != chinese)
+                    throw new FormatException("Conflicting definitions for " + id);
+                if ((!pool.TryAdd(id, 1) && pool[id] != 1) || pool.Count > NameEngine.MaxWords)
+                    throw new FormatException("Invalid compact weight or pool size in " + Id);
+                group.Words.Add(id);
+            }
+            group.Entries = null;
+        }
+    }
 
     internal IEnumerable<string> CreditsFor(string pool) => PoolCredits.TryGetValue(pool, out var extra)
         ? Credits.Concat(extra) : Credits;
@@ -363,6 +404,9 @@ internal sealed class EffectiveNames
 public static class NamingJson
 {
     private const int MaxInputSize = 4_000_000;
+    // Portable copies expand the compact bundled lexicons. Use the existing file limit
+    // for both disk and clipboard, counting UTF-8 bytes before writing either.
+    internal const int MaxPackageBytes = 16_000_000;
     private const int MaxWorldSize = 32_000_000;
     private static readonly JsonSerializerSettings Settings = new()
     {
@@ -377,26 +421,30 @@ public static class NamingJson
     internal static string WritePack(NamingPack pack)
     {
         string text = Write(pack);
-        return text.Length <= MaxInputSize ? text : WriteLimited(pack, MaxInputSize, "命名包超过大小上限。");
+        return text.Length <= MaxInputSize ? text : WriteLimited(pack, MaxPackageBytes, "命名包超过大小上限。");
     }
-    internal static string WritePreset(PlayerNamingPreset preset) => WriteLimited(preset, MaxInputSize, "命名预设超过大小上限。");
+    internal static string WritePreset(PlayerNamingPreset preset) => WriteLimited(preset, MaxPackageBytes, "命名预设超过大小上限。");
     internal static string WriteWorld(WorldNaming world) => WriteLimited(world, MaxWorldSize, "世界命名配置超过大小上限。");
     internal static string WriteProfile<T>(T profile) => WriteLimited(profile, MaxWorldSize, "文化或语言配置超过大小上限。");
 
     private static string WriteLimited<T>(T value, int limit, string error)
     {
         string text = JsonConvert.SerializeObject(value, Formatting.None, Settings);
-        if (text.Length > limit) throw new InvalidOperationException(error);
+        if (TooLarge(text, limit)) throw new InvalidOperationException(error);
         return text;
     }
 
-    public static T Read<T>(string text) => ReadLimited<T>(text, typeof(T) == typeof(WorldNaming) ? MaxWorldSize : MaxInputSize);
+    private static bool TooLarge(string text, int limit) => text.Length > limit ||
+        (limit == MaxPackageBytes && System.Text.Encoding.UTF8.GetByteCount(text) > MaxPackageBytes);
+
+    public static T Read<T>(string text) => ReadLimited<T>(text, typeof(T) == typeof(WorldNaming) ? MaxWorldSize :
+        typeof(T) == typeof(NamingPack) || typeof(T) == typeof(PlayerNamingPreset) ? MaxPackageBytes : MaxInputSize);
 
     internal static T ReadProfile<T>(string text) => ReadLimited<T>(text, MaxWorldSize, strict: true);
 
     private static T ReadLimited<T>(string text, int limit, bool strict = false)
     {
-        if (text == null || text.Length > limit) throw new FormatException("Invalid naming JSON size.");
+        if (text == null || TooLarge(text, limit)) throw new FormatException("Invalid naming JSON size.");
         // Reject duplicate keys rather than silently accepting the last spelling.
         using var reader = new JsonTextReader(new System.IO.StringReader(text)) { MaxDepth = Settings.MaxDepth };
         var value = Newtonsoft.Json.Linq.JToken.ReadFrom(reader, new Newtonsoft.Json.Linq.JsonLoadSettings
@@ -958,17 +1006,32 @@ internal static partial class Configuration
     {
         var result = new Dictionary<string, Word[]>(StringComparer.Ordinal);
         if (usedPools.Length == 0) return result;
-        var words = new Dictionary<string, Word>(StringComparer.Ordinal);
         var groups = active.Values.Where(pack => pack != snapshot).GroupBy(pack => Priority(pack, priorities))
             .OrderBy(group => group.Key).ToArray();
         var capturedWords = snapshot?.Words.ToDictionary(word => word.Id, StringComparer.Ordinal);
-        foreach (var group in groups)
-        foreach (var entries in group.SelectMany(pack => pack.Words).GroupBy(word => word.Id))
+        // Probe only referenced IDs. Rebuilding the entire atlas for each language or preview is costly.
+        var indexes = groups.Select(group => group.Where(pack => pack.Words.Count != 0)
+            .Select(pack => pack.WordIndex ?? pack.Words.ToDictionary(word => word.Id, StringComparer.Ordinal))
+            .ToArray()).Where(level => level.Length != 0).ToArray();
+        var conflicts = new HashSet<string>(StringComparer.Ordinal);
+        Word Lookup(string key)
         {
-            var first = entries.First();
-                if (entries.Any(word => word.Text != first.Text || word.Chinese != first.Chinese || word.Weight != first.Weight))
-                diagnostics.Add("word-conflict:" + entries.Key);
-            else words[entries.Key] = first;
+            Word selectedWord = null;
+            foreach (var level in indexes)
+            {
+                Word first = null;
+                foreach (var index in level)
+                {
+                    if (!index.TryGetValue(key, out var word)) continue;
+                    first ??= word;
+                    if (first.Text == word.Text && first.Chinese == word.Chinese && first.Weight == word.Weight) continue;
+                    if (conflicts.Add(key)) diagnostics.Add("word-conflict:" + key);
+                    first = null;
+                    break;
+                }
+                selectedWord = first ?? selectedWord;
+            }
+            return selectedWord;
         }
         foreach (var id in usedPools)
         {
@@ -1072,10 +1135,12 @@ internal static partial class Configuration
             }
             var preferred = groupId == null ? PreferredWords(language, active, selected, fallback, id, diagnostics, snapshot) : null;
             var candidates = new List<Word>();
-            var vocabulary = captured ? capturedWords : words;
             foreach (var weight in weights.OrderBy(pair => pair.Key, StringComparer.Ordinal))
             {
-                if (!vocabulary.TryGetValue(weight.Key, out var word))
+                Word word;
+                if (captured) capturedWords.TryGetValue(weight.Key, out word);
+                else word = Lookup(weight.Key);
+                if (word == null)
                 {
                     diagnostics.Add("missing-word:" + id + "/" + weight.Key);
                     continue;
@@ -1106,7 +1171,8 @@ internal static partial class Configuration
             result.Add(id, candidates.ToArray());
             if (credits != null)
                 credits[id] = sources.Where(source => source.Terms.Any(term =>
-                        weights.TryGetValue(term, out double weight) && weight > 0 && vocabulary.ContainsKey(term)))
+                        weights.TryGetValue(term, out double weight) && weight > 0 &&
+                        (captured ? capturedWords.ContainsKey(term) : Lookup(term) != null)))
                     .SelectMany(source => source.Pack.CreditsFor(id)).Distinct(StringComparer.Ordinal).ToArray();
         }
         return result;

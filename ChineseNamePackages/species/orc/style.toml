@@ -1,0 +1,13 @@
+label = "兽人"
+shared = "species"
+members = ["orc"]
+
+[pools]
+given = { label = "兽人个体名" }
+place = { label = "兽人地名词根" }
+motto = { label = "兽人格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "寨" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "部族" }]

@@ -1,0 +1,15 @@
+label = "安纳托利亚土耳其语"
+humanCultureDefault = true
+shared = "west-asia"
+separator = ["·", " "]
+
+[pools]
+given = { label = "安纳托利亚土耳其语给名" }
+surname = { label = "安纳托利亚土耳其语姓氏" }
+city = { label = "安纳托利亚土耳其语城市名" }
+realm = { label = "安纳托利亚土耳其语国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "土耳其语" }]

@@ -1,0 +1,331 @@
+group	text	chinese
+peninsula	Melaka	马六甲
+peninsula	Kota Bharu	哥打巴鲁
+peninsula	Kuala Terengganu	瓜拉登嘉楼
+peninsula	Klang	巴生
+islands	Pontianak	坤甸
+islands	Palembang	巨港
+islands	Jambi	占碑
+islands	Banjarmasin	马辰
+gazetteer	Kuala Lumpur	吉隆坡
+gazetteer	Johor Bahru	新山
+gazetteer	Petaling Jaya	八打灵再也
+gazetteer	Ipoh	怡保
+gazetteer	Shah Alam	沙亚南
+gazetteer	Subang Jaya	梳邦
+gazetteer	Kuantan	关丹
+gazetteer	Pasir Gudang	巴西古当
+gazetteer	Mukim Pulai	蒲来
+gazetteer	Sandakan	山打根
+gazetteer	Alor Setar	亚罗士打
+gazetteer	Kuching	古晋
+gazetteer	Seremban	双溪乌绒
+gazetteer	Tawau	斗湖
+gazetteer	Muar	麻坡
+gazetteer	Miri	美里
+gazetteer	Kapar	加埔区
+gazetteer	Kajang	加影
+gazetteer	Teluk Intan	安顺
+gazetteer	Paya Terubong	垄尾
+gazetteer	Taiping	太平
+gazetteer	Bukit Mertajam	大山脚
+gazetteer	Sepang	雪邦
+gazetteer	Rawang	万挠
+gazetteer	Sibu	诗巫
+gazetteer	Kuala Kubu Baharu	新古毛
+gazetteer	Bintulu	民都鲁
+gazetteer	Cheras	蕉赖
+gazetteer	Tasek Glugor	打昔牛汝莪
+gazetteer	Ampang	安邦
+gazetteer	Butterworth	北海
+gazetteer	Lahad Datu	拿笃
+gazetteer	Seri Manjung	斯里曼绒
+gazetteer	Labuan	纳闽
+gazetteer	Pendang	本同
+gazetteer	Semenyih	士毛月
+gazetteer	Val Dor	华都
+gazetteer	Donggongon	东贡岸
+gazetteer	Keningau	根地咬
+gazetteer	Ulu Tiram	乌鲁地南
+gazetteer	Taman Senai	士乃
+gazetteer	Johor Jaya	柔佛再也
+gazetteer	Kangar	加央
+gazetteer	Jitra	日得拉
+gazetteer	Semporna	仙本那
+gazetteer	Kampong Sidam	西塘
+gazetteer	Bukit Tengah	武吉丁雅
+gazetteer	Bangi	万宜
+gazetteer	Durian Tunggal	榴梿洞葛
+gazetteer	Mentakab	文德甲
+gazetteer	Pontian Besar	笨珍
+gazetteer	Nibong Tebal	高渊
+gazetteer	Raub	劳勿
+gazetteer	Kuala Kangsar	瓜拉江沙
+gazetteer	Sipitang	实必丹
+gazetteer	Padang Rengas	硝山
+gazetteer	Betong	木中
+gazetteer	Kamunting	甘文丁
+gazetteer	Sungkai	宋溪
+gazetteer	Tatau	达岛
+gazetteer	Pekan	北根
+gazetteer	Kuala Belait	马来奕
+gazetteer	Gerik	宜力
+gazetteer	Tokai	多皆
+gazetteer	Gemas	金马士
+gazetteer	Tapah Road	打巴路
+gazetteer	Yong Peng	永平
+gazetteer	Sungai Udang	双溪乌浪
+gazetteer	Lawas	老越
+gazetteer	Cangkat Jong	曾吉容
+gazetteer	Batu Berendam	峇株安南
+gazetteer	Kanowit	加拿逸
+gazetteer	Kertih	局茶
+gazetteer	Kuala Penyu	瓜拉班尤
+gazetteer	Balik Pulau	浮罗山背
+gazetteer	Alor Gajah	亚罗牙也
+gazetteer	Batang Berjuntai	八丁燕带
+gazetteer	Pokok Sena	波各先那
+gazetteer	Papar	吧巴
+gazetteer	Kuala Kedah	吉打港口
+gazetteer	Kuala Ketil	瓜拉吉底
+gazetteer	Saratok	实拉卓县
+gazetteer	Changloon	樟仑
+gazetteer	Kepala Batas	甲抛峇底
+gazetteer	Wakaf Baharu	华卡峇鲁
+gazetteer	Lukut	卢骨
+gazetteer	Pantai Remis	班台
+gazetteer	Kinarut	京那律
+gazetteer	Julau	芦楼县
+gazetteer	Bandar Tenggara	东南镇
+gazetteer	Engkilili	英吉利里
+gazetteer	Bemban	望万
+gazetteer	Tanjung Bungah	丹绒武雅
+gazetteer	Kuala Perlis	玻璃市港口
+gazetteer	Guar Chempedak	莪占必叻
+gazetteer	Mambang Di Awan	万邦刁湾
+gazetteer	Kelapa Sawit	加拉巴沙威
+gazetteer	Sebuyau	诗巫瑶
+gazetteer	Tongkang Pechah	中江
+gazetteer	Jinjang	增江
+gazetteer	Lenggong	玲珑
+gazetteer	Tanjung Tokong	丹绒道光
+gazetteer	Kuala Pahang	瓜拉彭亨
+gazetteer	Juru	柔府
+gazetteer	Batu Kawan	峇都交湾
+gazetteer	Kuala Rompin	云冰
+gazetteer	Teluk Mas	直落垵
+gazetteer	Tanjung Piandang	角头
+gazetteer	Debak	宁木
+gazetteer	Dengkil	龙溪
+gazetteer	Slim River	仕林河
+gazetteer	Teras	都赖
+gazetteer	Rembia	文庙
+gazetteer	Kemayan	金马扬
+gazetteer	Pengkalan Kundor	万加均乐
+gazetteer	Sungai Lembing	林明
+gazetteer	Bukit Kayu Hitam	黑木山
+gazetteer	Kodiang	高岭
+gazetteer	Lurah Bilut	美律谷
+gazetteer	Derga	德卡
+gazetteer	Sungai Bakap	双溪峇甲
+gazetteer	Kampong Menumbok	孟奴卜
+gazetteer	Ajil	阿吉尔
+gazetteer	Beluran	勿卢兰
+gazetteer	Semerah	圣模那
+gazetteer	Bandar Permaisuri	柏迈苏里
+gazetteer	Alur Pongsu	亚罗邦士
+gazetteer	Mahang	麻坑
+gazetteer	Lubok China	罗木支那
+gazetteer	Menglembu	万里望
+gazetteer	Rantau	晏斗
+gazetteer	Permatang Pasir	柏玛当巴西
+gazetteer	Ceruh	积罗
+gazetteer	Nyalas	岭叻
+gazetteer	Senggarang	新加兰
+gazetteer	Bukit Jambul	占姆
+gazetteer	Mukim Tioman	刁曼
+gazetteer	Kuala Sanglang	瓜拉双弄
+gazetteer	Pontian Kechil	小笨珍
+gazetteer	Malim Nawar	双溪古月
+gazetteer	Terung	直弄
+gazetteer	Cenderiang	积莪营
+gazetteer	Gopeng	务边
+gazetteer	Linggi	宁宜
+gazetteer	Tanjung Rambutan	丹绒红毛丹
+gazetteer	Bekenu	柏戈奴
+gazetteer	Tampoi	淡杯
+gazetteer	Batu Niah	石山
+phonetic	Pelentong	佩莱恩通格
+phonetic	Puchong	普乔恩格
+phonetic	Setapak	塞塔帕克
+phonetic	Kluang	克卢安格
+phonetic	Kulim	库利姆
+phonetic	Skudai	斯库达伊
+phonetic	Sitiawan	西蒂阿瓦恩
+phonetic	Bercham	贝尔恰姆
+phonetic	Masai	马萨伊
+phonetic	Maran	马兰
+phonetic	Perling	佩尔利恩格
+phonetic	Ijok	伊乔克
+phonetic	Sentul	塞恩图尔
+phonetic	Pagoh	帕戈赫
+phonetic	Marudi	马鲁迪
+phonetic	Kepong	凯波恩格
+phonetic	Cukai	楚卡伊
+phonetic	Cyberjaya	奇伊贝尔贾亚
+phonetic	Putatan	普塔坦
+phonetic	Serendah	塞雷恩达赫
+phonetic	Segamat	塞加马特
+phonetic	Perai	佩拉伊
+phonetic	Kulai	库拉伊
+phonetic	Jelutong	杰卢通格
+phonetic	Kempas	凯姆帕斯
+phonetic	Parit	帕里特
+phonetic	Temerluh	特梅尔卢赫
+phonetic	Serian	塞里安
+phonetic	Pandamaran	帕恩达马兰
+phonetic	Bau	巴乌
+phonetic	Putrajaya	普特拉贾亚
+phonetic	Niah	尼阿赫
+phonetic	Banting	班蒂恩格
+phonetic	Bedong	贝多恩格
+phonetic	Elmina	埃尔米纳
+phonetic	Sarikei	萨里凯伊
+phonetic	Rompin	罗姆皮恩
+phonetic	Bentung	贝恩图恩格
+phonetic	Bangsar	班格萨尔
+phonetic	Lumut	卢穆特
+phonetic	Mentiri	梅恩蒂里
+phonetic	Limbang	利姆班格
+phonetic	Jawi	贾维
+phonetic	Petagas	佩塔加斯
+phonetic	Tangkak	坦格卡克
+phonetic	Selama	塞拉马
+phonetic	Dungun	杜恩古恩
+phonetic	Jerantut	杰兰图特
+phonetic	Mukah	穆卡赫
+phonetic	Gerisek	格里塞克
+phonetic	Kapit	卡皮特
+phonetic	Sik	西克
+phonetic	Kudat	库达特
+phonetic	Bahau	巴哈乌
+phonetic	Lahat	拉哈特
+phonetic	Chemor	切莫尔
+phonetic	Bakri	巴克里
+phonetic	Kuah	库阿赫
+phonetic	Seria	塞里阿
+phonetic	Bidur	比杜尔
+phonetic	Sebauh	塞巴乌赫
+phonetic	Rembau	雷姆巴乌
+phonetic	Tambunan	塔姆布纳恩
+phonetic	Beluru	贝卢鲁
+phonetic	Tampin	塔姆皮恩
+phonetic	Siburan	西布兰
+phonetic	Lundu	卢恩杜
+phonetic	Tebedu	特贝杜
+phonetic	Jenjarum	杰恩贾鲁姆
+phonetic	Peringat	佩林加特
+phonetic	Simunjan	西穆恩贾恩
+phonetic	Belaga	贝拉加
+phonetic	Mersing	梅尔西恩格
+phonetic	Labis	拉比斯
+phonetic	Marang	马兰格
+phonetic	Kuang	库安格
+phonetic	Dalat	达拉特
+phonetic	Paka	帕卡
+phonetic	Maradong	马拉多恩格
+phonetic	Selangau	塞兰加乌
+phonetic	Daro	达罗
+phonetic	Ranau	拉纳乌
+phonetic	Tutong	图通格
+phonetic	Pulai	普拉伊
+phonetic	Kampar	卡姆帕尔
+phonetic	Relau	雷拉乌
+phonetic	Glugor	格卢戈尔
+phonetic	Merlimau	梅尔利马乌
+phonetic	Seputeh	塞普特赫
+phonetic	Serasa	塞拉萨
+phonetic	Lunas	卢纳斯
+phonetic	Liang	利安格
+phonetic	Gurun	古鲁恩
+phonetic	Beaufort	贝奥福尔特
+phonetic	Pengerang	佩恩格兰格
+phonetic	Pakan	帕坎
+phonetic	Pudu	普杜
+phonetic	Keruh	凯鲁赫
+phonetic	Pusa	普萨
+phonetic	Jertih	杰尔蒂赫
+phonetic	Matu	马图
+phonetic	Telisai	特利萨伊
+phonetic	Telamba	特拉姆巴
+phonetic	Sekinchan	塞基恩恰恩
+phonetic	Lenggeng	莱恩格恩格
+phonetic	Sintok	西恩托克
+phonetic	Paloh	帕洛赫
+phonetic	Tumpat	图姆帕特
+phonetic	Gemencheh	格梅恩切赫
+phonetic	Rengit	雷恩吉特
+phonetic	Chaah	恰赫
+phonetic	Kobang	科班格
+phonetic	Spaoh	斯帕奥赫
+phonetic	Kemasik	凯马西克
+phonetic	Penaga	佩纳加
+phonetic	Pangkor	帕恩格科尔
+phonetic	Song	索恩格
+phonetic	Pantu	帕恩图
+phonetic	Karak	卡拉克
+phonetic	Beruas	贝鲁阿斯
+phonetic	Gunong	古诺恩格
+phonetic	Balingian	巴利恩吉安
+phonetic	Bandau	班达乌
+phonetic	Keriam	凯里阿姆
+phonetic	Ringlet	林格莱特
+phonetic	Lumapas	卢马帕斯
+phonetic	Binatang	比纳坦格
+phonetic	Meru	梅鲁
+phonetic	Sematan	塞马坦
+phonetic	Sundar	苏恩达尔
+phonetic	Serdang	塞尔丹格
+phonetic	Pusing	普西恩格
+phonetic	Roban	罗班
+phonetic	Gedangsa	格丹格萨
+phonetic	Niyor	尼约尔
+phonetic	Kangkong	坎格科恩格
+phonetic	Oya	奥亚
+phonetic	Langgar	兰加尔
+phonetic	Melor	梅洛尔
+phonetic	Machap	马恰普
+phonetic	Bongawan	邦加瓦恩
+phonetic	Tebengau	特贝恩加乌
+phonetic	Maludam	马卢达姆
+phonetic	Tenom	特诺姆
+phonetic	Simpang	西姆帕恩格
+phonetic	Kiudang	基乌丹格
+phonetic	Mantin	曼蒂恩
+phonetic	Budu	布杜
+phonetic	Lingga	利恩加
+phonetic	Bangar	班加尔
+phonetic	Trusan	特鲁桑
+phonetic	Bekok	贝科克
+phonetic	Lamunin	拉穆尼恩
+phonetic	Lepai	莱帕伊
+phonetic	Kerling	凯尔利恩格
+phonetic	Morib	莫里布
+phonetic	Dabong	达邦格
+phonetic	Chenderong	切恩德罗恩格
+phonetic	Igan	伊加恩
+phonetic	Belawai	贝拉瓦伊
+phonetic	Kapok	卡波克
+phonetic	Mulu	穆卢
+phonetic	Subok	苏博克
+phonetic	Muara	穆阿拉
+phonetic	Katok	卡托克
+phonetic	Sinarubai	西纳鲁巴伊
+phonetic	Junjongan	朱恩乔恩加恩
+phonetic	Kulapis	库拉皮斯
+phonetic	Limbong	利姆邦格
+phonetic	Penanjong	佩纳恩乔恩格
+phonetic	Kupang	库帕恩格
+phonetic	Sengkarai	塞恩格卡拉伊
+phonetic	Rasa	拉萨
+phonetic	Lengkuas	莱恩格库阿斯

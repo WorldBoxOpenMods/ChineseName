@@ -1,0 +1,15 @@
+label = "纳瓦特尔风格"
+humanCultureDefault = true
+shared = "americas"
+
+[pools]
+given = { label = "纳瓦特尔风格给名" }
+city = { label = "纳瓦特尔风格城市名" }
+realm = { label = "纳瓦特尔风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "联邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "纳瓦特尔语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "realm" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "氏族" }]

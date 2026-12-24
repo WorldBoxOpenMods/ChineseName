@@ -1,0 +1,15 @@
+label = "毛利风格"
+humanCultureDefault = true
+shared = "pacific"
+
+[pools]
+given = { label = "毛利风格给名" }
+city = { label = "毛利风格城市名" }
+realm = { label = "毛利风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "群岛邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "毛利语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "realm" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "氏族" }]

@@ -1,0 +1,17 @@
+label = "渔船"
+shared = "species"
+members = ["boat_fishing"]
+kind = "boat"
+
+[pools]
+given = { label = "渔船个体名" }
+place = { label = "渔船地名词根" }
+motto = { label = "渔船格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]
+
+[individual]
+person = [{ id = "given", pool = "given" }, { id = "first", literal = "渔船" }]

@@ -1,0 +1,15 @@
+label = "希腊风格"
+humanCultureDefault = true
+shared = "mediterranean"
+separator = ["·", " "]
+
+[pools]
+given = { label = "希腊风格给名" }
+surname = { label = "希腊风格姓氏" }
+city = { label = "希腊风格城市名" }
+realm = { label = "希腊风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "希腊语" }]

@@ -1,0 +1,12 @@
+label = "商船"
+shared = "species"
+prefixes = ["boat_trading"]
+kind = "boat"
+
+[pools]
+given = { label = "商船个体名" }
+place = { label = "商船地名词根" }
+motto = { label = "商船格言" }
+
+[individual]
+person = [{ id = "given", pool = "given" }, { id = "first", literal = "商船" }]

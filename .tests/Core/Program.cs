@@ -12,6 +12,18 @@ static void Check(bool result, string message)
 
 static NamingPack Read(string json) => NamingJson.Read<NamingPack>(json);
 
+var compactLexicon = Read("""
+    {"format":1,"id":"tests:compact","wordGroups":{
+        "town":{"pool":"tests:place","entries":"0123456789abcdef0123=Willow=柳林|fedcba9876543210abcd=长桥"},
+        "ford":{"pool":"tests:river","entries":"fedcba9876543210abcd=长桥"}
+    }}
+    """);
+Configuration.Validate(compactLexicon);
+Check(compactLexicon.Words.Count == 2 && compactLexicon.Words[0].Chinese == "柳林" &&
+    compactLexicon.Words[1].Chinese == null && compactLexicon.Pools["tests:river"]["tests:compact.w-fedcba9876543210abcd"] == 1 &&
+    compactLexicon.WordGroups["town"].Words.SequenceEqual(compactLexicon.Words.Select(word => word.Id)) &&
+    Read(NamingJson.WritePack(compactLexicon)).Words.Count == 2, "Shared compact words must expand once and round-trip.");
+
 const string type = "tests:person";
 const string pool = "tests:given";
 var service = new NamingService("tests:base");
@@ -555,6 +567,12 @@ foreach (var lexicon in lexicons)
 }
 catalog.SetWorld(enabledLexicons);
 Check(catalog.Generate(cityRequest).Text == baselineCity, "Enabling vocabulary changed an existing rule.");
+var exportedClassic = catalog.MakePortablePack("tests:classic-copy", null, null, enabledLexicons, null);
+var exportedCopy = Read(NamingJson.WritePack(exportedClassic));
+Check(exportedCopy.Pools["chinesename:places"].Keys.ToHashSet().SetEquals(bundled.Pools["chinesename:places"].Keys) &&
+    exportedCopy.PoolAliases.Values.All(exportedCopy.Pools.ContainsKey) &&
+    !exportedCopy.Pools.Keys.Any(key => key.StartsWith("chinesename:world-styles-lexicon.", StringComparison.Ordinal)),
+    "An export should retain its place names without copying unrelated regional pools.");
 var expanded = catalog.Inspect(cityRequest, null);
 foreach (var lexicon in lexicons)
 {

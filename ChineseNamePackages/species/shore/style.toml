@@ -1,0 +1,13 @@
+label = "潮壳"
+shared = "species"
+members = ["crab", "civ_crab", "crabzilla"]
+
+[pools]
+given = { label = "潮壳个体名" }
+place = { label = "潮壳地名词根" }
+motto = { label = "潮壳格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "港" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "潮邦" }]

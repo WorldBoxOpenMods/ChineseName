@@ -1,0 +1,13 @@
+label = "蒜裔"
+shared = "species"
+members = ["garl", "civ_garlic_man"]
+
+[pools]
+given = { label = "蒜裔个体名" }
+place = { label = "蒜裔地名词根" }
+motto = { label = "蒜裔格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

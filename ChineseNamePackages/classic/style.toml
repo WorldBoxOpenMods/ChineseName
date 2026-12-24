@@ -1,0 +1,1857 @@
+format = 1
+id = "chinesename:classic"
+label = "华语地名与人名"
+humanCultureDefault = true
+credits = ["一米（Inmny） · 原作与现版词库整理", "Wikidata Names（CC0）、Faker（MIT）· 部分西式姓名及译名参考"]
+
+[poolCredits]
+"chinesename:surname" = ["《百家姓》 · 传统姓氏资料", "daybreak1929 · 旧版词表增补"]
+"chinesename:places" = ["daybreak1929 · 旧版词表增补"]
+"chinesename:countries" = ["daybreak1929 · 旧版词表增补"]
+"chinesename:boat" = ["daybreak1929 · 旧版词表增补"]
+
+[poolLabels]
+"chinesename:surname" = "常见中文姓氏"
+"chinesename:given-first" = "中文给名首字"
+"chinesename:given-last" = "中文给名末字"
+"chinesename:western-given" = "西式给名"
+"chinesename:western-surname" = "西式姓氏"
+"chinesename:western-middle" = "西式中间名"
+"chinesename:places" = "完整地名"
+"chinesename:place-root" = "地名主体"
+"chinesename:place-suffix" = "城市后缀"
+"chinesename:river-places" = "江河地名"
+"chinesename:hill-places" = "山岭地名"
+"chinesename:coastal-places" = "沿海地名"
+"chinesename:frontier-places" = "边塞地名"
+"chinesename:countries" = "完整国名"
+"chinesename:country-root" = "国号主体"
+"chinesename:country-ending" = "国号后缀"
+"chinesename:land" = "通用号名"
+"chinesename:army-formation" = "军队编制"
+"chinesename:subspecies-trait" = "亚种生态特征"
+"chinesename:subspecies-ending" = "亚种支系后缀"
+"chinesename:culture-name" = "文化名主体"
+"chinesename:language-name" = "语言名主体"
+"chinesename:religion-name" = "宗教名主体"
+"chinesename:family-name" = "家族名主体"
+"chinesename:clan-name" = "氏族名主体"
+"chinesename:army-name" = "军队名主体"
+"chinesename:subspecies-name" = "亚种名主体"
+"chinesename:alliance-name" = "联盟名主体"
+"chinesename:world-name" = "世界名主体"
+"chinesename:war-name" = "战争地名"
+"chinesename:equipment" = "装备名"
+"chinesename:book-name" = "通用书名主体"
+"chinesename:player-name" = "玩家号名主体"
+"chinesename:alliance-emblems" = "联盟象征"
+"chinesename:alliance-ideals" = "联盟理念"
+"chinesename:alliance-ending" = "联盟后缀"
+"chinesename:complete-alliances" = "完整联盟名"
+"chinesename:personal-names" = "完整中文给名"
+"chinesename:war-conquest" = "征伐战称谓"
+"chinesename:war-vengeance" = "复仇战称谓"
+"chinesename:war-movement" = "思潮战称谓"
+"chinesename:war-uprising" = "起事称谓"
+"chinesename:war-intrigue" = "密谋战称谓"
+"chinesename:book-love-story" = "爱情故事"
+"chinesename:book-bad-story" = "轶闻杂谈"
+"chinesename:book-fable" = "寓言"
+"chinesename:book-warfare-manual" = "兵书"
+"chinesename:book-economy-manual" = "经济著作"
+"chinesename:book-stewardship-manual" = "治理著作"
+"chinesename:book-diplomacy-manual" = "外交著作"
+"chinesename:book-math" = "算学著作"
+"chinesename:book-biology" = "博物著作"
+"chinesename:book-history" = "史书"
+"chinesename:plot-action" = "通用谋划称谓"
+"chinesename:plot-action.rebellion" = "举旗起事称谓"
+"chinesename:plot-action.new-war" = "起兵谋议称谓"
+"chinesename:plot-action.alliance-create" = "筹立盟约称谓"
+"chinesename:plot-action.alliance-join" = "商议入盟称谓"
+"chinesename:plot-action.alliance-destroy" = "谋解盟约称谓"
+"chinesename:plot-action.attacker-stop-war" = "商议停战称谓"
+"chinesename:plot-action.new-book" = "立说著书称谓"
+"chinesename:plot-action.new-language" = "创制新语称谓"
+"chinesename:plot-action.new-religion" = "立教传信称谓"
+"chinesename:plot-action.new-culture" = "立制兴俗称谓"
+"chinesename:plot-action.clan-ascension" = "擢升氏族称谓"
+"chinesename:plot-action.culture-divide" = "文化分支称谓"
+"chinesename:plot-action.religion-schism" = "教派分裂称谓"
+"chinesename:plot-action.language-divergence" = "语言分化称谓"
+"chinesename:plot-action.summon-meteor-rain" = "唤落星雨称谓"
+"chinesename:plot-action.summon-earthquake" = "引发地震称谓"
+"chinesename:plot-action.summon-thunderstorm" = "召来雷暴称谓"
+"chinesename:plot-action.summon-stormfront" = "召来风暴称谓"
+"chinesename:plot-action.summon-hellstorm" = "招引炼狱风暴称谓"
+"chinesename:plot-action.summon-demons" = "召来恶魔称谓"
+"chinesename:plot-action.summon-angles" = "召来四角生灵称谓"
+"chinesename:plot-action.summon-skeletons" = "召来骷髅称谓"
+"chinesename:plot-action.summon-living-plants" = "唤醒草木称谓"
+"chinesename:plot-action.big-cast-coffee" = "广施醒神称谓"
+"chinesename:plot-action.big-cast-bubble-shield" = "广施气泡护盾称谓"
+"chinesename:plot-action.big-cast-madness" = "播下癫狂称谓"
+"chinesename:plot-action.big-cast-slowness" = "广施迟缓称谓"
+"chinesename:plot-action.cause-rebellion" = "策动叛乱称谓"
+"chinesename:equipment-kind.sword" = "剑类称谓"
+"chinesename:equipment-name.sword" = "剑类名号"
+"chinesename:equipment-kind.axe" = "斧类称谓"
+"chinesename:equipment-name.axe" = "斧类名号"
+"chinesename:equipment-kind.hammer" = "锤类称谓"
+"chinesename:equipment-name.hammer" = "锤类名号"
+"chinesename:equipment-kind.spear" = "矛类称谓"
+"chinesename:equipment-name.spear" = "矛类名号"
+"chinesename:equipment-kind.bow" = "弓类称谓"
+"chinesename:equipment-name.bow" = "弓类名号"
+"chinesename:equipment-kind.staff" = "杖类称谓"
+"chinesename:equipment-name.staff" = "杖类名号"
+"chinesename:equipment-kind.firearm" = "火器类称谓"
+"chinesename:equipment-name.firearm" = "火器类名号"
+"chinesename:equipment-kind.helmet" = "盔类称谓"
+"chinesename:equipment-name.helmet" = "盔类名号"
+"chinesename:equipment-kind.armor" = "甲类称谓"
+"chinesename:equipment-name.armor" = "甲类名号"
+"chinesename:equipment-kind.boots" = "靴类称谓"
+"chinesename:equipment-name.boots" = "靴类名号"
+"chinesename:equipment-kind.ring" = "戒类称谓"
+"chinesename:equipment-name.ring" = "戒类名号"
+"chinesename:equipment-kind.amulet" = "坠类称谓"
+"chinesename:equipment-name.amulet" = "坠类名号"
+"chinesename:equipment-kind" = "通用装备种类"
+"chinesename:equipment-material.basic" = "精工材质称谓"
+"chinesename:equipment-material.wood" = "木材质称谓"
+"chinesename:equipment-material.stone" = "石材质称谓"
+"chinesename:equipment-material.bone" = "骨材质称谓"
+"chinesename:equipment-material.leather" = "皮材质称谓"
+"chinesename:equipment-material.copper" = "铜材质称谓"
+"chinesename:equipment-material.bronze" = "青铜材质称谓"
+"chinesename:equipment-material.silver" = "银材质称谓"
+"chinesename:equipment-material.iron" = "铁材质称谓"
+"chinesename:equipment-material.steel" = "钢材质称谓"
+"chinesename:equipment-material.mythril" = "秘银材质称谓"
+"chinesename:equipment-material.adamantine" = "精金材质称谓"
+"chinesename:equipment-material" = "通用材质称谓"
+"chinesename:motto" = "通用格言"
+"chinesename:motto-kingdom" = "国家格言"
+"chinesename:motto-clan" = "氏族格言"
+"chinesename:motto-alliance" = "联盟格言"
+"chinesename:western-city-places" = "西式城名"
+"chinesename:western-kingdom-countries" = "西式国号"
+"chinesename:western-culture" = "西式文化名"
+"chinesename:western-language" = "西式语言名"
+"chinesename:western-religion" = "西式宗教名"
+"chinesename:western-family" = "西式家族名"
+"chinesename:western-clan" = "西式氏族名"
+"chinesename:western-army" = "西式军队名"
+"chinesename:western-alliance" = "西式联盟名"
+"chinesename:western-world" = "西式世界名"
+"chinesename:western-player" = "西式造物主名"
+"chinesename:western-subspecies" = "西式支系名"
+"chinesename:western-war" = "西式通用战名"
+"chinesename:western-book" = "西式通用书名"
+"chinesename:western-item" = "西式装备名"
+"chinesename:western-motto" = "西式通用格言"
+"chinesename:western-clan-human" = "西式人类氏族名"
+"chinesename:western-war-normal" = "西式征伐战名"
+"chinesename:western-war-spite" = "西式复仇战名"
+"chinesename:western-war-inspire" = "西式思潮战名"
+"chinesename:western-war-rebellion" = "西式起义名"
+"chinesename:western-war-whisper-of-war" = "西式密谋战名"
+"chinesename:western-book-love-story" = "西式爱情故事"
+"chinesename:western-book-bad-story" = "西式轶闻"
+"chinesename:western-book-fable" = "西式寓言"
+"chinesename:western-book-warfare-manual" = "西式兵书"
+"chinesename:western-book-economy-manual" = "西式经济著作"
+"chinesename:western-book-stewardship-manual" = "西式治理著作"
+"chinesename:western-book-diplomacy-manual" = "西式外交著作"
+"chinesename:western-book-math" = "西式算学著作"
+"chinesename:western-book-biology" = "西式博物著作"
+"chinesename:western-book-history" = "西式史书"
+"chinesename:western-motto-kingdom" = "西式国家格言"
+"chinesename:western-motto-clan" = "西式氏族格言"
+"chinesename:western-motto-alliance" = "西式联盟格言"
+
+[poolAliases]
+"地名" = "chinesename:places"
+"完整地名" = "chinesename:places"
+"地名主体" = "chinesename:place-root"
+"江河地名" = "chinesename:river-places"
+"山岭地名" = "chinesename:hill-places"
+"沿海地名" = "chinesename:coastal-places"
+"港口地名" = "chinesename:coastal-places"
+"边塞地名" = "chinesename:frontier-places"
+"关塞地名" = "chinesename:frontier-places"
+"城市后缀" = "chinesename:place-suffix"
+"姓氏" = "chinesename:surname"
+"给名首字" = "chinesename:given-first"
+"给名尾字" = "chinesename:given-last"
+"西式给名" = "chinesename:western-given"
+"西式姓氏" = "chinesename:western-surname"
+"西式中间名" = "chinesename:western-middle"
+"船只名" = "chinesename:boat"
+"国名" = "chinesename:countries"
+"国号主体" = "chinesename:country-root"
+"国号后缀" = "chinesename:country-ending"
+"军队编制" = "chinesename:army-formation"
+"亚种生态特征" = "chinesename:subspecies-trait"
+"亚种支系后缀" = "chinesename:subspecies-ending"
+"文化名主体" = "chinesename:culture-name"
+"语言名主体" = "chinesename:language-name"
+"宗教名主体" = "chinesename:religion-name"
+"家族名主体" = "chinesename:family-name"
+"氏族名主体" = "chinesename:clan-name"
+"军队名主体" = "chinesename:army-name"
+"亚种名主体" = "chinesename:subspecies-name"
+"联盟名主体" = "chinesename:alliance-name"
+"世界名主体" = "chinesename:world-name"
+"战争地名" = "chinesename:war-name"
+"装备名" = "chinesename:equipment"
+"通用书名主体" = "chinesename:book-name"
+"玩家号名主体" = "chinesename:player-name"
+"联盟象征" = "chinesename:alliance-emblems"
+"联盟理念" = "chinesename:alliance-ideals"
+"联盟后缀" = "chinesename:alliance-ending"
+"完整联盟名" = "chinesename:complete-alliances"
+"完整中文给名" = "chinesename:personal-names"
+"征伐战称谓" = "chinesename:war-conquest"
+"复仇战称谓" = "chinesename:war-vengeance"
+"思潮战称谓" = "chinesename:war-movement"
+"起事称谓" = "chinesename:war-uprising"
+"密谋战称谓" = "chinesename:war-intrigue"
+"爱情故事主题" = "chinesename:book-love-story"
+"轶闻杂谈主题" = "chinesename:book-bad-story"
+"寓言主题" = "chinesename:book-fable"
+"兵书主题" = "chinesename:book-warfare-manual"
+"经济著作主题" = "chinesename:book-economy-manual"
+"治理著作主题" = "chinesename:book-stewardship-manual"
+"外交著作主题" = "chinesename:book-diplomacy-manual"
+"算学著作主题" = "chinesename:book-math"
+"博物著作主题" = "chinesename:book-biology"
+"史书主题" = "chinesename:book-history"
+"剑类称谓" = "chinesename:equipment-kind.sword"
+"剑类名号" = "chinesename:equipment-name.sword"
+"斧类称谓" = "chinesename:equipment-kind.axe"
+"斧类名号" = "chinesename:equipment-name.axe"
+"锤类称谓" = "chinesename:equipment-kind.hammer"
+"锤类名号" = "chinesename:equipment-name.hammer"
+"矛类称谓" = "chinesename:equipment-kind.spear"
+"矛类名号" = "chinesename:equipment-name.spear"
+"弓类称谓" = "chinesename:equipment-kind.bow"
+"弓类名号" = "chinesename:equipment-name.bow"
+"杖类称谓" = "chinesename:equipment-kind.staff"
+"杖类名号" = "chinesename:equipment-name.staff"
+"火器类称谓" = "chinesename:equipment-kind.firearm"
+"火器类名号" = "chinesename:equipment-name.firearm"
+"盔类称谓" = "chinesename:equipment-kind.helmet"
+"盔类名号" = "chinesename:equipment-name.helmet"
+"甲类称谓" = "chinesename:equipment-kind.armor"
+"甲类名号" = "chinesename:equipment-name.armor"
+"靴类称谓" = "chinesename:equipment-kind.boots"
+"靴类名号" = "chinesename:equipment-name.boots"
+"戒类称谓" = "chinesename:equipment-kind.ring"
+"戒类名号" = "chinesename:equipment-name.ring"
+"坠类称谓" = "chinesename:equipment-kind.amulet"
+"坠类名号" = "chinesename:equipment-name.amulet"
+"通用格言" = "chinesename:motto"
+"国家格言" = "chinesename:motto-kingdom"
+"氏族格言" = "chinesename:motto-clan"
+"联盟格言" = "chinesename:motto-alliance"
+"西式城名" = "chinesename:western-city-places"
+"西式国号" = "chinesename:western-kingdom-countries"
+"西式文化名" = "chinesename:western-culture"
+"西式语言名" = "chinesename:western-language"
+"西式宗教名" = "chinesename:western-religion"
+"西式家族名" = "chinesename:western-family"
+"西式氏族名" = "chinesename:western-clan"
+"西式军队名" = "chinesename:western-army"
+"西式联盟名" = "chinesename:western-alliance"
+"西式世界名" = "chinesename:western-world"
+"西式造物主名" = "chinesename:western-player"
+"西式支系名" = "chinesename:western-subspecies"
+"西式通用战名" = "chinesename:western-war"
+"西式通用书名" = "chinesename:western-book"
+"西式装备名" = "chinesename:western-item"
+"西式通用格言" = "chinesename:western-motto"
+"西式人类氏族名" = "chinesename:western-clan-human"
+"西式征伐战名" = "chinesename:western-war-normal"
+"西式复仇战名" = "chinesename:western-war-spite"
+"西式思潮战名" = "chinesename:western-war-inspire"
+"西式起义名" = "chinesename:western-war-rebellion"
+"西式密谋战名" = "chinesename:western-war-whisper-of-war"
+"西式爱情故事" = "chinesename:western-book-love-story"
+"西式轶闻" = "chinesename:western-book-bad-story"
+"西式寓言" = "chinesename:western-book-fable"
+"西式兵书" = "chinesename:western-book-warfare-manual"
+"西式经济著作" = "chinesename:western-book-economy-manual"
+"西式治理著作" = "chinesename:western-book-stewardship-manual"
+"西式外交著作" = "chinesename:western-book-diplomacy-manual"
+"西式算学著作" = "chinesename:western-book-math"
+"西式博物著作" = "chinesename:western-book-biology"
+"西式史书" = "chinesename:western-book-history"
+"西式国家格言" = "chinesename:western-motto-kingdom"
+"西式氏族格言" = "chinesename:western-motto-clan"
+"西式联盟格言" = "chinesename:western-motto-alliance"
+
+[cultureVariants]
+short-personal-names = { type = "worldbox:person", rule = "sapient", part = "given", chance = 0.53 }
+long-personal-names = { type = "worldbox:person", rule = "sapient", part = "given", chance = 0.95 }
+vernacular-language-names = { type = "worldbox:language", rule = "default", part = "suffix", literal = "话" }
+hall-family-names = { type = "worldbox:family", rule = "default", part = "suffix", literal = "堂" }
+tradition-religion-names = { type = "worldbox:religion", rule = "default", part = "suffix", literal = "道" }
+gazetteer-book-names = { type = "worldbox:book", rule = "history", part = "suffix", literal = "志" }
+
+[groups]
+english-given = "chinesename:western-given"
+french-given = "chinesename:western-given"
+english-surnames = "chinesename:western-surname"
+french-surnames = "chinesename:western-surname"
+clear-given-names = "chinesename:given-first"
+quiet-given-names = "chinesename:given-first"
+river-places = "chinesename:places"
+hill-places = "chinesename:places"
+root-waterways = "chinesename:place-root"
+root-inland = "chinesename:place-root"
+river-streams = "chinesename:river-places"
+river-fords = "chinesename:river-places"
+hill-ridges = "chinesename:hill-places"
+hill-settlements = "chinesename:hill-places"
+coastal-bays = "chinesename:coastal-places"
+coastal-islands = "chinesename:coastal-places"
+frontier-ramparts = "chinesename:frontier-places"
+frontier-steppes = "chinesename:frontier-places"
+city-administrative-endings = "chinesename:place-suffix"
+city-fortified-endings = "chinesename:place-suffix"
+river-countries = "chinesename:country-root"
+inland-countries = "chinesename:country-root"
+river-cultures = "chinesename:culture-name"
+craft-cultures = "chinesename:culture-name"
+river-language-names = "chinesename:language-name"
+northern-language-names = "chinesename:language-name"
+sky-religions = "chinesename:religion-name"
+land-religions = "chinesename:religion-name"
+scholarly-halls = "chinesename:family-name"
+pastoral-halls = "chinesename:family-name"
+landscape-clans = "chinesename:clan-name"
+civic-clans = "chinesename:clan-name"
+guard-armies = "chinesename:army-name"
+mobile-armies = "chinesename:army-name"
+terrain-alliances = "chinesename:alliance-name"
+common-cause-alliances = "chinesename:alliance-name"
+classical-given-names = "chinesename:personal-names"
+landscape-given-names = "chinesename:personal-names"
+maritime-worlds = "chinesename:world-name"
+sky-worlds = "chinesename:world-name"
+celestial-titles = "chinesename:player-name"
+landscape-titles = "chinesename:player-name"
+early-love-story-titles = "chinesename:book-love-story"
+alternate-love-story-titles = "chinesename:book-love-story"
+early-bad-story-titles = "chinesename:book-bad-story"
+alternate-bad-story-titles = "chinesename:book-bad-story"
+early-fable-titles = "chinesename:book-fable"
+alternate-fable-titles = "chinesename:book-fable"
+early-warfare-manual-titles = "chinesename:book-warfare-manual"
+alternate-warfare-manual-titles = "chinesename:book-warfare-manual"
+early-economy-manual-titles = "chinesename:book-economy-manual"
+alternate-economy-manual-titles = "chinesename:book-economy-manual"
+early-stewardship-manual-titles = "chinesename:book-stewardship-manual"
+alternate-stewardship-manual-titles = "chinesename:book-stewardship-manual"
+early-diplomacy-manual-titles = "chinesename:book-diplomacy-manual"
+alternate-diplomacy-manual-titles = "chinesename:book-diplomacy-manual"
+early-math-titles = "chinesename:book-math"
+alternate-math-titles = "chinesename:book-math"
+early-biology-titles = "chinesename:book-biology"
+alternate-biology-titles = "chinesename:book-biology"
+early-history-titles = "chinesename:book-history"
+alternate-history-titles = "chinesename:book-history"
+plot-rebellion = "chinesename:plot-action.rebellion"
+plot-new-war = "chinesename:plot-action.new-war"
+plot-alliance-create = "chinesename:plot-action.alliance-create"
+plot-alliance-join = "chinesename:plot-action.alliance-join"
+plot-alliance-destroy = "chinesename:plot-action.alliance-destroy"
+plot-attacker-stop-war = "chinesename:plot-action.attacker-stop-war"
+plot-new-book = "chinesename:plot-action.new-book"
+plot-new-language = "chinesename:plot-action.new-language"
+plot-new-religion = "chinesename:plot-action.new-religion"
+plot-new-culture = "chinesename:plot-action.new-culture"
+plot-clan-ascension = "chinesename:plot-action.clan-ascension"
+plot-culture-divide = "chinesename:plot-action.culture-divide"
+plot-religion-schism = "chinesename:plot-action.religion-schism"
+plot-language-divergence = "chinesename:plot-action.language-divergence"
+plot-summon-meteor-rain = "chinesename:plot-action.summon-meteor-rain"
+plot-summon-earthquake = "chinesename:plot-action.summon-earthquake"
+plot-summon-thunderstorm = "chinesename:plot-action.summon-thunderstorm"
+plot-summon-stormfront = "chinesename:plot-action.summon-stormfront"
+plot-summon-hellstorm = "chinesename:plot-action.summon-hellstorm"
+plot-summon-demons = "chinesename:plot-action.summon-demons"
+plot-summon-angles = "chinesename:plot-action.summon-angles"
+plot-summon-skeletons = "chinesename:plot-action.summon-skeletons"
+plot-summon-living-plants = "chinesename:plot-action.summon-living-plants"
+plot-big-cast-coffee = "chinesename:plot-action.big-cast-coffee"
+plot-big-cast-bubble-shield = "chinesename:plot-action.big-cast-bubble-shield"
+plot-big-cast-madness = "chinesename:plot-action.big-cast-madness"
+plot-big-cast-slowness = "chinesename:plot-action.big-cast-slowness"
+plot-cause-rebellion = "chinesename:plot-action.cause-rebellion"
+kingdom-traditional-mottos = "chinesename:motto-kingdom"
+kingdom-alternative-mottos = "chinesename:motto-kingdom"
+clan-traditional-mottos = "chinesename:motto-clan"
+clan-alternative-mottos = "chinesename:motto-clan"
+alliance-traditional-mottos = "chinesename:motto-alliance"
+alliance-alternative-mottos = "chinesename:motto-alliance"
+
+[[rules.person]]
+id = "sapient"
+parts = [{ id = "surname", pool = "chinesename:surname" }, { id = "first", pool = "chinesename:given-first" }, { id = "given", pool = "chinesename:given-last", optional = true, chance = 0.84 }]
+priority = 10
+when = { kind = "sapient" }
+
+[[rules.person]]
+id = "western"
+parts = [{ id = "given", pool = "chinesename:western-given" }, { id = "surname", pool = "chinesename:western-surname" }]
+when = { kind = "sapient" }
+presetOnly = true
+writing = "Chinese"
+chineseSeparator = "·"
+originalSeparator = " "
+
+[[rules.person]]
+id = "elf"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:elf" }]
+priority = 30
+when = { species = "elf", kind = "sapient" }
+
+[[rules.person]]
+id = "orc"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:orc" }]
+priority = 30
+when = { species = "orc", kind = "sapient" }
+
+[[rules.person]]
+id = "dwarf"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:dwarf" }]
+priority = 30
+when = { species = "dwarf", kind = "sapient" }
+
+[[rules.person]]
+id = "mob-acid_blob"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-acid_blob", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-acid_blob" }]
+priority = 20
+when = { species = "acid_blob", kind = "creature" }
+
+[[rules.person]]
+id = "mob-alien"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-alien", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-alien" }]
+priority = 20
+when = { species = "alien", kind = "creature" }
+
+[[rules.person]]
+id = "mob-alpaca"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-alpaca", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-alpaca" }]
+priority = 20
+when = { species = "alpaca", kind = "creature" }
+
+[[rules.person]]
+id = "mob-angle"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-angle", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-angle" }]
+priority = 20
+when = { species = "angle", kind = "creature" }
+
+[[rules.person]]
+id = "mob-ant"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-ant", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-ant" }]
+priority = 20
+when = { species = "ant", kind = "creature" }
+
+[[rules.person]]
+id = "mob-armadillo"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-armadillo", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-armadillo" }]
+priority = 20
+when = { species = "armadillo", kind = "creature" }
+
+[[rules.person]]
+id = "mob-assimilator"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-assimilator", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-assimilator" }]
+priority = 20
+when = { species = "assimilator", kind = "creature" }
+
+[[rules.person]]
+id = "mob-bandit"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-bandit", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-bandit" }]
+priority = 20
+when = { species = "bandit", kind = "creature" }
+
+[[rules.person]]
+id = "mob-bear"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-bear", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-bear" }]
+priority = 20
+when = { species = "bear", kind = "creature" }
+
+[[rules.person]]
+id = "mob-bioblob"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-bioblob", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-bioblob" }]
+priority = 20
+when = { species = "bioblob", kind = "creature" }
+
+[[rules.person]]
+id = "mob-buffalo"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-buffalo", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-buffalo" }]
+priority = 20
+when = { species = "buffalo", kind = "creature" }
+
+[[rules.person]]
+id = "mob-bug"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-bug", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-bug" }]
+priority = 20
+when = { species = "bug", kind = "creature" }
+
+[[rules.person]]
+id = "mob-candy"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-candy", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-candy" }]
+priority = 20
+when = { species = "candy", kind = "creature" }
+
+[[rules.person]]
+id = "mob-capybara"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-capybara", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-capybara" }]
+priority = 20
+when = { species = "capybara", kind = "creature" }
+
+[[rules.person]]
+id = "mob-cat"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-cat", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-cat" }]
+priority = 20
+when = { species = "cat", kind = "creature" }
+
+[[rules.person]]
+id = "mob-chicken"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-chicken", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-chicken" }]
+priority = 20
+when = { species = "chicken", kind = "creature" }
+
+[[rules.person]]
+id = "mob-cold_one"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-cold_one", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-cold_one" }]
+priority = 20
+when = { species = "cold_one", kind = "creature" }
+
+[[rules.person]]
+id = "mob-cow"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-cow", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-cow" }]
+priority = 20
+when = { species = "cow", kind = "creature" }
+
+[[rules.person]]
+id = "mob-crab"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-crab", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-crab" }]
+priority = 20
+when = { species = "crab", kind = "creature" }
+
+[[rules.person]]
+id = "mob-crocodile"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-crocodile", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-crocodile" }]
+priority = 20
+when = { species = "crocodile", kind = "creature" }
+
+[[rules.person]]
+id = "mob-crystal_sword"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-crystal_sword", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-crystal_sword" }]
+priority = 20
+when = { species = "crystal_sword", kind = "creature" }
+
+[[rules.person]]
+id = "mob-crystal"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-crystal", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-crystal" }]
+priority = 20
+when = { species = "crystal", kind = "creature" }
+
+[[rules.person]]
+id = "mob-demon"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-demon", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-demon" }]
+priority = 20
+when = { species = "demon", kind = "creature" }
+
+[[rules.person]]
+id = "mob-evil_mage"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-evil_mage", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-evil_mage" }]
+priority = 20
+when = { species = "evil_mage", kind = "creature" }
+
+[[rules.person]]
+id = "mob-fairy"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-fairy", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-fairy" }]
+priority = 20
+when = { species = "fairy", kind = "creature" }
+
+[[rules.person]]
+id = "mob-fire_elemental"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-fire_elemental", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-fire_elemental" }]
+priority = 20
+when = { species = "fire_elemental", kind = "creature" }
+
+[[rules.person]]
+id = "mob-fire_skull"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-fire_skull", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-fire_skull" }]
+priority = 20
+when = { species = "fire_skull", kind = "creature" }
+
+[[rules.person]]
+id = "mob-flower"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-flower", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-flower" }]
+priority = 20
+when = { species = "flower", kind = "creature" }
+
+[[rules.person]]
+id = "mob-fox"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-fox", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-fox" }]
+priority = 20
+when = { species = "fox", kind = "creature" }
+
+[[rules.person]]
+id = "mob-frog"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-frog", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-frog" }]
+priority = 20
+when = { species = "frog", kind = "creature" }
+
+[[rules.person]]
+id = "mob-garlic"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-garlic", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-garlic" }]
+priority = 20
+when = { species = "garlic", kind = "creature" }
+
+[[rules.person]]
+id = "mob-ghost"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-ghost", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-ghost" }]
+priority = 20
+when = { species = "ghost", kind = "creature" }
+
+[[rules.person]]
+id = "mob-goat"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-goat", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-goat" }]
+priority = 20
+when = { species = "goat", kind = "creature" }
+
+[[rules.person]]
+id = "mob-greg"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-greg", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-greg" }]
+priority = 20
+when = { species = "greg", kind = "creature" }
+
+[[rules.person]]
+id = "mob-homie"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-homie", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-homie" }]
+priority = 20
+when = { species = "homie", kind = "creature" }
+
+[[rules.person]]
+id = "mob-hyena"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-hyena", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-hyena" }]
+priority = 20
+when = { species = "hyena", kind = "creature" }
+
+[[rules.person]]
+id = "mob-jumpy_skull"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-jumpy_skull", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-jumpy_skull" }]
+priority = 20
+when = { species = "jumpy_skull", kind = "creature" }
+
+[[rules.person]]
+id = "mob-lemon"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-lemon", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-lemon" }]
+priority = 20
+when = { species = "lemon", kind = "creature" }
+
+[[rules.person]]
+id = "mob-lil_pumpkin"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-lil_pumpkin", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-lil_pumpkin" }]
+priority = 20
+when = { species = "lil_pumpkin", kind = "creature" }
+
+[[rules.person]]
+id = "mob-living_house"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-living_house", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-living_house" }]
+priority = 20
+when = { species = "living_house", kind = "creature" }
+
+[[rules.person]]
+id = "mob-living_plant"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-living_plant", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-living_plant" }]
+priority = 20
+when = { species = "living_plant", kind = "creature" }
+
+[[rules.person]]
+id = "mob-monkey"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-monkey", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-monkey" }]
+priority = 20
+when = { species = "monkey", kind = "creature" }
+
+[[rules.person]]
+id = "mob-necromancer"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-necromancer", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-necromancer" }]
+priority = 20
+when = { species = "necromancer", kind = "creature" }
+
+[[rules.person]]
+id = "mob-penguin"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-penguin", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-penguin" }]
+priority = 20
+when = { species = "penguin", kind = "creature" }
+
+[[rules.person]]
+id = "mob-piranha"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-piranha", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-piranha" }]
+priority = 20
+when = { species = "piranha", kind = "creature" }
+
+[[rules.person]]
+id = "mob-rabbit"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-rabbit", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-rabbit" }]
+priority = 20
+when = { species = "rabbit", kind = "creature" }
+
+[[rules.person]]
+id = "mob-raccoon"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-raccoon", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-raccoon" }]
+priority = 20
+when = { species = "raccoon", kind = "creature" }
+
+[[rules.person]]
+id = "mob-rat"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-rat", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-rat" }]
+priority = 20
+when = { species = "rat", kind = "creature" }
+
+[[rules.person]]
+id = "mob-rhino"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-rhino", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-rhino" }]
+priority = 20
+when = { species = "rhino", kind = "creature" }
+
+[[rules.person]]
+id = "mob-scorpion"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-scorpion", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-scorpion" }]
+priority = 20
+when = { species = "scorpion", kind = "creature" }
+
+[[rules.person]]
+id = "mob-sheep"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-sheep", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-sheep" }]
+priority = 20
+when = { species = "sheep", kind = "creature" }
+
+[[rules.person]]
+id = "mob-skeleton"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-skeleton", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-skeleton" }]
+priority = 20
+when = { species = "skeleton", kind = "creature" }
+
+[[rules.person]]
+id = "mob-snake"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-snake", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-snake" }]
+priority = 20
+when = { species = "snake", kind = "creature" }
+
+[[rules.person]]
+id = "mob-snowman"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-snowman", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-snowman" }]
+priority = 20
+when = { species = "snowman", kind = "creature" }
+
+[[rules.person]]
+id = "mob-turtle"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-turtle", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-turtle" }]
+priority = 20
+when = { species = "turtle", kind = "creature" }
+
+[[rules.person]]
+id = "mob-ufo"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-ufo", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-ufo" }]
+priority = 20
+when = { species = "ufo", kind = "creature" }
+
+[[rules.person]]
+id = "mob-white_mage"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-white_mage", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-white_mage" }]
+priority = 20
+when = { species = "white_mage", kind = "creature" }
+
+[[rules.person]]
+id = "mob-wolf"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:lead-wolf", optional = true, chance = 0.52 }, { id = "given", pool = "chinesename:mob-wolf" }]
+priority = 20
+when = { species = "wolf", kind = "creature" }
+
+[[rules.person]]
+id = "boat"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:boat" }, { id = "suffix", literal = "号" }]
+priority = 10
+when = { kind = "boat" }
+
+[[rules.person]]
+id = "boat-fishing"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:boat" }, { id = "suffix", literal = "渔舟" }]
+priority = 30
+when = { kind = "boat", species = "boat_fishing" }
+
+[[rules.person]]
+id = "boat-transport"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:boat" }, { id = "suffix", literal = "渡船" }]
+priority = 30
+when = { kind = "boat", species = "boat_transport" }
+
+[[rules.person]]
+id = "boat-trading"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:boat" }, { id = "suffix", literal = "商舶" }]
+priority = 30
+when = { kind = "boat", species = "boat_trading" }
+
+[[rules.person]]
+id = "battle-boat"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:boat" }, { id = "suffix", literal = "战舰" }]
+priority = 30
+when = { kind = "boat", species = "battle_boat" }
+
+[[rules.person]]
+id = "creature-dragon"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-dragon" }]
+priority = 24
+when = { kind = "creature", species = "dragon" }
+
+[[rules.person]]
+id = "creature-unicorn"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-unicorn" }]
+priority = 24
+when = { kind = "creature", species = "unicorn" }
+
+[[rules.person]]
+id = "creature-crabzilla"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-crabzilla" }]
+priority = 24
+when = { kind = "creature", species = "crabzilla" }
+
+[[rules.person]]
+id = "creature-dog"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-dog" }]
+priority = 24
+when = { kind = "creature", species = "dog" }
+
+[[rules.person]]
+id = "creature-ostrich"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-ostrich" }]
+priority = 24
+when = { kind = "creature", species = "ostrich" }
+
+[[rules.person]]
+id = "creature-seal"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-seal" }]
+priority = 24
+when = { kind = "creature", species = "seal" }
+
+[[rules.person]]
+id = "creature-bee"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-bee" }]
+priority = 24
+when = { kind = "creature", species = "bee" }
+
+[[rules.person]]
+id = "creature-beetle"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-beetle" }]
+priority = 24
+when = { kind = "creature", species = "beetle" }
+
+[[rules.person]]
+id = "creature-butterfly"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-butterfly" }]
+priority = 24
+when = { kind = "creature", species = "butterfly" }
+
+[[rules.person]]
+id = "creature-fly"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-fly" }]
+priority = 24
+when = { kind = "creature", species = "fly" }
+
+[[rules.person]]
+id = "creature-grasshopper"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-grasshopper" }]
+priority = 24
+when = { kind = "creature", species = "grasshopper" }
+
+[[rules.person]]
+id = "creature-sand_spider"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-sand_spider" }]
+priority = 24
+when = { kind = "creature", species = "sand_spider" }
+
+[[rules.person]]
+id = "creature-flower_bud"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-flower_bud" }]
+priority = 24
+when = { kind = "creature", species = "flower_bud" }
+
+[[rules.person]]
+id = "creature-lemon_snail"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-lemon_snail" }]
+priority = 24
+when = { kind = "creature", species = "lemon_snail" }
+
+[[rules.person]]
+id = "creature-smore"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-smore" }]
+priority = 24
+when = { kind = "creature", species = "smore" }
+
+[[rules.person]]
+id = "creature-garl"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-garl" }]
+priority = 24
+when = { kind = "creature", species = "garl" }
+
+[[rules.person]]
+id = "creature-printer"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-printer" }]
+priority = 24
+when = { kind = "creature", species = "printer" }
+
+[[rules.person]]
+id = "creature-ufo"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-ufo" }]
+priority = 24
+when = { kind = "creature", species = "UFO" }
+
+[[rules.person]]
+id = "creature-god_finger"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-god_finger" }]
+priority = 24
+when = { kind = "creature", species = "god_finger" }
+
+[[rules.person]]
+id = "creature-druid"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-druid" }]
+priority = 24
+when = { kind = "creature", species = "druid" }
+
+[[rules.person]]
+id = "creature-plague_doctor"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-plague_doctor" }]
+priority = 24
+when = { kind = "creature", species = "plague_doctor" }
+
+[[rules.person]]
+id = "creature-worm"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-worm" }]
+priority = 24
+when = { kind = "creature", species = "worm" }
+
+[[rules.person]]
+id = "creature-living_plants"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-living_plants" }]
+priority = 24
+when = { kind = "creature", species = "living_plants" }
+
+[[rules.person]]
+id = "group-zombie"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-zombie" }]
+priority = 16
+whenStartsWith = { species = "zombie" }
+
+[[rules.person]]
+id = "group-skeleton"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-skeleton" }]
+priority = 16
+whenStartsWith = { species = "skeleton" }
+
+[[rules.person]]
+id = "group-mush"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-mush" }]
+priority = 16
+whenStartsWith = { species = "mush_" }
+
+[[rules.person]]
+id = "group-tumor"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-tumor" }]
+priority = 16
+whenStartsWith = { species = "tumor_" }
+
+[[rules.person]]
+id = "group-fire-elemental"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-fire-elemental" }]
+priority = 16
+whenStartsWith = { species = "fire_elemental" }
+
+[[rules.person]]
+id = "group-ant"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:group-ant" }]
+priority = 16
+whenStartsWith = { species = "ant_" }
+
+[[rules.person]]
+id = "civ-acid_blob"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-acid_blob" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_acid_blob" }
+
+[[rules.person]]
+id = "civ-alien"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-alien" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_alien" }
+
+[[rules.person]]
+id = "civ-alpaca"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-alpaca" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_alpaca" }
+
+[[rules.person]]
+id = "civ-angle"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-angle" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_angle" }
+
+[[rules.person]]
+id = "civ-ant"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-ant" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_ant" }
+
+[[rules.person]]
+id = "civ-armadillo"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-armadillo" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_armadillo" }
+
+[[rules.person]]
+id = "civ-assimilator"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-assimilator" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_assimilator" }
+
+[[rules.person]]
+id = "civ-bandit"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-bandit" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_bandit" }
+
+[[rules.person]]
+id = "civ-bear"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-bear" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_bear" }
+
+[[rules.person]]
+id = "civ-bioblob"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-bioblob" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_bioblob" }
+
+[[rules.person]]
+id = "civ-buffalo"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-buffalo" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_buffalo" }
+
+[[rules.person]]
+id = "civ-bug"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-bug" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_bug" }
+
+[[rules.person]]
+id = "civ-candy"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-candy" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_candy" }
+
+[[rules.person]]
+id = "civ-capybara"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-capybara" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_capybara" }
+
+[[rules.person]]
+id = "civ-cat"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-cat" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_cat" }
+
+[[rules.person]]
+id = "civ-chicken"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-chicken" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_chicken" }
+
+[[rules.person]]
+id = "civ-cold_one"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-cold_one" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_cold_one" }
+
+[[rules.person]]
+id = "civ-cow"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-cow" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_cow" }
+
+[[rules.person]]
+id = "civ-crab"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-crab" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_crab" }
+
+[[rules.person]]
+id = "civ-crocodile"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-crocodile" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_crocodile" }
+
+[[rules.person]]
+id = "civ-crystal_sword"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-crystal_sword" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_crystal_sword" }
+
+[[rules.person]]
+id = "civ-crystal"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-crystal" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_crystal" }
+
+[[rules.person]]
+id = "civ-demon"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-demon" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_demon" }
+
+[[rules.person]]
+id = "civ-evil_mage"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-evil_mage" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_evil_mage" }
+
+[[rules.person]]
+id = "civ-fairy"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-fairy" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_fairy" }
+
+[[rules.person]]
+id = "civ-fire_elemental"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-fire_elemental" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_fire_elemental" }
+
+[[rules.person]]
+id = "civ-fire_skull"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-fire_skull" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_fire_skull" }
+
+[[rules.person]]
+id = "civ-flower"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-flower" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_flower" }
+
+[[rules.person]]
+id = "civ-fox"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-fox" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_fox" }
+
+[[rules.person]]
+id = "civ-frog"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-frog" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_frog" }
+
+[[rules.person]]
+id = "civ-garlic"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-garlic" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_garlic" }
+
+[[rules.person]]
+id = "civ-ghost"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-ghost" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_ghost" }
+
+[[rules.person]]
+id = "civ-goat"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-goat" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_goat" }
+
+[[rules.person]]
+id = "civ-greg"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-greg" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_greg" }
+
+[[rules.person]]
+id = "civ-homie"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-homie" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_homie" }
+
+[[rules.person]]
+id = "civ-hyena"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-hyena" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_hyena" }
+
+[[rules.person]]
+id = "civ-jumpy_skull"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-jumpy_skull" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_jumpy_skull" }
+
+[[rules.person]]
+id = "civ-lemon"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-lemon" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_lemon" }
+
+[[rules.person]]
+id = "civ-lil_pumpkin"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-lil_pumpkin" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_lil_pumpkin" }
+
+[[rules.person]]
+id = "civ-living_house"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-living_house" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_living_house" }
+
+[[rules.person]]
+id = "civ-living_plant"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-living_plant" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_living_plant" }
+
+[[rules.person]]
+id = "civ-monkey"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-monkey" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_monkey" }
+
+[[rules.person]]
+id = "civ-necromancer"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-necromancer" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_necromancer" }
+
+[[rules.person]]
+id = "civ-penguin"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-penguin" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_penguin" }
+
+[[rules.person]]
+id = "civ-piranha"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-piranha" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_piranha" }
+
+[[rules.person]]
+id = "civ-rabbit"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-rabbit" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_rabbit" }
+
+[[rules.person]]
+id = "civ-raccoon"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-raccoon" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_raccoon" }
+
+[[rules.person]]
+id = "civ-rat"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-rat" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_rat" }
+
+[[rules.person]]
+id = "civ-rhino"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-rhino" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_rhino" }
+
+[[rules.person]]
+id = "civ-scorpion"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-scorpion" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_scorpion" }
+
+[[rules.person]]
+id = "civ-sheep"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-sheep" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_sheep" }
+
+[[rules.person]]
+id = "civ-skeleton"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-skeleton" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_skeleton" }
+
+[[rules.person]]
+id = "civ-snake"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-snake" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_snake" }
+
+[[rules.person]]
+id = "civ-snowman"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-snowman" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_snowman" }
+
+[[rules.person]]
+id = "civ-turtle"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-turtle" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_turtle" }
+
+[[rules.person]]
+id = "civ-ufo"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-ufo" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_ufo" }
+
+[[rules.person]]
+id = "civ-white_mage"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-white_mage" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_white_mage" }
+
+[[rules.person]]
+id = "civ-wolf"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:mob-wolf" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_wolf" }
+
+[[rules.person]]
+id = "civ-dragon"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-dragon" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_dragon" }
+
+[[rules.person]]
+id = "civ-unicorn"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-unicorn" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_unicorn" }
+
+[[rules.person]]
+id = "civ-crabzilla"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-crabzilla" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_crabzilla" }
+
+[[rules.person]]
+id = "civ-dog"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-dog" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_dog" }
+
+[[rules.person]]
+id = "civ-ostrich"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-ostrich" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_ostrich" }
+
+[[rules.person]]
+id = "civ-seal"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-seal" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_seal" }
+
+[[rules.person]]
+id = "civ-bee"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-bee" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_bee" }
+
+[[rules.person]]
+id = "civ-beetle"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-beetle" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_beetle" }
+
+[[rules.person]]
+id = "civ-butterfly"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-butterfly" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_butterfly" }
+
+[[rules.person]]
+id = "civ-fly"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-fly" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_fly" }
+
+[[rules.person]]
+id = "civ-grasshopper"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-grasshopper" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_grasshopper" }
+
+[[rules.person]]
+id = "civ-sand_spider"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-sand_spider" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_sand_spider" }
+
+[[rules.person]]
+id = "civ-flower_bud"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-flower_bud" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_flower_bud" }
+
+[[rules.person]]
+id = "civ-lemon_snail"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-lemon_snail" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_lemon_snail" }
+
+[[rules.person]]
+id = "civ-smore"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-smore" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_smore" }
+
+[[rules.person]]
+id = "civ-garl"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-garl" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_garl" }
+
+[[rules.person]]
+id = "civ-printer"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-printer" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_printer" }
+
+[[rules.person]]
+id = "civ-god_finger"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-god_finger" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_god_finger" }
+
+[[rules.person]]
+id = "civ-druid"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-druid" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_druid" }
+
+[[rules.person]]
+id = "civ-plague_doctor"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-plague_doctor" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_plague_doctor" }
+
+[[rules.person]]
+id = "civ-worm"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-worm" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_worm" }
+
+[[rules.person]]
+id = "civ-living_plants"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:creature-living_plants" }, { id = "tail", pool = "chinesename:given-last", optional = true, chance = 0.3 }]
+priority = 22
+when = { kind = "sapient", species = "civ_living_plants" }
+
+[[rules.person]]
+id = "uplifted"
+parts = [{ id = "surname", literal = "" }, { id = "first", pool = "chinesename:given-first" }, { id = "given", pool = "chinesename:given-last" }]
+priority = 16
+when = { kind = "sapient" }
+whenStartsWith = { species = "civ_" }
+
+[[rules.person]]
+id = "creature"
+parts = [{ id = "surname", literal = "" }, { id = "given", pool = "chinesename:nickname" }]
+
+[[rules.culture]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:culture-name" }, { id = "suffix", literal = "之风" }]
+
+[[rules.language]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:language-name" }, { id = "suffix", literal = "语" }]
+
+[[rules.religion]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:religion-name" }, { id = "suffix", literal = "教" }]
+
+[[rules.family]]
+id = "default"
+parts = [{ id = "name", input = "founder-surname", fallbackPool = "chinesename:family-name" }, { id = "suffix", literal = "一门" }]
+
+[[rules.clan]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:clan-name" }, { id = "suffix", literal = "氏族" }]
+
+[[rules.army]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:army-name" }, { id = "suffix", pool = "chinesename:army-formation" }]
+
+[[rules.subspecies]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:subspecies-name" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+
+[[rules.subspecies]]
+id = "biome-biomass"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-biomass" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_biomass" }
+
+[[rules.subspecies]]
+id = "biome-birch"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-birch" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_birch" }
+
+[[rules.subspecies]]
+id = "biome-candy"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-candy" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_candy" }
+
+[[rules.subspecies]]
+id = "biome-celestial"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-celestial" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_celestial" }
+
+[[rules.subspecies]]
+id = "biome-clover"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-clover" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_clover" }
+
+[[rules.subspecies]]
+id = "biome-corrupted"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-corrupted" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_corrupted" }
+
+[[rules.subspecies]]
+id = "biome-crystal"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-crystal" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_crystal" }
+
+[[rules.subspecies]]
+id = "biome-cybertile"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-cybertile" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_cybertile" }
+
+[[rules.subspecies]]
+id = "biome-desert"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-desert" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_desert" }
+
+[[rules.subspecies]]
+id = "biome-enchanted"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-enchanted" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_enchanted" }
+
+[[rules.subspecies]]
+id = "biome-flower"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-flower" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_flower" }
+
+[[rules.subspecies]]
+id = "biome-garlic"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-garlic" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_garlic" }
+
+[[rules.subspecies]]
+id = "biome-grass"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-grass" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_grass" }
+
+[[rules.subspecies]]
+id = "biome-hill"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-hill" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_hill" }
+
+[[rules.subspecies]]
+id = "biome-infernal"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-infernal" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_infernal" }
+
+[[rules.subspecies]]
+id = "biome-jungle"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-jungle" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_jungle" }
+
+[[rules.subspecies]]
+id = "biome-lemon"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-lemon" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_lemon" }
+
+[[rules.subspecies]]
+id = "biome-maple"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-maple" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_maple" }
+
+[[rules.subspecies]]
+id = "biome-mushroom"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-mushroom" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_mushroom" }
+
+[[rules.subspecies]]
+id = "biome-paradox"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-paradox" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_paradox" }
+
+[[rules.subspecies]]
+id = "biome-permafrost"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-permafrost" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_permafrost" }
+
+[[rules.subspecies]]
+id = "biome-pumpkin"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-pumpkin" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_pumpkin" }
+
+[[rules.subspecies]]
+id = "biome-rocklands"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-rocklands" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_rocklands" }
+
+[[rules.subspecies]]
+id = "biome-sand"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-sand" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_sand" }
+
+[[rules.subspecies]]
+id = "biome-savanna"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-savanna" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_savanna" }
+
+[[rules.subspecies]]
+id = "biome-singularity"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-singularity" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_singularity" }
+
+[[rules.subspecies]]
+id = "biome-swamp"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-swamp" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_swamp" }
+
+[[rules.subspecies]]
+id = "biome-tumor"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-tumor" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_tumor" }
+
+[[rules.subspecies]]
+id = "biome-wasteland"
+parts = [{ id = "name", pool = "chinesename:subspecies-biome-wasteland" }, { id = "trait", pool = "chinesename:subspecies-trait", optional = true, chance = 0.65 }, { id = "suffix", pool = "chinesename:subspecies-ending" }]
+priority = 5
+when = { kind = "biome_wasteland" }
+
+[[rules.subspecies]]
+id = "skeleton"
+parts = [{ id = "origin", input = "origin" }, { id = "suffix", literal = "·骨裔" }]
+priority = 20
+when = { kind = "skeleton" }
+
+[[rules.subspecies]]
+id = "uplift"
+parts = [{ id = "origin", input = "origin" }, { id = "suffix", literal = "·升灵" }]
+priority = 20
+when = { kind = "uplift" }
+
+[[rules.alliance]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:alliance-name" }, { id = "suffix", literal = "盟" }]
+
+[[rules.alliance]]
+id = "founding-pair"
+parts = [{ id = "founder-short", input = "founder-short" }, { id = "partner-short", input = "partner-short" }, { id = "suffix", pool = "chinesename:alliance-ending" }]
+priority = 5
+when = { kind = "founding-pair" }
+useNativeWordGroups = true
+
+[[rules.world]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:world-name" }, { id = "suffix", literal = "界" }]
+
+[[rules.war]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:war-name" }, { id = "suffix", literal = "之战" }]
+
+[[rules.war]]
+id = "normal"
+parts = [{ id = "name", input = "origin" }, { id = "suffix", pool = "chinesename:war-conquest" }]
+priority = 5
+when = { kind = "normal" }
+
+[[rules.war]]
+id = "spite"
+parts = [{ id = "name", input = "origin" }, { id = "suffix", pool = "chinesename:war-vengeance" }]
+priority = 5
+when = { kind = "spite" }
+
+[[rules.war]]
+id = "inspire"
+parts = [{ id = "name", input = "origin" }, { id = "suffix", pool = "chinesename:war-movement" }]
+priority = 5
+when = { kind = "inspire" }
+
+[[rules.war]]
+id = "rebellion"
+parts = [{ id = "name", input = "origin" }, { id = "suffix", pool = "chinesename:war-uprising" }]
+priority = 5
+when = { kind = "rebellion" }
+
+[[rules.war]]
+id = "whisper-of-war"
+parts = [{ id = "name", input = "origin" }, { id = "suffix", pool = "chinesename:war-intrigue" }]
+priority = 5
+when = { kind = "whisper_of_war" }
+
+[[rules.item]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:equipment" }, { id = "suffix", literal = "" }]
+
+[[rules.item]]
+id = "legendary"
+parts = [{ id = "name", pool = "chinesename:equipment-name", poolInput = "equipment" }, { id = "suffix", pool = "chinesename:equipment-kind", poolInput = "equipment" }]
+priority = 5
+when = { stage = "legendary" }
+
+[[rules.item]]
+id = "reforged"
+parts = [{ id = "name", pool = "chinesename:equipment-name", poolInput = "equipment" }, { id = "suffix", pool = "chinesename:equipment-kind", poolInput = "equipment" }]
+priority = 5
+when = { stage = "reforge" }
+
+[[rules.book]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:book-name" }, { id = "suffix", literal = "志" }]
+
+[[rules.book]]
+id = "love-story"
+parts = [{ id = "name", pool = "chinesename:book-love-story" }, { id = "suffix", literal = "记" }]
+priority = 5
+when = { kind = "book_name_love_story" }
+
+[[rules.book]]
+id = "bad-story"
+parts = [{ id = "name", pool = "chinesename:book-bad-story" }, { id = "suffix", literal = "杂谈" }]
+priority = 5
+when = { kind = "book_name_bad_story" }
+
+[[rules.book]]
+id = "fable"
+parts = [{ id = "name", pool = "chinesename:book-fable" }, { id = "suffix", literal = "寓言" }]
+priority = 5
+when = { kind = "book_name_fable" }
+
+[[rules.book]]
+id = "warfare-manual"
+parts = [{ id = "name", pool = "chinesename:book-warfare-manual" }, { id = "suffix", literal = "略" }]
+priority = 5
+when = { kind = "book_name_warfare_manual" }
+
+[[rules.book]]
+id = "economy-manual"
+parts = [{ id = "name", pool = "chinesename:book-economy-manual" }, { id = "suffix", literal = "论" }]
+priority = 5
+when = { kind = "book_name_economy_manual" }
+
+[[rules.book]]
+id = "stewardship-manual"
+parts = [{ id = "name", pool = "chinesename:book-stewardship-manual" }, { id = "suffix", literal = "要" }]
+priority = 5
+when = { kind = "book_name_stewardship_manual" }
+
+[[rules.book]]
+id = "diplomacy-manual"
+parts = [{ id = "name", pool = "chinesename:book-diplomacy-manual" }, { id = "suffix", literal = "策" }]
+priority = 5
+when = { kind = "book_name_diplomacy_manual" }
+
+[[rules.book]]
+id = "math"
+parts = [{ id = "name", pool = "chinesename:book-math" }, { id = "suffix", literal = "算经" }]
+priority = 5
+when = { kind = "book_name_math" }
+
+[[rules.book]]
+id = "biology"
+parts = [{ id = "name", pool = "chinesename:book-biology" }, { id = "suffix", literal = "谱" }]
+priority = 5
+when = { kind = "book_name_biology" }
+
+[[rules.book]]
+id = "history"
+parts = [{ id = "name", pool = "chinesename:book-history" }, { id = "suffix", literal = "纪" }]
+priority = 5
+when = { kind = "book_name_history" }
+
+[[rules.player]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:player-name" }, { id = "suffix", literal = "君" }]
+
+[[rules.plot]]
+id = "action"
+parts = [{ id = "name", pool = "chinesename:plot-action", poolInput = "plot", fallbackPool = "chinesename:plot-action" }]
+useNativeWordGroups = true
+
+[[rules.city]]
+id = "places"
+parts = [{ id = "name", pool = "chinesename:places" }]
+
+[[rules.kingdom]]
+id = "countries"
+parts = [{ id = "name", pool = "chinesename:countries" }]
+
+[[rules.motto]]
+id = "default"
+parts = [{ id = "name", pool = "chinesename:motto" }]
+
+[[rules.motto]]
+id = "kingdom"
+parts = [{ id = "name", pool = "chinesename:motto-kingdom" }]
+priority = 5
+when = { kind = "kingdom" }
+
+[[rules.motto]]
+id = "clan"
+parts = [{ id = "name", pool = "chinesename:motto-clan" }]
+priority = 5
+when = { kind = "clan" }
+
+[[rules.motto]]
+id = "alliance"
+parts = [{ id = "name", pool = "chinesename:motto-alliance" }]
+priority = 5
+when = { kind = "alliance" }

@@ -1,0 +1,10 @@
+label = "非洲草原与海岸"
+
+[pools]
+war-ending = { label = "非洲草原与海岸战事称谓" }
+alliance-ending = { label = "非洲草原与海岸盟约称谓" }
+army-ending = { label = "非洲草原与海岸军号后缀" }
+book-ending = { label = "非洲草原与海岸书名后缀" }
+artifact = { label = "非洲草原与海岸器物名号" }
+motto = { label = "非洲草原与海岸格言" }
+creed = { label = "非洲草原与海岸宗教名" }

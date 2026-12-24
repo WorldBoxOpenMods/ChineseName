@@ -1,0 +1,110 @@
+label = "西幻诸族词库"
+credits = ["中文名项目 · 现版选词与整理", "一米、凸( →_→ )凸、太一、康康 · 全文明版 2.0 词表参考", "《中文名宗法制》2.2 · 部分种族词表参考", "中文名项目 · 西幻精灵姓名、氏族、地名、语言及文献创作"]
+
+[pools]
+elf-person = { label = "精灵给名" }
+elf-house = { label = "精灵氏族名", aliases = ["精灵家族名"] }
+elf-place = { label = "精灵地名主体" }
+elf-ending = { label = "精灵地名后缀" }
+elf-language = { label = "精灵语言词根" }
+elf-book = { label = "精灵文献" }
+dwarf-person = { label = "矮人给名" }
+dwarf-house = { label = "矮人氏族名" }
+dwarf-place = { label = "矮人城塞主体" }
+dwarf-ending = { label = "矮人城塞后缀" }
+dwarf-book = { label = "矮人文献" }
+orc-person = { label = "兽人给名" }
+orc-house = { label = "兽人部族名", aliases = ["兽人氏族名"] }
+orc-place = { label = "兽人地名主体" }
+orc-ending = { label = "兽人领地后缀" }
+orc-book = { label = "兽人文献" }
+frontier-oaths = { label = "西幻边地格言" }
+dwarf-language = { label = "矮人语言词根" }
+orc-language = { label = "兽人语言词根" }
+war-ending = { label = "西幻战事称谓" }
+alliance-ending = { label = "西幻盟约称谓" }
+army-ending = { label = "西幻军号后缀" }
+book-ending = { label = "西幻书名后缀" }
+artifact = { label = "西幻器物名号" }
+
+[set]
+label = "西幻"
+separator = ["·", " "]
+
+[rules]
+person = [{ id = "given", pool = "chinesename:western-given" }, { id = "surname", pool = "chinesename:western-surname" }]
+city = [{ id = "name", pool = "chinesename:western-city-places" }]
+kingdom = [{ id = "name", pool = "chinesename:western-kingdom-countries" }]
+culture = [{ id = "name", pool = "chinesename:western-culture" }]
+language = [{ id = "name", pool = "chinesename:western-language" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "chinesename:western-surname" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "chinesename:western-clan" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "chinesename:western-kingdom-countries" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "chinesename:western-city-places" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "chinesename:western-motto" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]
+
+[[overrides]]
+species = "human"
+
+[overrides.rules]
+clan = [{ id = "name", pool = "chinesename:western-clan-human" }]
+
+[[overrides]]
+species = "elf"
+separator = ["·", " "]
+
+[overrides.rules]
+person = [{ id = "given", pool = "elf-person" }, { id = "surname", pool = "elf-house" }]
+city = [{ id = "name", pool = "elf-place" }, { id = "suffix", literal = "庭" }]
+kingdom = [{ id = "name", pool = "elf-house" }, { id = "suffix", literal = "王庭" }]
+culture = [{ id = "name", pool = "elf-place" }, { id = "suffix", literal = "传统" }]
+language = [{ id = "name", pool = "elf-language" }, { id = "suffix", literal = "语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "elf-house" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "elf-house" }, { id = "suffix", literal = "氏族" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "elf-house" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "elf-place" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "frontier-oaths" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]
+
+[[overrides]]
+species = "dwarf"
+separator = ["·", " "]
+
+[overrides.rules]
+person = [{ id = "given", pool = "dwarf-person" }, { id = "surname", pool = "dwarf-house" }]
+city = [{ id = "name", pool = "dwarf-place" }, { id = "suffix", literal = "堡" }]
+kingdom = [{ id = "name", pool = "dwarf-house" }, { id = "suffix", literal = "王国" }]
+culture = [{ id = "name", pool = "dwarf-place" }, { id = "suffix", literal = "传统" }]
+language = [{ id = "name", pool = "dwarf-language" }, { id = "suffix", literal = "语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "dwarf-house" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "dwarf-house" }, { id = "suffix", literal = "氏族" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "dwarf-house" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "dwarf-place" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "frontier-oaths" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]
+
+[[overrides]]
+species = "orc"
+separator = ["·", " "]
+
+[overrides.rules]
+person = [{ id = "given", pool = "orc-person" }, { id = "surname", pool = "orc-house" }]
+city = [{ id = "name", pool = "orc-place" }, { id = "suffix", literal = "寨" }]
+kingdom = [{ id = "name", pool = "orc-house" }, { id = "suffix", literal = "部族" }]
+culture = [{ id = "name", pool = "orc-place" }, { id = "suffix", literal = "传统" }]
+language = [{ id = "name", pool = "orc-language" }, { id = "suffix", literal = "语" }]
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "orc-house" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "orc-house" }, { id = "suffix", literal = "部族" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "orc-house" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "orc-place" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "frontier-oaths" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]

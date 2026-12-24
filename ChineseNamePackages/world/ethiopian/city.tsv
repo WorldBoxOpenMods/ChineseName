@@ -1,0 +1,301 @@
+group	text	chinese
+north	Axum	阿克苏姆
+north	Gondar	贡德尔
+north	Lalibela	拉利贝拉
+north	Adwa	阿杜瓦
+south	Addis Ababa	亚的斯亚贝巴
+south	Harar	哈勒尔
+south	Debre Birhan	德布雷比尔汉
+south	Jimma	季马
+gazetteer	Jijiga	吉吉加
+gazetteer	Mek'ele	默克莱
+gazetteer	Bahir Dar	巴赫达尔
+gazetteer	Dessie	德西
+gazetteer	Kombolcha	孔博勒查
+gazetteer	Debre Tabor	德布雷塔博尔
+gazetteer	Weldiya	沃尔迪亚
+gazetteer	Werota	沃雷塔
+gazetteer	Shakiso	沙基索
+gazetteer	Nejo	内乔
+gazetteer	Asaita	阿萨伊塔
+gazetteer	Bedēsa	贝德萨
+gazetteer	Bichena	比彻纳
+gazetteer	Metahāra	梅特哈拉
+gazetteer	Turmi	图尔米
+phonetic	Nazrēt	纳兹雷特
+phonetic	Warder	瓦尔德尔
+phonetic	Awasa	阿瓦萨
+phonetic	Bishoftu	比绍夫图
+phonetic	Sodo	索多
+phonetic	Hosa’ina	霍萨伊纳
+phonetic	Dīla	迪拉
+phonetic	Nek’emtē	内凯姆特
+phonetic	Ārabī	阿拉比
+phonetic	Āsela	阿塞拉
+phonetic	Ādīgrat	阿迪格拉特
+phonetic	Sebeta	塞贝塔
+phonetic	Burayu	布拉尤
+phonetic	Gambēla	加姆贝拉
+phonetic	Ziway	齐瓦伊
+phonetic	Butajīra	布塔吉拉
+phonetic	Gununo	古努诺
+phonetic	Āreka	阿雷卡
+phonetic	Waliso	瓦利索
+phonetic	Welk’īt’ē	韦尔基特
+phonetic	Mek’ī	梅基
+phonetic	Negēlē	内格莱
+phonetic	K’olīto	科利托
+phonetic	Alamata	阿拉马塔
+phonetic	Ciro	奇罗
+phonetic	Āsosa	阿索萨
+phonetic	Gode	戈德
+phonetic	Tēpī	特皮
+phonetic	Goba	戈巴
+phonetic	Duramē	杜拉梅
+phonetic	Bodītī	博迪蒂
+phonetic	Gimbi	吉姆比
+phonetic	Wik’ro	维克罗
+phonetic	Mojo	莫乔
+phonetic	Metu	梅图
+phonetic	Wendo	韦恩多
+phonetic	Mot’a	莫塔
+phonetic	Fichē	菲切
+phonetic	Kobo	科博
+phonetic	Dangila	丹吉拉
+phonetic	Bonga	邦加
+phonetic	Jinka	吉恩卡
+phonetic	Āgaro	阿加罗
+phonetic	Chagni	恰格尼
+phonetic	Sek’ot’a	塞科塔
+phonetic	Samara	萨马拉
+phonetic	Maych’ew	马伊切乌
+phonetic	Ch’iko	奇科
+phonetic	Genet	格内特
+phonetic	Hadero	哈德罗
+phonetic	Injibara	伊恩吉巴拉
+phonetic	Debark’	德巴尔克
+phonetic	Burē	布雷
+phonetic	Kemisē	凯米塞
+phonetic	Ādēt	阿德特
+phonetic	Mer’āwī	梅拉维
+phonetic	Shonē	绍内
+phonetic	Dolo	多洛
+phonetic	Bedelē	贝德莱
+phonetic	Robit	罗比特
+phonetic	Shinshicho	希恩希乔
+phonetic	Lasoano	拉索阿诺
+phonetic	Gīnch’ī	吉恩奇
+phonetic	Batī	巴蒂
+phonetic	Qorof	乔罗夫
+phonetic	Bek’ojī	贝科吉
+phonetic	Babīlē	巴比莱
+phonetic	Āwash	阿瓦什
+phonetic	Yabēlo	亚贝洛
+phonetic	Mersa	梅尔萨
+phonetic	Sheraro	舍拉罗
+phonetic	Dubti	杜布蒂
+phonetic	Yamarugley	亚马鲁格莱伊
+phonetic	Korem	科雷姆
+phonetic	Ghinnir	吉尼尔
+phonetic	Gīdolē	吉多莱
+phonetic	Badessa	巴德萨
+phonetic	Logīya	洛吉亚
+phonetic	Gelemso	格莱姆索
+phonetic	Bako	巴科
+phonetic	Āykel	艾凯尔
+phonetic	Leku	莱库
+phonetic	Welench’ītī	韦莱恩奇蒂
+phonetic	Shambu	沙姆布
+phonetic	Īteya	伊特亚
+phonetic	Dayē	达耶
+phonetic	Dēra	德拉
+phonetic	Guder	古德尔
+phonetic	Insēno	伊恩塞诺
+phonetic	Abomsa	阿博姆萨
+phonetic	Dembech’a	德姆贝恰
+phonetic	Komtikas	科姆蒂卡斯
+phonetic	Mehoni	梅霍尼
+phonetic	Wonji	沃恩吉
+phonetic	Mendī	梅恩迪
+phonetic	Hāyk’	哈伊克
+phonetic	Dabat	达巴特
+phonetic	Gutin	古蒂恩
+phonetic	Wacha	瓦恰
+phonetic	Kofelē	科费莱
+phonetic	Gasuba	加苏巴
+phonetic	Mī’ēso	米埃索
+phonetic	Huruta	胡鲁塔
+phonetic	Ch’ench’a	切恩恰
+phonetic	Ibnat	伊布纳特
+phonetic	Waka	瓦卡
+phonetic	Gurbetē	古尔贝特
+phonetic	Filakit	菲拉基特
+phonetic	Bambesi	巴姆贝西
+phonetic	Āt’aye	阿塔耶
+phonetic	Felana	费拉纳
+phonetic	Maksenyit	马克塞恩伊特
+phonetic	Metemma	梅特马
+phonetic	Sendafa	塞恩达法
+phonetic	Chinahsen	奇纳赫塞恩
+phonetic	Worabe	沃拉贝
+phonetic	Abala	阿巴拉
+phonetic	Dimtu	迪姆图
+phonetic	Raqo	拉乔
+phonetic	Sagurē	萨古雷
+phonetic	Harbu	哈尔布
+phonetic	Ābderafī	阿布德拉菲
+phonetic	Hīrna	希尔纳
+phonetic	Mambuk	马姆布克
+phonetic	Waal	瓦尔
+phonetic	Gedeb	格德布
+phonetic	Shendi	舍恩迪
+phonetic	Gēdo	格多
+phonetic	Gobēsa	戈贝萨
+phonetic	Wegeda	韦格达
+phonetic	Kele	凯莱
+phonetic	Arerti	阿雷尔蒂
+phonetic	Sheno	舍诺
+phonetic	Kachīsī	卡奇西
+phonetic	Gīmbīcho	吉姆比乔
+phonetic	Wenago	韦纳戈
+phonetic	Sifra	西夫拉
+phonetic	Mena	梅纳
+phonetic	Hartīshēk	哈尔蒂舍克
+phonetic	Intich’o	伊恩蒂乔
+phonetic	Āyana	阿亚纳
+phonetic	Adebaye	阿德巴耶
+phonetic	Damboya	达姆博亚
+phonetic	Mīlē	米莱
+phonetic	Indabaguna	伊恩达巴古纳
+phonetic	Sīrē	西雷
+phonetic	Dibate	迪巴特
+phonetic	Kuyera	库耶拉
+phonetic	Lumamē	卢马梅
+phonetic	Chelenko	切莱恩科
+phonetic	Suntu	苏恩图
+phonetic	Kercha	凯尔恰
+phonetic	Golwayn	戈尔瓦伊恩
+phonetic	Kahandhale	卡汉达莱
+phonetic	Tebela	特贝拉
+phonetic	Wenjī	韦恩吉
+phonetic	Shanto	沙恩托
+phonetic	Duuban	杜班
+phonetic	Gorē	戈雷
+phonetic	Ījajī	伊贾吉
+phonetic	Bombe	博姆贝
+phonetic	Dejen	德杰恩
+phonetic	Gawanē	加瓦内
+phonetic	Mēga	梅加
+phonetic	Konso	科恩索
+phonetic	Lobuni	洛布尼
+phonetic	Dewelē	德韦莱
+phonetic	Halale	哈拉莱
+phonetic	Lasho	拉绍
+phonetic	Paracho	帕拉乔
+phonetic	Bitana	比塔纳
+phonetic	Selamber	塞拉姆贝尔
+legend	Awash Dawa	阿瓦什达瓦
+legend	Tana Hayk	塔纳哈伊克
+legend	Arsi Maryam	阿尔西马尔亚姆
+legend	Bati Selam	巴蒂塞拉姆
+legend	Goba Birhan	戈巴比尔汉
+legend	Adwa Mikael	阿德瓦米卡埃尔
+legend	Shire Abeba	希雷阿贝巴
+legend	Selam Giyorgis	塞拉姆吉约尔吉斯
+legend	Bati Mikael	巴蒂米卡埃尔
+legend	Arba Tabor	阿尔巴塔博尔
+legend	Arba Mikael	阿尔巴米卡埃尔
+legend	Shire Dawa	希雷达瓦
+legend	Debre Alem	德布雷阿莱姆
+legend	Woldiya Zeyit	沃尔迪亚泽伊特
+legend	Adwa Alem	阿德瓦阿莱姆
+legend	Shire Hayk	希雷哈伊克
+legend	Shire Tabor	希雷塔博尔
+legend	Kela Alem	凯拉阿莱姆
+legend	Tana Giyorgis	塔纳吉约尔吉斯
+legend	Selam Genet	塞拉姆格内特
+legend	Woldiya Dawa	沃尔迪亚达瓦
+legend	Adwa Abeba	阿德瓦阿贝巴
+legend	Arba Giyorgis	阿尔巴吉约尔吉斯
+legend	Sodo Genet	索多格内特
+legend	Bati Dawa	巴蒂达瓦
+legend	Arsi Abeba	阿尔西阿贝巴
+legend	Goba Giyorgis	戈巴吉约尔吉斯
+legend	Tana Birhan	塔纳比尔汉
+legend	Abay Genet	阿巴伊格内特
+legend	Sodo Maryam	索多马尔亚姆
+legend	Woldiya Alem	沃尔迪亚阿莱姆
+legend	Bati Hayk	巴蒂哈伊克
+legend	Awash Maryam	阿瓦什马尔亚姆
+legend	Bahir Giyorgis	巴希尔吉约尔吉斯
+legend	Adwa Giyorgis	阿德瓦吉约尔吉斯
+legend	Beko Shola	贝科绍拉
+legend	Bahir Genet	巴希尔格内特
+legend	Beko Birhan	贝科比尔汉
+legend	Bahir Maryam	巴希尔马尔亚姆
+legend	Dega Mikael	德加米卡埃尔
+legend	Awash Selam	阿瓦什塞拉姆
+legend	Tana Selam	塔纳塞拉姆
+legend	Bahir Mikael	巴希尔米卡埃尔
+legend	Awash Mikael	阿瓦什米卡埃尔
+legend	Shire Zeyit	希雷泽伊特
+legend	Shire Maryam	希雷马尔亚姆
+legend	Goba Mikael	戈巴米卡埃尔
+legend	Dega Abeba	德加阿贝巴
+legend	Adwa Tabor	阿德瓦塔博尔
+legend	Arsi Alem	阿尔西阿莱姆
+legend	Woldiya Shola	沃尔迪亚绍拉
+legend	Kela Dawa	凯拉达瓦
+legend	Dega Genet	德加格内特
+legend	Beko Giyorgis	贝科吉约尔吉斯
+legend	Sodo Birhan	索多比尔汉
+legend	Shire Mikael	希雷米卡埃尔
+legend	Tana Tabor	塔纳塔博尔
+legend	Beko Genet	贝科格内特
+legend	Goba Genet	戈巴格内特
+legend	Debre Abeba	德布雷阿贝巴
+legend	Abay Zeyit	阿巴伊泽伊特
+legend	Abay Alem	阿巴伊阿莱姆
+legend	Addis Giyorgis	阿迪斯吉约尔吉斯
+legend	Abay Abeba	阿巴伊阿贝巴
+legend	Sodo Tsehay	索多特塞哈伊
+legend	Adwa Birhan	阿德瓦比尔汉
+legend	Adwa Maryam	阿德瓦马尔亚姆
+legend	Bati Tabor	巴蒂塔博尔
+legend	Selam Zeyit	塞拉姆泽伊特
+legend	Arsi Giyorgis	阿尔西吉约尔吉斯
+legend	Beko Tsehay	贝科特塞哈伊
+legend	Abay Shola	阿巴伊绍拉
+legend	Kela Mikael	凯拉米卡埃尔
+legend	Debre Tsehay	德布雷特塞哈伊
+legend	Woldiya Tsehay	沃尔迪亚特塞哈伊
+legend	Kela Tsehay	凯拉特塞哈伊
+legend	Shire Selam	希雷塞拉姆
+legend	Kela Genet	凯拉格内特
+legend	Adwa Genet	阿德瓦格内特
+legend	Awash Abeba	阿瓦什阿贝巴
+legend	Addis Dawa	阿迪斯达瓦
+legend	Woldiya Hayk	沃尔迪亚哈伊克
+legend	Tana Zeyit	塔纳泽伊特
+legend	Addis Zeyit	阿迪斯泽伊特
+legend	Bati Maryam	巴蒂马尔亚姆
+legend	Awash Genet	阿瓦什格内特
+legend	Addis Shola	阿迪斯绍拉
+legend	Abay Tabor	阿巴伊塔博尔
+legend	Addis Mikael	阿迪斯米卡埃尔
+legend	Dega Tabor	德加塔博尔
+legend	Kela Abeba	凯拉阿贝巴
+legend	Sodo Tabor	索多塔博尔
+legend	Bati Zeyit	巴蒂泽伊特
+legend	Selam Dawa	塞拉姆达瓦
+legend	Arba Abeba	阿尔巴阿贝巴
+legend	Bati Giyorgis	巴蒂吉约尔吉斯
+legend	Awash Giyorgis	阿瓦什吉约尔吉斯
+legend	Tana Maryam	塔纳马尔亚姆
+legend	Tana Tsehay	塔纳特塞哈伊
+legend	Addis Tabor	阿迪斯塔博尔
+legend	Debre Hayk	德布雷哈伊克
+legend	Arba Zeyit	阿尔巴泽伊特
+legend	Tana Mikael	塔纳米卡埃尔
+legend	Adwa Hayk	阿德瓦哈伊克
+legend	Adwa Shola	阿德瓦绍拉

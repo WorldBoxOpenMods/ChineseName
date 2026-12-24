@@ -1,0 +1,21 @@
+label = "世界地域译名词库"
+credits = ["中文名项目 · 地域词表、译名与架空命名整理", "联合国 M49 · 地域分组参考", "外交部国情资料 · 部分地名汉译校对", "中文名项目 · 不列颠姓名与地名增补、蒙古语复合名和朝鲜语汉字名拟制、架空聚落与地域词根", "Wikidata Names（CC0）、Faker（MIT）· 部分姓名和译名参考", "GeoNames（CC BY，geonames.org）· 部分聚落名及别名，经筛选、转写与改编"]
+styles = ["british", "french", "german", "italian", "latin", "greek", "nordic", "polish", "russian", "spanish", "portuguese", "turkish", "arabic", "persian", "mongolian", "kazakh", "uzbek", "korean", "vietnamese", "thai", "malay", "javanese", "hindustani", "bengali", "tamil", "egyptian", "ethiopian", "yoruba", "swahili", "zulu", "north-american", "mexican", "nahuatl", "brazilian", "andean", "rioplatense", "maori", "samoan"]
+shared = ["europe", "mediterranean", "northern", "west-asia", "steppe", "east-asia", "monsoon", "south-asia", "nile", "africa", "americas", "pacific"]
+
+[rules]
+# 空数组保留输出次序，具体排列由每个地域的 style.toml 提供。
+person = []
+city = [{ id = "name", pool = "city" }]
+kingdom = []
+culture = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "传统" }]
+language = []
+family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "surname" }, { id = "suffix", literal = "家族" }]
+clan = [{ id = "name", pool = "surname" }, { id = "suffix", literal = "氏族" }]
+religion = [{ id = "name", pool = "creed" }]
+war = [{ id = "attacker", input = "attacker" }, { id = "bridge", literal = "—" }, { id = "defender", input = "defender" }, { id = "suffix", pool = "war-ending" }]
+alliance = [{ id = "origin", input = "origin", fallbackPool = "realm" }, { id = "suffix", pool = "alliance-ending" }]
+army = [{ id = "station", input = "station", fallbackPool = "city" }, { id = "suffix", pool = "army-ending" }]
+book = [{ id = "topic", poolInput = "topic", pool = "chinesename:book-", fallbackPool = "chinesename:book-name" }, { id = "suffix", pool = "book-ending" }]
+motto = [{ id = "name", pool = "motto" }]
+item = [{ id = "name", pool = "artifact" }, { id = "material", poolInput = "material", pool = "chinesename:equipment-material", fallbackPool = "chinesename:equipment-material" }, { id = "equipment", poolInput = "equipment", pool = "chinesename:equipment-kind", fallbackPool = "chinesename:equipment-kind" }]

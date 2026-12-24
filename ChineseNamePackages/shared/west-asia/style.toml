@@ -1,0 +1,10 @@
+label = "西亚绿洲"
+
+[pools]
+war-ending = { label = "西亚绿洲战事称谓" }
+alliance-ending = { label = "西亚绿洲盟约称谓" }
+army-ending = { label = "西亚绿洲军号后缀" }
+book-ending = { label = "西亚绿洲书名后缀" }
+artifact = { label = "西亚绿洲器物名号" }
+motto = { label = "西亚绿洲格言" }
+creed = { label = "西亚绿洲宗教名" }

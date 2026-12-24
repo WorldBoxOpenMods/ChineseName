@@ -1,0 +1,15 @@
+label = "意大利语风格"
+humanCultureDefault = true
+shared = "mediterranean"
+separator = ["·", " "]
+
+[pools]
+given = { label = "意大利语风格给名" }
+surname = { label = "意大利语风格姓氏" }
+city = { label = "意大利语风格城市名" }
+realm = { label = "意大利语风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "邦" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "意大利语" }]

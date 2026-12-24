@@ -41,6 +41,13 @@
 
 原文和中文译名保存在同一词条里。不列颠可以生成「约翰·史密斯」，朝鲜语风格按姓在前生成「金敏俊」，蒙古草原、埃塞高原等套装采用单名。地名取材于对应地区，历史地名、现代地名和创作词分组收录。游戏中的国家、制度和礼会名称以这些词条组合，适用于架空世界。
 
+不列颠扩展收录英式姓名，并用聚落和海岸词根构造地名。蒙古草原扩展把蒙古语词素组合成一个完整给名，朝鲜语扩展为每个拟制的双音节名选定一组汉字。这些创作名和译写供游戏使用。内置精灵以林地名为姓，西幻精灵则用音译风格的给名搭配氏族名。
+
+源文件按风格放在 `ChineseNamePackages/` 下，例如 `world/french/`、`species/dwarf/` 和 `guofeng/`。每个风格的 `style.toml` 定义排列和词池，TSV 保存完整词条。共享词池放在 `shared/`。维护方法见仓库内的 `ChineseNamePackages/README.md`。依次运行 `python3 Tools/default_pack.py` 和 `python3 Tools/variant_packs.py` 生成命名包，两个工具都支持 `--check`。
+
+大型地域和物种词库在磁盘上以词群的 `entries` 保存等权词条，每条为 `ID末段=原文=中文`，同文时省略最后一段，词条以 `|` 分隔。请使用 `NamingJson.Read<NamingPack>` 读取，返回的词条、词池和词群与普通命名包结构相同。
+
+
 地域分组参考[联合国 M49](https://unstats.un.org/unsd/methodology/m49)。部分地名及既有汉译校对过[秘鲁](https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/nmz_680924/1206_680998/1206x0_681000/)、[埃塞俄比亚](https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/fz_677316/1206_677366/1206x0_677368/)、[乌兹别克斯坦](https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/yz_676205/1206_677052/1206x0_677054/)和[萨摩亚](https://www.mfa.gov.cn/web/gjhdq_676201/gj_676203/dyz_681240/1206_681716/1206x0_681718/)的国情资料。
 
 ## 游戏物种风格
@@ -108,4 +115,56 @@
 
 半梦半醒在仓库早期扩充了装备和战争命名。daybreak1929 还维护过旧版装备、格言和其他词表。这里记录这两项历史贡献。现版重新整理的相关词表没有逐词作者记录。[半梦半醒的命名扩充](https://github.com/WorldBoxOpenMods/ChineseName/commit/6e0b42f) · [daybreak1929 的格言更新](https://github.com/WorldBoxOpenMods/ChineseName/commit/8d35a97)
 
-旧版压缩包附有 MIT 许可证。发行压缩包保留许可证及此说明。命名包可以用可选的 `credits` 列出包级署名，用 `poolCredits` 按完整词库 ID 补充具体词库的署名。每行可写作者、角色或资料名称。生成包的署名和词表一起维护在 `ChineseNamePackages` 及 `Tools/default_pack.py`，再用包生成脚本更新 JSON。
+旧版压缩包附有 MIT 许可证。发行压缩包保留许可证及此说明。命名包可以用可选的 `credits` 列出包级署名，用 `poolCredits` 按完整词库 ID 补充具体词库的署名。每行可写作者、角色或资料名称。生成包的署名和词表一起维护在 `ChineseNamePackages` 的风格目录中，再用包生成脚本更新 JSON。
+
+### 扩展词表的资料与许可
+
+- 部分人名及中译参考 [Wikidata Names](https://names.toolforge.org/)（Sascha Brawer，CC0）和 [Faker](https://github.com/joke2k/faker) 40.83.0 的本地化姓名表。其他词条包括按各套风格拟制的复合名、音译和意译。
+- 部分聚落名和别名来自 [GeoNames](https://www.geonames.org/export/)（CC BY），通过 [geonamescache](https://github.com/yaph/geonamescache) 3.0.2 筛选，并做了简体转换、转写、缩略和组合。地名与架空名称混用，政权和行政区划均为游戏设定。
+
+#### Faker
+
+```text
+Copyright (c) 2012 Daniele Faraglia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+#### geonamescache
+
+```text
+Copyright (C) 2021 by Ramiro Gómez (https://ramiro.org/)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software is furnished to do so,
+subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```

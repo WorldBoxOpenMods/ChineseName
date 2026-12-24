@@ -98,7 +98,8 @@ def main():
                 raise dev.DevError("The recorded process does not belong to this environment")
             return True
 
-        def snapshot(self, state):
+        # Shared launchers pass chinese_name. This runner selects the mods via --cultiway.
+        def snapshot(self, state, *, chinese_name=True):
             before = dev.mod_inputs(REPO) if args.cultiway != "alone" else {"sha256": None, "files": {}}
             cultiway_inputs = dev.mod_inputs(cultiway) if args.cultiway else None
             mods = self.game / "Mods"
@@ -202,6 +203,7 @@ def main():
                     not Path(result["data"]).resolve().is_relative_to(self.profile)):
                 raise dev.DevError("The Unity process or profile is outside this environment")
             loaded = set(result["mods"])
+            result["chineseName"] = "CHINESENAME" in loaded
             expected = {"INMNY_DEBUGTOOLBOX": "DebugToolbox"}
             if state.get("cultiwayMode") != "alone":
                 expected["CHINESENAME"] = MOD

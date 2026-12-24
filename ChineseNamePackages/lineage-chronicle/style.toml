@@ -1,0 +1,16 @@
+label = "宗祧编年词库"
+credits = ["中文名项目 · 现版选词与整理", "一米（原作）、凸( →_→ )凸（扩展）、太一与康康（维护）", "《中文名宗法制》2.2 · 宗族与编年题材参考"]
+
+[pools]
+hall = { label = "宗祧堂号" }
+hall-ending = { label = "宗祧堂号后缀" }
+branch = { label = "宗族支房称谓" }
+generation = { label = "宗族字辈" }
+era = { label = "编年年号" }
+temple = { label = "宗祧庙号" }
+posthumous = { label = "宗祧谥号" }
+chronicle-topic = { label = "编年史书主题" }
+chronicle-ending = { label = "编年题名后缀" }
+genealogy = { label = "谱牒后缀" }
+fief = { label = "封邑主体" }
+title = { label = "宗祧封爵称谓" }

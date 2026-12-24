@@ -1,0 +1,10 @@
+label = "南亚河谷"
+
+[pools]
+war-ending = { label = "南亚河谷战事称谓" }
+alliance-ending = { label = "南亚河谷盟约称谓" }
+army-ending = { label = "南亚河谷军号后缀" }
+book-ending = { label = "南亚河谷书名后缀" }
+artifact = { label = "南亚河谷器物名号" }
+motto = { label = "南亚河谷格言" }
+creed = { label = "南亚河谷宗教名" }

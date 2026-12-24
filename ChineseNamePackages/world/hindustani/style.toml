@@ -1,0 +1,15 @@
+label = "印度斯坦风格"
+humanCultureDefault = true
+shared = "south-asia"
+separator = ["·", " "]
+
+[pools]
+given = { label = "印度斯坦风格给名" }
+surname = { label = "印度斯坦风格姓氏" }
+city = { label = "印度斯坦风格城市名" }
+realm = { label = "印度斯坦风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "印度斯坦语" }]

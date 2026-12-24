@@ -1,0 +1,13 @@
+label = "狐族"
+shared = "species"
+members = ["fox", "civ_fox"]
+
+[pools]
+given = { label = "狐族个体名" }
+place = { label = "狐族地名词根" }
+motto = { label = "狐族格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

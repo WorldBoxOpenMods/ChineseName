@@ -1,0 +1,10 @@
+label = "欧陆北方"
+
+[pools]
+war-ending = { label = "欧陆北方战事称谓" }
+alliance-ending = { label = "欧陆北方盟约称谓" }
+army-ending = { label = "欧陆北方军号后缀" }
+book-ending = { label = "欧陆北方书名后缀" }
+artifact = { label = "欧陆北方器物名号" }
+motto = { label = "欧陆北方格言" }
+creed = { label = "欧陆北方宗教名" }

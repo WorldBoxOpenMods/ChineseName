@@ -1,0 +1,12 @@
+label = "渡船"
+shared = "species"
+prefixes = ["boat_transport"]
+kind = "boat"
+
+[pools]
+given = { label = "渡船个体名" }
+place = { label = "渡船地名词根" }
+motto = { label = "渡船格言" }
+
+[individual]
+person = [{ id = "given", pool = "given" }, { id = "first", literal = "渡船" }]

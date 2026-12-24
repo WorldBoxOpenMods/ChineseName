@@ -1,0 +1,100 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using Chinese_Name.Naming;
+using Chinese_Name.Naming.Game;
+using UnityEngine;
+
+void Check(bool ok, string reason) { if (!ok) throw new InvalidOperationException(reason); }
+var world = World.world;
+world.generateNewMap();
+for (int i = 0; i < 1000 && SmoothLoader.isLoading(); i++) await Game.NextFrame();
+Check(!SmoothLoader.isLoading(), "Map did not finish loading");
+Config.paused = true;
+// Fix the naming seed independently of the clock and map generation.
+world.map_stats.life_dna = 2026122413L;
+var service = NamingApi.Current;
+string examples = Path.Combine(Path.GetDirectoryName(Application.dataPath), "Mods/ChineseName/Examples/Packages");
+var packages = new[]
+{
+    "world-styles-lexicon", "world-british-set", "world-korean-set", "world-mongolian-set",
+    "fantasy-race-lexicon", "fantasy-race-set"
+};
+foreach (var id in packages)
+{
+    if (service.Packages.Contains("chinesename:" + id)) continue;
+    var file = Path.Combine(examples, id + ".naming.json");
+    service.InstallPack(NamingJson.Read<NamingPack>(File.ReadAllText(file)));
+}
+
+var tiles = world.tiles_list.Where(t => t.Type.ground && t.zone.city == null).Take(1200).ToArray();
+object Stats(IEnumerable<string> input)
+{
+    var groups = input.GroupBy(name => name).ToArray();
+    return new
+    {
+        distinct = groups.Length,
+        sharing = groups.Where(g => g.Count() > 1).Sum(g => g.Count()),
+        peak = groups.Max(g => g.Count())
+    };
+}
+string Surname(Actor actor) { actor.data.get("chinesename.surname.v1", out string s); return s; }
+var results = new List<object>();
+foreach (string style in new[] { "british", "mongolian", "korean", "elf", "fantasy-race" })
+{
+    string asset = style == "elf" || style == "fantasy-race" ? "elf" : "human";
+    string pack = style == "elf" ? service.DefaultPack :
+        "chinesename:" + (style == "fantasy-race" ? style : "world-" + style) + "-set";
+    WorldNamingStore.Apply(new WorldNaming());
+    var founder = world.units.createNewUnit(asset, tiles[0], pAdultAge: true);
+    var culture = world.cultures.newCulture(founder, true);
+    founder.setCulture(culture);
+    var settings = service.GetWorld();
+    settings.EnabledPacks.AddRange(packages.Select(key => "chinesename:" + key));
+    settings.Cultures[culture.id] = new CultureNaming { Pack = pack };
+    WorldNamingStore.Apply(settings);
+    var language = world.languages.newLanguage(founder, true);
+    founder.joinLanguage(language);
+    var actors = new List<Actor>();
+    var names = new List<string>();
+    for (int i = 0; i < 1000; i++)
+    {
+        var actor = world.units.createNewUnit(asset, tiles[i % tiles.Length], pAdultAge: true);
+        actor.data.sex = i % 2 == 0 ? ActorSex.Male : ActorSex.Female;
+        actor.setCulture(culture);
+        actor.joinLanguage(language);
+        actors.Add(actor);
+        names.Add(actor.getName());
+    }
+    bool singleName = style == "mongolian";
+    Check(names.All(name => !string.IsNullOrWhiteSpace(name)), style + " produced an empty name");
+    Check(names.Distinct().Count() >= (singleName ? 800 : 960), style + " has too few distinct names");
+    Check(actors.All(actor => string.IsNullOrEmpty(Surname(actor)) == singleName), style + " surname structure");
+    var children = new List<string>();
+    for (int i = 0; i < 100; i++)
+    {
+        var child = BabyMaker.makeBaby(actors[0], actors[1], i % 2 == 0 ? ActorSex.Male : ActorSex.Female, pTile: tiles[0]);
+        child.setCulture(culture);
+        child.joinLanguage(language);
+        children.Add(child.getName());
+        Check(Surname(child) == Surname(actors[0]), "Unexpected surname " + style + " " + Surname(child) + "/" + Surname(actors[0]));
+    }
+    Check(children.Distinct().Count() >= 80, style + " has too few different names within a family");
+    string[] Draw(MetaType type, int count) => Enumerable.Range(1, count)
+        .Select(seed => founder.generateName(type, seed)).ToArray();
+    var cities = Draw(MetaType.City, 1000);
+    var realms = Draw(MetaType.Kingdom, 500);
+    double Average(string[] items, int size) => Enumerable.Range(0, items.Length / size)
+        .Average(i => items.Skip(i * size).Take(size).Distinct().Count());
+    Check(Average(cities, 20) >= 18 && Average(realms, 10) >= 9, style + " has too few distinct place names");
+    results.Add(new
+    {
+        style, first = actors[0].getID(), surnames = actors.Select(Surname).Distinct().Count(),
+        half = Stats(names.Take(500)), all = Stats(names), family = Stats(children),
+        samples = names.Take(20), siblings = children.Take(4),
+        cityAverage = Average(cities, 20), realmAverage = Average(realms, 10),
+        city = cities.Take(5), realm = realms.Take(4), cultureNames = Draw(MetaType.Culture, 2), languages = Draw(MetaType.Language, 2)
+    });
+}
+return new { version = Application.version, seed = world.map_stats.life_dna, results };

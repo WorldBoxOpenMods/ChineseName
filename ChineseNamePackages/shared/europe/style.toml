@@ -1,0 +1,10 @@
+label = "西欧"
+
+[pools]
+war-ending = { label = "西欧战事称谓" }
+alliance-ending = { label = "西欧盟约称谓" }
+army-ending = { label = "西欧军号后缀" }
+book-ending = { label = "西欧书名后缀" }
+artifact = { label = "西欧器物名号" }
+motto = { label = "西欧格言" }
+creed = { label = "西欧宗教名" }

@@ -1,0 +1,13 @@
+label = "糖裔"
+shared = "species"
+members = ["smore", "civ_candy_man"]
+
+[pools]
+given = { label = "糖裔个体名" }
+place = { label = "糖裔地名词根" }
+motto = { label = "糖裔格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "镇" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "邦" }]

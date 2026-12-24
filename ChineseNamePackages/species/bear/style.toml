@@ -1,0 +1,13 @@
+label = "熊族"
+shared = "species"
+members = ["bear", "civ_bear"]
+
+[pools]
+given = { label = "熊族个体名" }
+place = { label = "熊族地名词根" }
+motto = { label = "熊族格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

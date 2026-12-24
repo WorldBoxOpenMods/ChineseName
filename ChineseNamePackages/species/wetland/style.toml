@@ -1,0 +1,13 @@
+label = "水泽"
+shared = "species"
+members = ["capybara", "civ_capybara", "frog", "civ_frog", "crocodile", "civ_crocodile", "turtle", "civ_turtle", "piranha", "civ_piranha"]
+
+[pools]
+given = { label = "水泽个体名" }
+place = { label = "水泽地名词根" }
+motto = { label = "水泽格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "埠" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "泽国" }]

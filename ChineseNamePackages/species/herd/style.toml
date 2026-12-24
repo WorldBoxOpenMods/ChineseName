@@ -1,0 +1,13 @@
+label = "角蹄"
+shared = "species"
+members = ["buffalo", "civ_buffalo", "cow", "civ_cow", "goat", "civ_goat", "sheep", "civ_sheep", "alpaca", "civ_alpaca", "rhino", "civ_rhino"]
+
+[pools]
+given = { label = "角蹄个体名" }
+place = { label = "角蹄地名词根" }
+motto = { label = "角蹄格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

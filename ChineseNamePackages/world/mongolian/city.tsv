@@ -1,0 +1,288 @@
+group	text	chinese
+old	Хархорум	哈拉和林
+old	Өргөө	库伦
+old	Улиастай	乌里雅苏台
+old	Ховд	科布多
+modern	Мөрөн	木伦
+modern	Дархан	达尔汗
+modern	Эрдэнэт	额尔登特
+modern	Чойбалсан	乔巴山
+modern	Улаанбаатар	乌兰巴托
+modern	Улаангом	乌兰固木
+modern	Сайншанд	赛音山达
+modern	Даланзадгад	达兰扎德嘎德
+modern	Арвайхээр	阿尔拜赫雷
+modern	Цэцэрлэг	车车尔勒格
+modern	Баянхонгор	巴彦洪戈尔
+modern	Замын-Үүд	扎门乌德
+modern	Налайх	纳来赫
+modern	Зуунмод	宗莫德
+modern	Булган	布尔干
+modern	Өлгий	乌列盖
+modern	Чойр	乔伊尔
+modern	Сүхбаатар	苏赫巴托
+modern	Баруун-Урт	西乌尔特
+modern	Өндөрхаан	温都尔汗
+modern	Мандалговь	曼达勒戈壁
+modern	Алтай	阿尔泰
+modern	Багануур	巴嘎诺尔
+modern	Чингис	成吉思
+valleys	Баян нуур	巴彦诺尔
+valleys	Баян гол	巴彦郭勒
+valleys	Баян булаг	巴彦布拉格
+valleys	Баян худаг	巴彦呼都格
+valleys	Баян тал	巴彦塔拉
+valleys	Баян хангай	巴彦杭爱
+valleys	Баян толгой	巴彦陶勒盖
+valleys	Баян хад	巴彦哈达
+valleys	Баян овоо	巴彦敖包
+valleys	Баян хот	巴彦浩特
+valleys	Баян уул	巴彦乌拉
+valleys	Баян говь	巴彦戈壁
+valleys	Баян хөтөл	巴彦呼图勒
+valleys	Цагаан нуур	查干诺尔
+valleys	Цагаан гол	查干郭勒
+valleys	Цагаан булаг	查干布拉格
+valleys	Цагаан худаг	查干呼都格
+valleys	Цагаан тал	查干塔拉
+valleys	Цагаан хангай	查干杭爱
+valleys	Цагаан толгой	查干陶勒盖
+valleys	Цагаан хад	查干哈达
+valleys	Цагаан овоо	查干敖包
+valleys	Цагаан хот	查干浩特
+valleys	Цагаан уул	查干乌拉
+valleys	Цагаан говь	查干戈壁
+valleys	Цагаан хөтөл	查干呼图勒
+valleys	Хар нуур	哈日诺尔
+valleys	Хар гол	哈日郭勒
+valleys	Хар булаг	哈日布拉格
+valleys	Хар худаг	哈日呼都格
+valleys	Хар тал	哈日塔拉
+valleys	Хар хангай	哈日杭爱
+valleys	Хар толгой	哈日陶勒盖
+valleys	Хар хад	哈日哈达
+valleys	Хар овоо	哈日敖包
+valleys	Хар хот	哈日浩特
+valleys	Хар уул	哈日乌拉
+valleys	Хар говь	哈日戈壁
+valleys	Хар хөтөл	哈日呼图勒
+valleys	Улаан нуур	乌兰诺尔
+valleys	Улаан гол	乌兰郭勒
+valleys	Улаан булаг	乌兰布拉格
+valleys	Улаан худаг	乌兰呼都格
+valleys	Улаан тал	乌兰塔拉
+valleys	Улаан хангай	乌兰杭爱
+valleys	Улаан толгой	乌兰陶勒盖
+valleys	Улаан хад	乌兰哈达
+valleys	Улаан овоо	乌兰敖包
+valleys	Улаан хот	乌兰浩特
+valleys	Улаан уул	乌兰乌拉
+valleys	Улаан говь	乌兰戈壁
+valleys	Улаан хөтөл	乌兰呼图勒
+valleys	Хөх нуур	呼和诺尔
+valleys	Хөх гол	呼和郭勒
+valleys	Хөх булаг	呼和布拉格
+valleys	Хөх худаг	呼和呼都格
+valleys	Хөх тал	呼和塔拉
+valleys	Хөх хангай	呼和杭爱
+valleys	Хөх толгой	呼和陶勒盖
+valleys	Хөх хад	呼和哈达
+valleys	Хөх овоо	呼和敖包
+valleys	Хөх хот	呼和浩特
+valleys	Хөх уул	呼和乌拉
+valleys	Хөх говь	呼和戈壁
+valleys	Хөх хөтөл	呼和呼图勒
+valleys	Шар нуур	沙日诺尔
+valleys	Шар гол	沙日郭勒
+valleys	Шар булаг	沙日布拉格
+valleys	Шар худаг	沙日呼都格
+valleys	Шар тал	沙日塔拉
+valleys	Шар хангай	沙日杭爱
+valleys	Шар толгой	沙日陶勒盖
+valleys	Шар хад	沙日哈达
+valleys	Шар овоо	沙日敖包
+valleys	Шар хот	沙日浩特
+valleys	Шар уул	沙日乌拉
+valleys	Шар говь	沙日戈壁
+valleys	Шар хөтөл	沙日呼图勒
+valleys	Бор нуур	宝日诺尔
+valleys	Бор гол	宝日郭勒
+valleys	Бор булаг	宝日布拉格
+valleys	Бор худаг	宝日呼都格
+valleys	Бор тал	宝日塔拉
+valleys	Бор хангай	宝日杭爱
+valleys	Бор толгой	宝日陶勒盖
+valleys	Бор хад	宝日哈达
+valleys	Бор овоо	宝日敖包
+valleys	Бор хот	宝日浩特
+valleys	Бор уул	宝日乌拉
+valleys	Бор говь	宝日戈壁
+valleys	Бор хөтөл	宝日呼图勒
+valleys	Алтан нуур	阿勒坦诺尔
+valleys	Алтан гол	阿勒坦郭勒
+valleys	Алтан булаг	阿勒坦布拉格
+valleys	Алтан худаг	阿勒坦呼都格
+valleys	Алтан тал	阿勒坦塔拉
+valleys	Алтан хангай	阿勒坦杭爱
+valleys	Алтан толгой	阿勒坦陶勒盖
+valleys	Алтан хад	阿勒坦哈达
+valleys	Алтан овоо	阿勒坦敖包
+valleys	Алтан хот	阿勒坦浩特
+valleys	Алтан уул	阿勒坦乌拉
+valleys	Алтан говь	阿勒坦戈壁
+valleys	Алтан хөтөл	阿勒坦呼图勒
+valleys	Мөнгөн нуур	孟根诺尔
+valleys	Мөнгөн гол	孟根郭勒
+valleys	Мөнгөн булаг	孟根布拉格
+valleys	Мөнгөн худаг	孟根呼都格
+valleys	Мөнгөн тал	孟根塔拉
+valleys	Мөнгөн хангай	孟根杭爱
+valleys	Мөнгөн толгой	孟根陶勒盖
+valleys	Мөнгөн хад	孟根哈达
+valleys	Мөнгөн овоо	孟根敖包
+valleys	Мөнгөн хот	孟根浩特
+valleys	Мөнгөн уул	孟根乌拉
+valleys	Мөнгөн говь	孟根戈壁
+valleys	Мөнгөн хөтөл	孟根呼图勒
+valleys	Их нуур	伊赫诺尔
+valleys	Их гол	伊赫郭勒
+valleys	Их булаг	伊赫布拉格
+valleys	Их худаг	伊赫呼都格
+valleys	Их тал	伊赫塔拉
+valleys	Их хангай	伊赫杭爱
+valleys	Их толгой	伊赫陶勒盖
+valleys	Их хад	伊赫哈达
+valleys	Их овоо	伊赫敖包
+valleys	Их хот	伊赫浩特
+valleys	Их уул	伊赫乌拉
+valleys	Их говь	伊赫戈壁
+valleys	Их хөтөл	伊赫呼图勒
+valleys	Бага гол	巴嘎郭勒
+valleys	Бага булаг	巴嘎布拉格
+valleys	Бага худаг	巴嘎呼都格
+valleys	Бага тал	巴嘎塔拉
+valleys	Бага хангай	巴嘎杭爱
+valleys	Бага толгой	巴嘎陶勒盖
+valleys	Бага хад	巴嘎哈达
+valleys	Бага овоо	巴嘎敖包
+valleys	Бага хот	巴嘎浩特
+valleys	Бага уул	巴嘎乌拉
+valleys	Бага говь	巴嘎戈壁
+valleys	Бага хөтөл	巴嘎呼图勒
+valleys	Шинэ нуур	希尼诺尔
+valleys	Шинэ гол	希尼郭勒
+valleys	Шинэ булаг	希尼布拉格
+valleys	Шинэ худаг	希尼呼都格
+valleys	Шинэ тал	希尼塔拉
+valleys	Шинэ хангай	希尼杭爱
+valleys	Шинэ толгой	希尼陶勒盖
+valleys	Шинэ хад	希尼哈达
+valleys	Шинэ овоо	希尼敖包
+valleys	Шинэ хот	希尼浩特
+valleys	Шинэ уул	希尼乌拉
+valleys	Шинэ говь	希尼戈壁
+valleys	Шинэ хөтөл	希尼呼图勒
+valleys	Дээд нуур	德德诺尔
+valleys	Дээд гол	德德郭勒
+valleys	Дээд булаг	德德布拉格
+valleys	Дээд худаг	德德呼都格
+valleys	Дээд тал	德德塔拉
+valleys	Дээд хангай	德德杭爱
+valleys	Дээд толгой	德德陶勒盖
+valleys	Дээд хад	德德哈达
+valleys	Дээд овоо	德德敖包
+valleys	Дээд хот	德德浩特
+valleys	Дээд уул	德德乌拉
+valleys	Дээд говь	德德戈壁
+valleys	Дээд хөтөл	德德呼图勒
+valleys	Доод нуур	多德诺尔
+valleys	Доод гол	多德郭勒
+valleys	Доод булаг	多德布拉格
+valleys	Доод худаг	多德呼都格
+valleys	Доод тал	多德塔拉
+valleys	Доод хангай	多德杭爱
+valleys	Доод толгой	多德陶勒盖
+valleys	Доод хад	多德哈达
+valleys	Доод овоо	多德敖包
+valleys	Доод хот	多德浩特
+valleys	Доод уул	多德乌拉
+valleys	Доод говь	多德戈壁
+valleys	Доод хөтөл	多德呼图勒
+valleys	Баруун нуур	巴润诺尔
+valleys	Баруун гол	巴润郭勒
+valleys	Баруун булаг	巴润布拉格
+valleys	Баруун худаг	巴润呼都格
+valleys	Баруун тал	巴润塔拉
+valleys	Баруун хангай	巴润杭爱
+valleys	Баруун толгой	巴润陶勒盖
+valleys	Баруун хад	巴润哈达
+valleys	Баруун овоо	巴润敖包
+valleys	Баруун хот	巴润浩特
+valleys	Баруун уул	巴润乌拉
+valleys	Баруун говь	巴润戈壁
+valleys	Баруун хөтөл	巴润呼图勒
+valleys	Зүүн нуур	准诺尔
+valleys	Зүүн гол	准郭勒
+valleys	Зүүн булаг	准布拉格
+valleys	Зүүн худаг	准呼都格
+valleys	Зүүн тал	准塔拉
+valleys	Зүүн хангай	准杭爱
+valleys	Зүүн толгой	准陶勒盖
+valleys	Зүүн хад	准哈达
+valleys	Зүүн овоо	准敖包
+valleys	Зүүн хот	准浩特
+valleys	Зүүн уул	准乌拉
+valleys	Зүүн говь	准戈壁
+valleys	Зүүн хөтөл	准呼图勒
+valleys	Өндөр нуур	温都尔诺尔
+valleys	Өндөр гол	温都尔郭勒
+valleys	Өндөр булаг	温都尔布拉格
+valleys	Өндөр худаг	温都尔呼都格
+valleys	Өндөр тал	温都尔塔拉
+valleys	Өндөр хангай	温都尔杭爱
+valleys	Өндөр толгой	温都尔陶勒盖
+valleys	Өндөр хад	温都尔哈达
+valleys	Өндөр овоо	温都尔敖包
+valleys	Өндөр хот	温都尔浩特
+valleys	Өндөр уул	温都尔乌拉
+valleys	Өндөр говь	温都尔戈壁
+valleys	Өндөр хөтөл	温都尔呼图勒
+valleys	Ногоон нуур	诺干诺尔
+valleys	Ногоон гол	诺干郭勒
+valleys	Ногоон булаг	诺干布拉格
+valleys	Ногоон худаг	诺干呼都格
+valleys	Ногоон тал	诺干塔拉
+valleys	Ногоон хангай	诺干杭爱
+valleys	Ногоон толгой	诺干陶勒盖
+valleys	Ногоон хад	诺干哈达
+valleys	Ногоон овоо	诺干敖包
+valleys	Ногоон хот	诺干浩特
+valleys	Ногоон уул	诺干乌拉
+valleys	Ногоон говь	诺干戈壁
+valleys	Ногоон хөтөл	诺干呼图勒
+valleys	Хойд нуур	后诺尔
+valleys	Хойд гол	后郭勒
+valleys	Хойд булаг	后布拉格
+valleys	Хойд худаг	后呼都格
+valleys	Хойд тал	后塔拉
+valleys	Хойд хангай	后杭爱
+valleys	Хойд толгой	后陶勒盖
+valleys	Хойд хад	后哈达
+valleys	Хойд овоо	后敖包
+valleys	Хойд хот	后浩特
+valleys	Хойд уул	后乌拉
+valleys	Хойд говь	后戈壁
+valleys	Хойд хөтөл	后呼图勒
+valleys	Өмнөд нуур	南诺尔
+valleys	Өмнөд гол	南郭勒
+valleys	Өмнөд булаг	南布拉格
+valleys	Өмнөд худаг	南呼都格
+valleys	Өмнөд тал	南塔拉
+valleys	Өмнөд хангай	南杭爱
+valleys	Өмнөд толгой	南陶勒盖
+valleys	Өмнөд хад	南哈达
+valleys	Өмнөд овоо	南敖包
+valleys	Өмнөд хот	南浩特
+valleys	Өмнөд уул	南乌拉
+valleys	Өмнөд говь	南戈壁
+valleys	Өмнөд хөтөл	南呼图勒

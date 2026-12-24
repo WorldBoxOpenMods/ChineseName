@@ -1,0 +1,15 @@
+label = "越南语风格"
+humanCultureDefault = true
+shared = "east-asia"
+separator = ["", " "]
+
+[pools]
+given = { label = "越南语风格给名" }
+surname = { label = "越南语风格姓氏" }
+city = { label = "越南语风格城市名" }
+realm = { label = "越南语风格国号词根" }
+
+[rules]
+person = [{ id = "surname", pool = "surname" }, { id = "given", pool = "given" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "越南语" }]

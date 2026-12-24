@@ -188,7 +188,7 @@ internal static class PlayerPresetLibrary
         {
             try
             {
-                if (new FileInfo(file).Length > 16_000_000) throw new FormatException("命名预设超过大小上限。");
+                if (new FileInfo(file).Length > NamingJson.MaxPackageBytes) throw new FormatException("命名预设超过大小上限。");
                 var preset = Parse(File.ReadAllText(file));
                 if (entries.TryGetValue(preset.Snapshot.Id, out var entry)) entry.Files.Add(file);
                 else entries.Add(preset.Snapshot.Id, new Entry(preset, file));

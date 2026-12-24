@@ -1,0 +1,15 @@
+label = "波兰风格"
+humanCultureDefault = true
+shared = "northern"
+separator = ["·", " "]
+
+[pools]
+given = { label = "波兰风格给名" }
+surname = { label = "波兰风格姓氏" }
+city = { label = "波兰风格城市名" }
+realm = { label = "波兰风格国号词根" }
+
+[rules]
+person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
+kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "领" }]
+language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "波兰语" }]

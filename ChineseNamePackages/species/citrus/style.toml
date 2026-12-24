@@ -1,0 +1,13 @@
+label = "柑橘"
+shared = "species"
+members = ["lemon_snail", "civ_lemon_man"]
+
+[pools]
+given = { label = "柑橘个体名" }
+place = { label = "柑橘地名词根" }
+motto = { label = "柑橘格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

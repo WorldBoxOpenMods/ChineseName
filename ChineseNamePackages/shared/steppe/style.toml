@@ -1,0 +1,10 @@
+label = "草原丝路"
+
+[pools]
+war-ending = { label = "草原丝路战事称谓" }
+alliance-ending = { label = "草原丝路盟约称谓" }
+army-ending = { label = "草原丝路军号后缀" }
+book-ending = { label = "草原丝路书名后缀" }
+artifact = { label = "草原丝路器物名号" }
+motto = { label = "草原丝路格言" }
+creed = { label = "草原丝路宗教名" }

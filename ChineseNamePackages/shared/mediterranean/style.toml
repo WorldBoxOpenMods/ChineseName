@@ -1,0 +1,10 @@
+label = "地中海"
+
+[pools]
+war-ending = { label = "地中海战事称谓" }
+alliance-ending = { label = "地中海盟约称谓" }
+army-ending = { label = "地中海军号后缀" }
+book-ending = { label = "地中海书名后缀" }
+artifact = { label = "地中海器物名号" }
+motto = { label = "地中海格言" }
+creed = { label = "地中海宗教名" }

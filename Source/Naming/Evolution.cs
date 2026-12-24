@@ -20,6 +20,8 @@ public sealed class WordGroup
 {
     public string Pool { get; set; }
     public List<string> Words { get; set; } = new();
+    [Newtonsoft.Json.JsonProperty]
+    internal string Entries { get; set; }
     public List<string> Landforms { get; set; } = new();
 }
 

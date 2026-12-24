@@ -1,0 +1,13 @@
+label = "树栖"
+shared = "species"
+members = ["monkey", "civ_monkey", "raccoon"]
+
+[pools]
+given = { label = "树栖个体名" }
+place = { label = "树栖地名词根" }
+motto = { label = "树栖格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

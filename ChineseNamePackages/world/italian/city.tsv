@@ -1,0 +1,331 @@
+group	text	chinese
+inland	Siena	锡耶纳
+inland	Perugia	佩鲁贾
+inland	Lucca	卢卡
+inland	Verona	维罗纳
+ports	Genova	热那亚
+ports	Venezia	威尼斯
+ports	Bari	巴里
+ports	Palermo	巴勒莫
+gazetteer	Rome	罗马
+gazetteer	Milan	米兰
+gazetteer	Naples	那不勒斯
+gazetteer	Turin	都灵
+gazetteer	Bologna	博洛尼亚
+gazetteer	Florence	佛罗伦萨
+gazetteer	Messina	墨西拿
+gazetteer	Trieste	的里雅斯特
+gazetteer	Padua	帕多瓦
+gazetteer	Brescia	布雷西亚
+gazetteer	Prato	普拉托
+gazetteer	Reggio Calabria	雷焦卡拉布里亚
+gazetteer	Cagliari	卡利亚里
+gazetteer	Mestre	梅斯特雷
+gazetteer	Ferrara	斐拉拉
+gazetteer	Monza	蒙扎
+gazetteer	Siracusa	锡拉库扎
+gazetteer	Bergamo	贝尔加莫
+gazetteer	Trento	特伦托
+gazetteer	Pisa	比萨
+gazetteer	Bolzano	波尔查诺
+gazetteer	Piacenza	皮亚琴察
+gazetteer	Ancona	安科纳
+gazetteer	Como	科莫
+gazetteer	Ravenna	拉文纳
+gazetteer	Lecce	坜车
+gazetteer	Varese	瓦雷泽
+gazetteer	Gela	杰拉
+gazetteer	Aprilia	阿普里利亚
+gazetteer	Cremona	克雷莫纳
+gazetteer	Pavia	帕维亚
+gazetteer	Crotone	克罗托内
+gazetteer	Ponticelli	蓬蒂切利
+gazetteer	Secondigliano	塞科迪利亚诺
+gazetteer	Pordenone	波代诺内
+gazetteer	Nettuno	聂图诺
+gazetteer	Vomero	沃梅罗
+gazetteer	Mantua	曼托瓦
+gazetteer	Chieri	基耶里
+gazetteer	Riccione	里乔内
+gazetteer	Castelvetrano	卡斯泰尔韦特拉诺
+gazetteer	Marghera	马格拉
+gazetteer	Boscoreale	博斯科雷亚莱
+gazetteer	Ventimiglia	文蒂米利亚
+gazetteer	Magenta	马真塔
+gazetteer	Massarosa	马萨罗萨
+gazetteer	Carbonia	卡尔博尼亚
+gazetteer	Spoleto	斯波莱托
+gazetteer	Sondrio	桑治奥
+gazetteer	Bronte	布龙泰
+gazetteer	Cento	琴托
+gazetteer	Ardea	阿尔代亚
+gazetteer	Este	埃斯泰
+gazetteer	Correggio	科雷焦
+gazetteer	Capua	卡普阿
+gazetteer	Lavello	拉韦洛
+gazetteer	Trastevere	特拉斯提弗列
+gazetteer	Paola	保拉
+gazetteer	Monte Argentario	蒙泰亚尔真塔廖
+gazetteer	Solaro	索拉罗
+gazetteer	Mazzarino	马扎里诺
+gazetteer	Spilimbergo	斯皮林贝戈
+gazetteer	Ponte San Pietro	蓬泰圣彼得罗
+gazetteer	Nonantola	诺南托拉
+gazetteer	Stradella	斯特拉德拉
+gazetteer	Laives	拉伊韦斯
+gazetteer	Locri	洛克里
+gazetteer	Casteldaccia	卡斯泰尔达恰
+gazetteer	Montignoso	蒙蒂尼奥索
+gazetteer	Alberobello	阿尔贝罗贝洛
+gazetteer	Cittanova	奇塔诺瓦
+gazetteer	Lana	拉纳
+gazetteer	Locate di Triulzi	洛卡泰迪特留尔齐
+gazetteer	Garlasco	加尔拉斯科
+gazetteer	Bussero	布塞罗
+gazetteer	Bagnara Calabra	巴纳拉
+gazetteer	Casorate Primo	卡索拉泰普里莫
+gazetteer	Comacchio	科马基奥
+gazetteer	Gorla Minore	戈尔拉米诺雷
+gazetteer	Vaiano	瓦伊阿诺
+gazetteer	Coccaglio	科卡廖
+gazetteer	Gattinara	加蒂纳拉
+gazetteer	Argenta	阿尔真塔
+gazetteer	Pontevico	蓬泰维科
+gazetteer	Cernobbio	切尔诺比奥
+gazetteer	Capri	卡普里岛
+gazetteer	Mezzolombardo	梅佐隆巴尔多
+gazetteer	Troia	特罗亚
+gazetteer	Cori	科里
+gazetteer	Rovello Porro	罗韦洛波罗
+gazetteer	Subiaco	苏比亚科
+gazetteer	Ferno	费尔诺
+gazetteer	Roccella Ionica	罗切拉伊奥尼卡
+gazetteer	Castelsardo	卡斯泰尔萨尔多
+gazetteer	Penne	彭内
+gazetteer	Pimonte	皮蒙泰
+gazetteer	Taormina	陶尔米纳
+gazetteer	Tavernerio	塔韦尔内廖
+gazetteer	Amelia	阿梅利亚
+gazetteer	Campo Marzio	战神广场
+gazetteer	Vipiteno	维皮泰诺
+gazetteer	Torrita di Siena	托里塔迪谢纳
+gazetteer	Vazzola	瓦佐拉
+gazetteer	Rosolina	罗索利纳
+gazetteer	Polla	波拉
+gazetteer	Larino	拉里诺
+gazetteer	Scarperia	斯卡尔佩里亚
+gazetteer	Amalfi	阿马尔菲
+gazetteer	Otranto	奥特朗托
+gazetteer	Canino	卡尼诺
+gazetteer	Pula	普洛
+gazetteer	Guidizzolo	圭迪佐洛
+gazetteer	Trezzano Rosa	特雷扎诺罗萨
+gazetteer	Silandro	西兰德罗
+gazetteer	Murano	穆拉诺岛
+gazetteer	Grosio	格罗肖
+gazetteer	Sersale	塞尔萨莱
+gazetteer	Racines	拉奇内斯
+gazetteer	Cassago Brianza	卡萨戈布里亚恩扎
+gazetteer	Ortisei	奥尔蒂塞伊
+gazetteer	Felino	费利诺
+gazetteer	Asciano	阿夏诺
+gazetteer	Locate Varesino	洛卡泰瓦雷西诺
+gazetteer	Merone	梅罗内
+gazetteer	Rizziconi	里齐科尼
+gazetteer	Naturno	纳图尔诺
+gazetteer	Campo Calabro	坎波卡拉布罗
+gazetteer	Fonni	丰尼
+gazetteer	Stresa	斯特雷萨
+gazetteer	Modigliana	莫迪利亚纳
+gazetteer	Casalserugo	卡萨尔塞鲁戈
+gazetteer	Baricella	巴里切拉
+gazetteer	Aquino	阿奎诺
+gazetteer	San Luca	圣卢卡
+gazetteer	Vermezzo	韦尔梅佐
+gazetteer	San Calogero	圣卡洛杰罗
+gazetteer	Subbiano	苏比亚诺
+gazetteer	Vicovaro	维科瓦罗
+gazetteer	Cupramontana	库普拉蒙塔纳
+gazetteer	Monte San Biagio	蒙泰圣比亚焦
+gazetteer	Alife	阿利费
+gazetteer	Bolsena	博赛纳湖
+gazetteer	Faloppio	法洛皮奥
+gazetteer	Dongo	东戈
+gazetteer	Cucciago	库恰戈
+gazetteer	San Gemini	圣杰米尼
+gazetteer	Bovino	博维诺
+gazetteer	Oschiri	奥斯基里
+gazetteer	Maslianico	马斯利亚尼科
+gazetteer	Tione di Trento	蒂奥内迪特伦托
+gazetteer	Delebio	德莱比奥
+gazetteer	Bosisio Parini	博西肖帕里尼
+gazetteer	Pedavena	佩达韦纳
+gazetteer	Raddusa	拉杜萨
+gazetteer	Sospiro	索斯皮罗
+gazetteer	Gaggi	加吉
+gazetteer	Buguggiate	布古贾泰
+gazetteer	Pomarance	波马兰切
+gazetteer	Cuveglio	库韦廖
+gazetteer	Rapolano Terme	拉波拉诺泰尔梅
+gazetteer	Lagundo	拉贡多
+gazetteer	Dresano	德雷萨诺
+gazetteer	Cavour	卡武尔
+gazetteer	San Piero a Sieve	圣皮耶罗阿谢韦
+gazetteer	Caldonazzo	卡尔多纳佐
+gazetteer	Malcesine	马尔切西内
+gazetteer	Romanengo	罗马嫩戈
+gazetteer	Porto Ceresio	波尔托切雷肖
+gazetteer	Sori	索里
+gazetteer	Cavallasca	卡瓦拉斯卡
+gazetteer	Carlazzo	卡尔拉佐
+gazetteer	Acerno	阿切尔诺
+gazetteer	Samolaco	萨莫拉科
+gazetteer	Nulvi	努尔维
+gazetteer	Bellagio	贝拉焦
+gazetteer	Torgiano	托尔贾诺
+gazetteer	Rogeno	罗杰诺
+gazetteer	Courmayeur	库尔马耶乌尔
+gazetteer	Romano Canavese	罗马诺卡纳韦塞
+gazetteer	Migliarino	米利亚里诺
+gazetteer	Airuno	阿伊鲁诺
+gazetteer	Ome	奥梅
+gazetteer	Buonconvento	博恩孔文托
+gazetteer	Castelforte	卡斯泰尔福尔泰
+gazetteer	Sciara	夏拉
+gazetteer	Cerreto Guidi	切雷托圭迪
+gazetteer	Molteno	莫尔泰诺
+gazetteer	Antrodoco	安特罗多科
+gazetteer	Tarvisio	塔尔维肖
+gazetteer	Loiano	洛亚诺
+gazetteer	Chiusa	基乌萨
+gazetteer	Borgarello	博尔加雷洛
+gazetteer	Casciana Terme	卡夏纳泰尔梅
+gazetteer	Ripa	里帕
+gazetteer	Laces	拉切斯
+gazetteer	Valmorea	瓦尔莫雷亚
+gazetteer	Stefanaconi	斯泰法纳科尼
+gazetteer	Taverna	塔韦尔纳
+gazetteer	Traona	特劳纳
+gazetteer	Favignana	法维尼亚纳
+gazetteer	Dobbiaco	多比亚科
+gazetteer	Stia	斯蒂亚
+gazetteer	Pian di Scò	皮亚恩迪斯克奥
+gazetteer	Besano	贝萨诺
+gazetteer	Comerio	科梅廖
+gazetteer	Pernumia	佩尔努米亚
+gazetteer	Positano	波西塔诺
+gazetteer	Stroncone	斯特龙科内
+gazetteer	Bagnoregio	巴尼奥雷焦
+gazetteer	Tavullia	塔武利亚
+gazetteer	Irgoli	伊尔戈利
+gazetteer	Sarentino	萨伦蒂诺
+gazetteer	San Candido	圣坎迪多
+gazetteer	Dolzago	多尔扎戈
+gazetteer	Bobbio	博比奥
+gazetteer	Contigliano	孔蒂利亚诺
+gazetteer	Brembilla	布伦比拉
+gazetteer	Albuzzano	阿尔布扎诺
+gazetteer	Cesana Brianza	切萨纳布里亚恩扎
+gazetteer	Premana	普雷马纳
+gazetteer	Aiello del Friuli	阿耶洛德尔夫留利
+gazetteer	Candela	坎德拉
+gazetteer	Pescate	佩斯卡泰
+gazetteer	Pratovecchio	普拉托韦基奥
+gazetteer	Arce	阿尔切
+gazetteer	Orsenigo	奥尔塞尼戈
+gazetteer	Sirone	西罗内
+gazetteer	Montalcino	蒙达奇诺
+gazetteer	Dragoni	德拉戈尼
+gazetteer	Bagolino	巴戈利诺
+gazetteer	Cantalupa	坎塔卢帕
+gazetteer	Altare	阿尔塔雷
+gazetteer	Trevi	特雷维
+gazetteer	Perdasdefogu	佩尔达斯德福古
+gazetteer	Posada	波萨达
+gazetteer	Campo Tures	坎波图雷斯
+gazetteer	Rovagnate	罗瓦尼亚泰
+gazetteer	Saonara	绍纳拉
+gazetteer	Castelveccana	卡斯泰尔韦卡纳
+gazetteer	Sirtori	西尔托里
+gazetteer	Stienta	斯蒂耶恩塔
+gazetteer	Fonzaso	丰扎索
+gazetteer	Marlengo	马尔伦戈
+gazetteer	San Lorenzo Nuovo	圣洛伦佐诺沃
+gazetteer	Pasturo	帕斯图罗
+gazetteer	Ostra Vetere	奥斯特拉韦泰雷
+gazetteer	Marcignago	马尔奇尼亚戈
+gazetteer	Pancalieri	潘卡列里
+gazetteer	Stilo	斯蒂洛
+gazetteer	Baucina	包奇纳
+gazetteer	Malles Venosta	马莱斯韦诺斯塔
+gazetteer	Giffone	吉福内
+gazetteer	Maierato	马伊埃拉托
+gazetteer	Laurenzana	劳伦扎纳
+gazetteer	Monvalle	蒙瓦莱
+gazetteer	Civezzano	奇韦扎诺
+gazetteer	Merlara	梅尔拉拉
+gazetteer	Ostellato	奥斯泰拉托
+gazetteer	Lenno	伦诺
+gazetteer	Caronia	卡罗尼亚
+gazetteer	Marciana Marina	马尔恰纳马里纳
+gazetteer	Mercallo	梅尔卡洛
+gazetteer	Galatro	加拉特罗
+gazetteer	Solferino	苏法利诺
+gazetteer	Falzes	法尔泽斯
+gazetteer	Camigliano	卡米利亚诺
+gazetteer	Nurachi	努拉基
+gazetteer	Noviglio	诺维廖
+gazetteer	Papozze	帕波泽
+gazetteer	Soleminis	索莱米尼斯
+gazetteer	Migliaro	米利亚罗
+gazetteer	Riardo	里亚尔多
+gazetteer	Maccagno	马卡尼奥
+gazetteer	Aquilonia	阿奎洛尼亚
+gazetteer	Cremella	克雷梅拉
+gazetteer	Villalba	维拉尔巴
+gazetteer	Suello	苏埃洛
+gazetteer	Dosolo	多索洛
+gazetteer	Francica	弗兰奇卡
+gazetteer	Chiaramonti	基亚拉蒙蒂
+gazetteer	Cerchio	切尔基奥
+gazetteer	Anzano del Parco	安扎诺德尔帕尔科
+gazetteer	Coggiola	科焦拉
+gazetteer	Casalmorano	卡萨尔莫拉诺
+gazetteer	Bomarzo	博马尔佐
+gazetteer	Seren del Grappa	塞伦德尔格拉帕
+gazetteer	Zambana	赞巴纳
+gazetteer	Acquaro	阿夸罗
+gazetteer	Cascia	卡夏
+gazetteer	Tassullo	塔苏洛
+gazetteer	Parenti	帕伦蒂
+gazetteer	Forano	福拉诺
+gazetteer	Coredo	科雷多
+gazetteer	Spinadesco	斯皮纳德斯科
+gazetteer	Granze	格兰泽
+gazetteer	Arrone	阿罗内
+gazetteer	Vinci	芬奇
+gazetteer	Longi	隆吉
+gazetteer	Florinas	弗洛里纳斯
+gazetteer	Bovolenta	博沃伦塔
+gazetteer	Annicco	安尼科
+gazetteer	Grimaldi	格里马尔迪
+gazetteer	Tula	图拉
+gazetteer	Sgurgola	斯古尔戈拉
+gazetteer	Nova Ponente	诺瓦波嫩泰
+gazetteer	Nova Levante	诺瓦莱万泰
+gazetteer	Gallio	加廖
+gazetteer	Lentiai	伦蒂亚伊
+gazetteer	Gargazzone	加尔加佐内
+gazetteer	Boara Pisani	博阿拉皮萨尼
+gazetteer	Gordona	戈尔多纳
+gazetteer	Brenna	布伦纳
+gazetteer	Isola del Giglio	吉廖岛
+gazetteer	Villabassa	维拉巴萨
+gazetteer	Zeri	泽里
+gazetteer	Aggius	阿朱斯
+gazetteer	Novate Mezzola	诺瓦泰梅佐拉
+gazetteer	Pinarolo Po	皮纳罗洛波
+gazetteer	Grandola ed Uniti	格兰多拉埃杜尼蒂
+gazetteer	Terrassa Padovana	泰拉萨帕多瓦纳
+gazetteer	Laterina	拉泰里纳
+gazetteer	Ales	阿莱斯

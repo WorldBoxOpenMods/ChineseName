@@ -1,0 +1,14 @@
+label = "人族"
+shared = "species"
+members = ["human", "bandit", "greg"]
+common = true
+
+[pools]
+given = { label = "人族个体名" }
+place = { label = "人族地名词根" }
+motto = { label = "人族格言" }
+
+[rules]
+person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
+city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
+kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]

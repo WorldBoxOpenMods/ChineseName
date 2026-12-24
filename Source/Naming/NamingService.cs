@@ -387,6 +387,7 @@ public sealed class NamingService
         var copy = NamingJson.Copy(pack);
         Configuration.Validate(copy);
         if (_packs.ContainsKey(copy.Id)) throw new ArgumentException("Duplicate pack: " + copy.Id, nameof(pack));
+        copy.IndexWords();
         _packs.Add(copy.Id, copy);
         ClearResolved();
     }
@@ -500,20 +501,18 @@ public sealed class NamingService
         {
             LanguageNaming settings = null;
             if (language.HasValue) draft.Languages.TryGetValue(language.Value, out settings);
+            // Only export metadata for pools referenced by the rules or arrangements.
+            // An unused alias must not pull every installed regional lexicon into a copy.
             foreach (var alias in languagePools.PoolAliases)
             {
-                if (alias.Value == null || !languagePools.PoolIds.Contains(alias.Value)) continue;
-                if (pack.UseAsLanguageDefault && !pack.Pools.ContainsKey(alias.Value)) continue;
-                CopyPool(languagePools, alias.Value);
+                if (alias.Value == null || !pack.Pools.ContainsKey(alias.Value)) continue;
                 pack.PoolAliases.Add(alias.Key, alias.Value);
             }
             var groups = Configuration.WordGroupDefinitions(draft, settings, _packs, _defaultPack, _modDefaults, culture);
             foreach (var definition in groups.OrderBy(pair => pair.Id, StringComparer.Ordinal))
             {
                 var group = definition.Group;
-                if (!languagePools.PoolIds.Contains(group.Pool)) continue;
-                if (pack.UseAsLanguageDefault && !pack.Pools.ContainsKey(group.Pool)) continue;
-                CopyPool(languagePools, group.Pool);
+                if (!pack.Pools.ContainsKey(group.Pool)) continue;
                 var members = group.Words.Where(pack.Pools[group.Pool].ContainsKey).Distinct(StringComparer.Ordinal).ToList();
                 if (members.Count == 0) continue;
                 string name = definition.Id.Substring(definition.Id.IndexOf('/') + 1);
