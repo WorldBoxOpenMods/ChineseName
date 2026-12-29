@@ -25,7 +25,7 @@ RankingValue Read(string source, object row, string field)
     return ((Func<object,RankingValue>)Get(definition,"Read"))(row);
 }
 RankingValue Value(object row, string key) => (RankingValue)((IDictionary)Get(row, "Values"))[prefix + key];
-object[] Rows(string board, string filter = null, string target = null, string level = null, object reuse = null)
+object[] Rows(string board, string filter = null, string target = null, string level = null, object reuse = null, bool display = false)
 {
     string id = prefix + board;
     var source = Source(id);
@@ -33,11 +33,11 @@ object[] Rows(string board, string filter = null, string target = null, string l
     var fields = ((IDictionary)Get(source,"Fields")).Keys.Cast<string>().ToArray();
     var data = reuse ?? query.GetMethod("Capture", all).Invoke(null, new object[]{source, fields});
     var view = new RankingPreset {BoardID = id, Sort = new List<RankingSort>{new RankingSort{Field=prefix+"population"}}};
-    if (filter != null) view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.Value,
+    if (filter != null) (display ? view.DisplayConditions : view.Conditions).Add(new RankingToken { Symbol = RankingSymbol.Value,
         Condition = new RankingCondition {Field=prefix+filter, Operator=RankingOperator.Equal, Value=target, ChoiceKey=true}});
     if (level != null)
     {
-        if (filter != null) view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.And });
+        if (filter != null && !display) view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.And });
         view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.Value, Condition=new RankingCondition {
             Field=prefix+"scope", Operator=RankingOperator.Equal, Value=level, ChoiceKey=true }});
     }
@@ -141,6 +141,12 @@ Check(both.Length==2 && both.Select(r=>Value(r,"kingdom").Key).Distinct().Count(
 var sourceData=Source("chinesename:surnames");
 var allFields=((IDictionary)Get(sourceData,"Fields")).Keys.Cast<string>().ToArray();
 var captured=query.GetMethod("Capture",all).Invoke(null,new object[]{sourceData,allFields});
+var capturedRows=(IList)Get(captured,"Rows");
+int initialCount=capturedRows.Count;
+Check(Rows("surnames","scope","culture",reuse:captured,display:true).All(r=>Value(r,"scope").Key=="culture") &&
+    Rows("surnames","culture",second.culture.id.ToString(),reuse:captured,display:true).Length==1 &&
+    Rows("surnames","surname","欧阳","kingdom",captured,true).Length==2,
+    "Display filters must infer the local scope without overriding an explicit ranking scope");
 var selected=Rows("surnames","culture",second.culture.id.ToString(),reuse:captured);
 Check(selected.Length==1 && Value(selected[0],"population").Number==1 && Value(selected[0],"kings").Number==1,
     "Direct culture filter");
@@ -148,6 +154,8 @@ Check(Rows("surnames","surname","欧阳",reuse:captured).Length==1 &&
     Rows("surnames","surname","欧阳","kingdom",captured).Length==2 &&
     Rows("surnames","surname","欧阳","culture",captured).Length==2 &&
     Rows("surnames",reuse:captured).All(r=>Value(r,"scope").Key=="world"),"Scope switching reused filtered rows");
+Check(ReferenceEquals(capturedRows,Get(captured,"Rows")) && capturedRows.Count==initialCount,
+    "Ranking scope mutated the shared capture");
 while (ScrollWindow.isAnimationActive()) await Game.NextFrame();
 ScrollWindow.showWindow("WindowRankings",pSkipAnimation:true);
 for (int i=0;i<12;i++) await Game.NextFrame();

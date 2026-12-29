@@ -31,7 +31,9 @@ def main():
     parser.add_argument("--culture-exonyms", action="store_true")
     parser.add_argument("--history-events", action="store_true")
     parser.add_argument("--surname-branches", action="store_true")
-    parser.add_argument("--godtools", action="store_true")
+    rankings = parser.add_mutually_exclusive_group()
+    rankings.add_argument("--godtools", action="store_true")
+    rankings.add_argument("--godtools-only", action="store_true", help="Run GodTools without ChineseName")
     parser.add_argument("--cultiway", choices=("with-chinesename", "alone"))
     parser.add_argument("--root", type=Path, default=Path.home() / ".local/state/chinesename-dev")
     actions = parser.add_subparsers(dest="action", required=True)
@@ -44,7 +46,11 @@ def main():
     actions.add_parser("status")
     actions.add_parser("stop")
     args = parser.parse_args()
-    if (args.culture_exonyms or args.history_events or args.surname_branches) and args.cultiway == "alone":
+    if args.godtools_only and args.cultiway:
+        parser.error("--godtools-only cannot be combined with --cultiway")
+    args.godtools = args.godtools or args.godtools_only
+    include_chinese = not args.godtools_only and args.cultiway != "alone"
+    if (args.spell_example or args.culture_exonyms or args.history_events or args.surname_branches) and not include_chinese:
         parser.error("ChineseName add-ons require ChineseName in the snapshot")
 
     spec = importlib.util.spec_from_file_location(
@@ -104,9 +110,9 @@ def main():
                 raise dev.DevError("The recorded process does not belong to this environment")
             return True
 
-        # Shared launchers pass chinese_name. This runner selects the mods via --cultiway.
+        # Shared launchers pass chinese_name. The local flags select the actual mod set.
         def snapshot(self, state, *, chinese_name=True):
-            before = dev.mod_inputs(REPO) if args.cultiway != "alone" else {"sha256": None, "files": {}}
+            before = dev.mod_inputs(REPO) if include_chinese else {"sha256": None, "files": {}}
             cultiway_inputs = dev.mod_inputs(cultiway) if args.cultiway else None
             mods = self.game / "Mods"
             example = dev.mod_inputs(EXAMPLE) if args.spell_example else None
@@ -135,12 +141,12 @@ def main():
                     (not args.history_events or dev.mod_inputs(mods / "HistoryEvents") == history) and
                     state.get("surnameBranchInputs") == branches and
                     (not args.surname_branches or dev.mod_inputs(mods / "SurnameBranches") == branches) and
-                    (args.cultiway == "alone" or dev.mod_inputs(mods / MOD) == before) and
+                    (not include_chinese or dev.mod_inputs(mods / MOD) == before) and
                     dev.file_digest([mods / "DebugToolbox" / name for name in names],
                                     mods / "DebugToolbox") == toolbox_inputs):
                 return before["sha256"]
             dev.remove_owned(mods, self.directory)
-            if args.cultiway != "alone":
+            if include_chinese:
                 for name in ENTRIES:
                     if (REPO / name).exists():
                         self.copy_path(REPO / name, mods / MOD / name)
@@ -174,7 +180,7 @@ def main():
                 self.copy_path(SURNAME_BRANCHES, mods / "SurnameBranches")
                 if dev.mod_inputs(mods / "SurnameBranches") != branches or dev.mod_inputs(SURNAME_BRANCHES) != branches:
                     raise dev.DevError("Surname branch inputs changed while staging the run")
-            if args.cultiway != "alone" and (dev.mod_inputs(mods / MOD) != before or dev.mod_inputs(REPO) != before):
+            if include_chinese and (dev.mod_inputs(mods / MOD) != before or dev.mod_inputs(REPO) != before):
                 raise dev.DevError("Mod inputs changed while staging the run")
             cache = self.game / "worldbox_Data/StreamingAssets/mods/NML"
             dev.remove_owned(cache / "CompiledMods", self.directory)
@@ -221,7 +227,7 @@ def main():
             loaded = set(result["mods"])
             result["chineseName"] = "CHINESENAME" in loaded
             expected = {"INMNY_DEBUGTOOLBOX": "DebugToolbox"}
-            if state.get("cultiwayMode") != "alone":
+            if state["inputs"]["sha256"] is not None:
                 expected["CHINESENAME"] = MOD
             if state.get("cultiwayMode"):
                 expected["CULTIWAY"] = "Cultiway"
@@ -255,7 +261,7 @@ def main():
                 raise dev.DevError("Surname branches changed. Stop and restart this environment.")
             if state.get("cultiwayInputs") and state["cultiwayInputs"] != dev.mod_inputs(cultiway):
                 raise dev.DevError("Cultiway inputs changed. Stop and restart this environment.")
-            if state.get("cultiwayMode") == "alone":
+            if state["inputs"]["sha256"] is None:
                 identity = self.probe(state)
                 if not identity["ready"]:
                     raise dev.DevError("The isolated game is still loading")

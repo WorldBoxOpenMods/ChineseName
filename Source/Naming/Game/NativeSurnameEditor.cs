@@ -1,7 +1,6 @@
 using System;
 using HarmonyLib;
 using Chinese_Name.Heraldry;
-using Chinese_Name.Compatibility.GodTools;
 using UnityEngine;
 using UnityEngine.UI;
 using static Chinese_Name.Naming.Game.NativeNamingSettings;

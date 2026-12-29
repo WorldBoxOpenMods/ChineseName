@@ -1,6 +1,5 @@
 using System;
 using Chinese_Name.Naming.Game;
-using Chinese_Name.Compatibility.GodTools;
 using HarmonyLib;
 using NeoModLoader.api;
 using NeoModLoader.services;
@@ -57,6 +56,14 @@ internal sealed class ModClass : BasicMod<ModClass>
         NamingLineage.ConnectLanguageSplit();
         NativeNamingSettings.Register();
         OnomasticsEditor.RegisterArrangementTooltip();
-        GodToolsRankingApi.WhenReady(GetDeclaration());
+#if 一米_吃鱼_GODTOOLS
+        // GodTools initializes the built-in ranking sources in OnModLoad.
+        try { new Compatibility.GodTools.NamingRankings(GetDeclaration()).Register(); }
+        catch (Exception error)
+        {
+            LogService.LogWarning("ChineseName could not register GodTools rankings.");
+            LogService.LogException(error);
+        }
+#endif
     }
 }

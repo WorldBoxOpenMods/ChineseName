@@ -9,6 +9,13 @@
     <FrameworkPathOverride>$(GameManagedPath)</FrameworkPathOverride>
   </PropertyGroup>
 
+  <!-- NML supplies both the dependency reference and the symbol in game. -->
+  <PropertyGroup Condition="'$(GodToolsAssemblyPath)' != ''">
+    <DefineConstants>$(DefineConstants);一米_吃鱼_GODTOOLS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(GodToolsAssemblyPath)' != ''">
+    <Reference Include="GodTools" HintPath="$(GodToolsAssemblyPath)" Private="false" />
+  </ItemGroup>
   <ItemGroup>
     <Compile Include="Source/**/*.cs" />
     <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />

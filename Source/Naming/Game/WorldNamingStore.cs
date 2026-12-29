@@ -320,7 +320,7 @@ public static class WorldNamingStore
         var removed = ProfileKeys(_map).Where(key => !profiles.ContainsKey(key) &&
             TryProfileId(key, out bool culture, out long id) && !(culture ? UnavailableCultures : UnavailableLanguages).Contains(id)).ToArray();
         _service.SetWorld(next);
-        Compatibility.GodTools.NamingCensus.Invalidate();
+        NamingCensus.Invalidate();
         SaveIfChanged(SaveKey, json);
         foreach (var entry in profiles) SaveIfChanged(entry.Key, entry.Value);
         foreach (string key in removed) _map.custom_data.removeString(key);
@@ -528,9 +528,11 @@ public static class WorldNamingStore
 
     private static void ResetLoadIssues()
     {
-        Compatibility.GodTools.NamingCensus.Invalidate();
+        NamingCensus.Invalidate();
         Heraldry.HeraldryService.Clear();
+#if 一米_吃鱼_GODTOOLS
         Compatibility.GodTools.RankingCrests.Clear();
+#endif
         _loadError = null;
         UnavailableCultures.Clear();
         UnavailableLanguages.Clear();

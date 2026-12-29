@@ -1,9 +1,7 @@
-using Chinese_Name.Naming;
-using Chinese_Name.Naming.Game;
 using Chinese_Name.Heraldry;
 using UnityEngine;
 
-namespace Chinese_Name.Compatibility.GodTools;
+namespace Chinese_Name.Naming.Game;
 
 internal static class NamingCensus
 {

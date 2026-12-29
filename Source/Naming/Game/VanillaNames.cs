@@ -199,7 +199,7 @@ internal static class VanillaNames
             }
         }
         actor.data.set(SurnameKey, value);
-        Compatibility.GodTools.NamingCensus.Invalidate();
+        NamingCensus.Invalidate();
     }
 
     private static void AtBirth(Actor child, Actor parent1, Actor parent2)
