@@ -11,3 +11,6 @@ motto = { label = "矮人格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "堡" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "王国" }]
+
+[heraldry]
+style = "forge"

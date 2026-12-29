@@ -13,3 +13,7 @@ realm = { label = "波兰风格国号词根" }
 person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
 kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "领" }]
 language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "波兰语" }]
+
+[heraldry]
+style = "shield"
+palettes = ["crimson", "wine", "ivory"]

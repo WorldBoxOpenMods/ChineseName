@@ -89,6 +89,8 @@ def build():
     if not set(config["poolAliases"].values()) <= pools.keys():
         raise ValueError("Unknown pool alias target")
     pack = {k: config[k] for k in ("format", "id", "label", "humanCultureDefault", "credits", "poolCredits")}
+    if "heraldry" in config:
+        pack["heraldry"] = config["heraldry"]
     pack.update(rules=load_rules(config, pools), words=words, pools=pools, poolLabels=config["poolLabels"],
                 wordGroups=groups, poolAliases=config["poolAliases"], cultureVariants=config["cultureVariants"])
     localized = style(western)

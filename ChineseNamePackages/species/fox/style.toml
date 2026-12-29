@@ -11,3 +11,7 @@ motto = { label = "狐族格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]
+
+[heraldry]
+style = "beast"
+palettes = ["amber", "ruby", "copper"]

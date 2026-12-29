@@ -6,6 +6,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="../../Source/Naming/*.cs" />
+    <Compile Include="../../Source/Heraldry/Design/*.cs" />
     <Reference Include="Newtonsoft.Json" HintPath="$(GameRootPath)/worldbox_Data/Managed/Newtonsoft.Json.dll" />
     <None Include="../../Content/default.naming.json" Link="default.naming.json" CopyToOutputDirectory="PreserveNewest" />
     <None Include="../../Content/NamingPacks/place-history.naming.json" Link="place-history.naming.json" CopyToOutputDirectory="PreserveNewest" />

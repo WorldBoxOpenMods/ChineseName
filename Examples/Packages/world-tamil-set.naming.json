@@ -272,5 +272,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "lotus",
+    "palettes": [
+      "wine",
+      "amber",
+      "ocean"
+    ]
   }
 }

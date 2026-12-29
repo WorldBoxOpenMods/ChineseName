@@ -11,3 +11,6 @@ motto = { label = "穴居格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "城" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]
+
+[heraldry]
+style = "burrow"

@@ -1,0 +1,161 @@
+// Run immediately after godtools-rankings.script. This script creates test populations in the isolated world.
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections.Generic;
+using Chinese_Name.Naming;
+using Chinese_Name.Naming.Game;
+using UnityEngine;
+using System.Reflection;
+using GodTools.Features.Rankings;
+using GodTools.UI;
+using UnityEngine.UI;
+using Chinese_Name.Heraldry;
+if(string.IsNullOrEmpty(Environment.GetEnvironmentVariable("CHINESENAME_DEV_RUN")))throw new Exception("Isolated runner required");
+UnityEngine.Screen.SetResolution(1280,720,false);
+for(int frame=0;frame<10;frame++)await Game.NextFrame();
+var world=World.world;
+var service=NamingApi.Current;
+var examples=Path.Combine(Path.GetDirectoryName(Application.dataPath),"Mods/ChineseName/Examples/Packages");
+foreach(string file in Directory.GetFiles(examples,"*.naming.json"))
+    File.Copy(file,Path.Combine(WorldNamingStore.PackageDirectory,Path.GetFileName(file)),true);
+var problems=WorldNamingStore.ReloadPacks();
+if(problems.Count!=0) throw new Exception(string.Join(",",problems));
+var kings=world.units.getSimpleList().Where(a=>a.isKing()).OrderBy(a=>a.getID()).ToArray();
+var edits=service.GetWorld();
+edits.EnabledPacks.AddRange(service.Packages.Except(edits.EnabledPacks));
+var styles=new[]{"guofeng","world-british"};
+for(int i=0;i<2;i++){
+ var k=kings[i];
+ k.culture.data.name=i==0?"河洛":"不列颠";
+ k.kingdom.data.name=i==0?"大唐":"威塞克斯";
+ edits.Cultures[k.culture.id]=new CultureNaming{Pack="chinesename:"+styles[i]+"-set"};
+}
+WorldNamingStore.Apply(edits);
+var demo=new (string name,int a,int b)[]{("欧阳",88,61),("史密斯",32,96),("林",86,28),("伍德",11,88),("王",75,16),("诸葛",62,13),("马",52,9),("慕容",42,17),("龙",38,18),("谢",37,16),("李",33,9),("江",28,10),("张",20,8),("希尔",0,24),("熊",16,6),("秦",12,2),("雷",9,3)};
+foreach(var r in demo)for(int i=0;i<r.a+r.b;i++){
+ var k=kings[i<r.a?0:1];
+ var a=world.units.createNewUnit("human",k.current_tile,pAdultAge:true);
+ a.joinCity(k.city);
+ a.setCulture(k.culture);
+ a.data.set("chinesename.surname.v1",r.name);
+}
+world.units.checkLists();
+world.units.checkContainer();
+await Game.NextFrame();
+
+var w=WindowRankings.Instance;
+var p=Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT");
+var side=w.GetComponentsInChildren<ScrollRect>().Single(t=>t.name=="RankingNavigation");
+var nav=side.GetComponentsInChildren<Button>().Single(b=>b.name=="姓氏榜");
+nav.onClick.Invoke();
+const BindingFlags flags=BindingFlags.NonPublic|BindingFlags.Instance;
+var view=w.GetType().GetField("_view",flags).GetValue(w);
+var filters=(List<RankingToken>)view.GetType().GetField("Conditions",flags).GetValue(view);
+var icons=new List<string>();
+foreach(var level in new[]{"world","kingdom","culture","compare","detail"}){
+ filters.Clear();
+ if(level!="world"&&level!="detail") filters.Add(new RankingToken {Symbol=RankingSymbol.Value,Condition=new RankingCondition{
+ Field="chinesename:scope",Operator=RankingOperator.Equal,ChoiceKey=true,Value=level=="kingdom"?"kingdom":"culture"}});
+ if(level=="compare"){
+    filters.Add(new RankingToken {Symbol=RankingSymbol.And});
+    filters.Add(new RankingToken {Symbol=RankingSymbol.Value,Condition=new RankingCondition{
+      Field="chinesename:surname",Operator=RankingOperator.Equal,ChoiceKey=true,Value="欧阳"}});
+ }
+ w.GetType().GetMethod("Refresh",flags).Invoke(w,new object[]{false,true});
+ for(int i=0;i<8;i++)await Game.NextFrame();
+ side.verticalNormalizedPosition=0;
+ var badges=w.GetComponentsInChildren<Image>().Where(a=>a.enabled&&a.sprite!=null&&a.sprite.name.StartsWith("ChineseName.Crest")).ToArray();
+ icons.Add(level+" "+badges.Length);
+ if(badges.Any(b=>b.transform.parent.GetComponent<Image>()?.enabled==true))
+    throw new Exception("A portrait frame is still visible");
+ if(badges.Length==0) throw new Exception("No badges for "+level);
+ if(level=="compare" && (badges.Length!=2 || badges[0].sprite==badges[1].sprite))
+    throw new Exception("Different cultures must use distinct frames for 欧阳");
+ if(level=="detail"){
+  var row=w.GetComponentsInChildren<Text>().First(t=>t.name=="RankingEntryRank"&&t.text=="#1");
+  row.GetComponentInParent<Button>().onClick.Invoke();
+ }
+ for(int i=0;i<10;i++)await Game.NextFrame();
+ string file=Path.Combine(p,level+".png");
+ ScreenCapture.CaptureScreenshot(file);
+ for(int i=0;i<12;i++)await Game.NextFrame();
+}
+
+var first=w.GetComponentsInChildren<Text>().First(t=>t.name=="RankingEntryRank"&&t.text=="#1").GetComponentInParent<Button>();
+var icon=first.GetComponentsInChildren<Image>().First(im=>im.sprite!=null&&im.sprite.name.StartsWith("ChineseName.Crest"));
+void Check(bool ok,string reason){if(!ok)throw new Exception(reason);}
+var initial=icon.sprite;
+var oldName=initial.name;
+Transform Panel()=>ScrollWindow.getCurrentWindow().transform.Find("Background/ChineseName.Crest");
+void Click(string b)=>Panel().Find(b).GetComponent<Button>().onClick.Invoke();
+if(!Panel())first.onClick.Invoke();
+var preview=Panel().Find("Tile/Emblem").GetComponent<Image>();
+Check(preview.sprite==initial,"preview mismatch");
+Click("Motif");
+Check(preview.sprite!=initial && icon.sprite==initial,"leaked preview");
+Click("Mode");
+Check(preview.sprite.name.Contains(".Pictorial."),"Cannot return to pictorial crests");
+Click("Mode");Check(preview.sprite==initial,"Cannot return to surname crests");
+Click("Default");Check(preview.sprite==initial,"restore failed");
+Click("Next");Click("Cancel");
+await Game.NextFrame();
+Check(icon.sprite==initial,"cancel failed");
+first.onClick.Invoke();
+Click("Next");Click("Color");Click("Motif");
+var updated=Panel().Find("Tile/Emblem").GetComponent<Image>().sprite;
+Click("Apply");
+await Game.NextFrame();
+Check(updated!=initial && icon.sprite==updated,"apply failed");
+var refpixel=updated.texture.GetPixel((int)updated.rect.x+29,(int)updated.rect.y+29);
+for(int i=0;i<610;i++)HeraldryService.GetSurnameCrest("测试"+i,"shield");
+await Game.NextFrame();
+Check(updated!=null&&updated==icon.sprite&&refpixel==updated.texture.GetPixel((int)updated.rect.x+29,(int)updated.rect.y+29),"evicted live sprite");
+// The next board must recover its own built-in icon frames on these recycled rows.
+var equipment=AssetManager.items.list.First(asset=>asset.equipment_type==EquipmentType.Weapon);
+world.items.generateItem(equipment,kings[0].kingdom,pActor:kings[0],pTries:0);
+side.GetComponentsInChildren<Button>().Single(b=>b.name=="装备榜").onClick.Invoke();
+for(int i=0;i<8;i++)await Game.NextFrame();
+var frames=w.GetComponentsInChildren<Image>().Where(f=>f.name=="RankingPortrait").ToArray();
+Check(frames.Length>0 && frames.All(f=>f.enabled),"Missing equipment frames after switching boards");
+nav.onClick.Invoke();
+for(int i=0;i<8;i++)await Game.NextFrame();
+Check(w.GetComponentsInChildren<Image>().All(f=>f.name!="RankingPortrait"||!f.enabled),"Leaked frames after switching back");
+var who=kings[0];
+SelectedUnit.select(who);
+ScrollWindow.showWindow("unit");
+for(int i=0;i<40;i++)await Game.NextFrame();
+var win=ScrollWindow.getCurrentWindow();
+var portrait=win.GetComponentsInChildren<Button>().First(b=>b.name=="SurnameCrest").transform.Find("Icon").GetComponent<Image>();
+ScreenCapture.CaptureScreenshot(Path.Combine(p,"unit.png"));
+for(int i=0;i<8;i++)await Game.NextFrame();
+var stats=World.world.map_stats;
+stats.custom_data.get("chinesename.crest.v1/欧阳",out int choice);
+Check(choice>0 && portrait.sprite!=updated && portrait.sprite.name.EndsWith(".Reverse.欧"),"Unit crest or custom selection mismatch");
+var folder=Path.Combine(p,"crest-save");
+Directory.CreateDirectory(folder);
+SaveManager.saveWorldToDirectory(folder);
+File.WriteAllText(Path.Combine(folder,"expected.txt"),portrait.sprite.name);
+
+var parent=who;
+var mate=world.units.createNewUnit("human",parent.current_tile,pAdultAge:true);
+mate.data.sex=parent.data.sex==ActorSex.Male?ActorSex.Female:ActorSex.Male;
+mate.data.set("chinesename.surname.v1","谢");
+for(int i=0;i<6;i++){
+ var child=BabyMaker.makeBaby(parent,mate,ActorSex.Male,pTile:parent.current_tile);
+ child.data.set("chinesename.surname.v1",i<3?"欧阳":"谢");
+ child.setCulture(parent.culture);
+}
+world.units.checkLists();
+world.units.checkContainer();
+
+var unit=win.GetComponentInChildren<UnitWindow>();
+var tab=(WindowMetaTab)typeof(UnitWindow).GetField("_button_genealogy_tab",BindingFlags.NonPublic|BindingFlags.Public|BindingFlags.Instance).GetValue(unit);
+win.tabs.showTab(tab);
+for(int i=0;i<75;i++)await Game.NextFrame();
+var branches=win.GetComponentsInChildren<Image>().Where(x=>x.name=="ChineseName.Branch").ToArray();
+var path=Path.Combine(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"),"family.png");
+ScreenCapture.CaptureScreenshot(path);
+for(int i=0;i<12;i++)await Game.NextFrame();
+Check(branches.Length==6 && branches.Select(i=>i.sprite.name).Distinct().Count()==2,"Genealogy icons");
+return new {p,icons,choice,oldName,current=updated.name,unit=portrait.sprite.name,branches=branches.Length};

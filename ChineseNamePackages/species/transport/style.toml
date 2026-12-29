@@ -10,3 +10,6 @@ motto = { label = "渡船格言" }
 
 [individual]
 person = [{ id = "given", pool = "given" }, { id = "first", literal = "渡船" }]
+
+[heraldry]
+style = "wave"

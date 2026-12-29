@@ -15,3 +15,6 @@ kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "国" }]
 
 [individual]
 person = [{ id = "given", pool = "given" }, { id = "first", literal = "渔船" }]
+
+[heraldry]
+style = "wave"

@@ -11,3 +11,7 @@ motto = { label = "糖裔格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "镇" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "邦" }]
+
+[heraldry]
+style = "flower"
+palettes = ["rose", "violet", "azure"]

@@ -12,3 +12,6 @@ motto = { label = "亡灵格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "塔" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "域" }]
+
+[heraldry]
+style = "bone"

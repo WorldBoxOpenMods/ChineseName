@@ -30,6 +30,21 @@ person = [{ id = "surname", pool = "house" }, { id = "given", pool = "given" }]
 
 短词池名先在本地查找，再到该风格指定的共享目录查找。若只替换法语格言，在 `world/french/` 添加 `motto.tsv` 并在 `[pools]` 登记 `motto`，英德风格仍使用 `shared/europe/motto.tsv`。也可以用完整词池 ID 明确引用本词库或默认包中的词池。词池标签和别名需全局唯一。人物的 `separator` 依次控制中文和原文的间隔符。
 
+## 姓氏印章配置
+
+在地域、物种或独立命名集的 `style.toml` 中可以指定下列选项。第三方命名包可直接在 JSON 顶层提供同名的 `heraldry` 对象。物种的配置由生成器按现有的 `members` 与 `prefixes` 映射到 `speciesHeraldry`。
+
+```toml
+[heraldry]
+style = "seal"
+palettes = ["ruby", "jade", "wine"]
+motifs = ["mountain", "river", "tree", "cloud"]
+```
+
+风格名、配色和图案见 [CrestDesign.cs](../Source/Heraldry/Design/CrestDesign.cs) 中的 `Frame`、`Palette`、`Motif`。名称不区分大小写。保留原有风格与调色板 ID。风格控制印面的形状和圆角，调色板映射到[印泥颜色](../Source/Heraldry/Design/SealImpression.cs)。默认印面显示姓氏，`motifs` 仅影响图案模式和缺字时的替代图案。省略 `motifs` 时使用跨文化通用的姓氏图案。显式指定时，从列表中为没有特定义象的姓氏选取图案。配置顺序会影响选取结果。没有匹配项时回退到内置样式。自定义选择优先于自动配置。
+
+运行时通过 `Chinese_Name.Heraldry.HeraldryService.GetSurnameCrest("欧阳", "chinesename:guofeng-set")` 可取得由中文名管理的图标。图标使用 58 × 58 像素，绑定到宽度不超过 16 的小图标时只显示首字。长期显示请在游戏主线程用 `HeraldryService.Bind(image, surname, profile, variant)` 绑定可见的 Unity Image，并在控件重新启用或复用时重新绑定。缓存会复用不再显示的图集位置，调用方不要销毁 Sprite 或写入共享纹理。
+
 ## 保持旧存档可用
 
 - 地域、物种和独立词库沿用原来的词库命名空间。目录名、词池名、词群名、规则 ID 和部件 ID 都影响引用，已发布后尽量只追加。物种前缀的顺序也参与规则 ID 编号。

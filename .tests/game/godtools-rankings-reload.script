@@ -1,0 +1,35 @@
+// Run after godtools-rankings.script and restarting the same isolated environment.
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using GodTools.Features.Rankings;
+
+void Check(bool ok, string reason) { if (!ok) throw new Exception(reason); }
+const BindingFlags all = BindingFlags.Instance | BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic;
+object Get(object target, string member) => target.GetType().GetField(member, all).GetValue(target);
+var source = typeof(RankingRegistry).GetMethod("GetSource", all).Invoke(null,new object[]{"chinesename:surnames"});
+var read = (Func<IEnumerable<object>>)Get(source,"Read");
+var key = (Func<object,string>)Get(source,"Key");
+var field = ((IDictionary)Get(source,"Fields"))["chinesename:population"];
+var count = (Func<object,RankingValue>)Get(field,"Read");
+var output = new DirectoryInfo(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"));
+string path = Directory.EnumerateDirectories(output.Parent.Parent.FullName,"rankings-save",SearchOption.AllDirectories)
+    .OrderBy(x=>x,StringComparer.Ordinal).Last();
+long id = long.Parse(File.ReadAllText(Path.Combine(path,"id.txt")));
+SaveManager.loadMapFromBytes(File.ReadAllBytes(Path.Combine(path,"map.wbox")));
+for (int i=0;i<1000 && SmoothLoader.isLoading();i++) await Game.NextFrame();
+Check(!SmoothLoader.isLoading(),"Save did not load");
+Config.paused=true;
+var actor=World.world.units.get(id);
+actor.data.get("chinesename.surname.v1",out string family);
+Check(actor.data.name=="欧阳明" && family=="李","Custom name or saved surname changed");
+var actual=read().Where(r=>key(r).StartsWith("world/")).ToDictionary(r=>key(r).Split('/')[2],r=>count(r).Number);
+Check(actual["欧阳"]==2 && actual["李"]==2 && actual["叶"]==1,"Surname counts after reload");
+World.world.generateNewMap();
+for (int i=0;i<1000 && SmoothLoader.isLoading();i++) await Game.NextFrame();
+Config.paused=true;
+Check(!SmoothLoader.isLoading() && !read().Any(),"Census leaked into a new world");
+return new { actual, newWorldCount=read().Count() };

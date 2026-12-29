@@ -499,6 +499,11 @@ public sealed class NamingService
         }
         if (languagePools != null)
         {
+            pack.Heraldry = languagePools.CultureBase?.Heraldry;
+            pack.SpeciesHeraldry = languagePools.CultureBase?.SpeciesHeraldry;
+            if (languagePools.CultureBase?.Id is "chinesename:classic" or "chinesename:fantasy-race-set")
+                pack.SpeciesHeraldry = DescribePackage("chinesename:species-lexicon")?.SpeciesHeraldry?
+                    .Where(pair => pair.Key != "human").ToDictionary(pair => pair.Key, pair => pair.Value);
             LanguageNaming settings = null;
             if (language.HasValue) draft.Languages.TryGetValue(language.Value, out settings);
             // Only export metadata for pools referenced by the rules or arrangements.

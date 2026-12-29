@@ -155,6 +155,27 @@ internal static class VanillaNames
 
     internal static string SurnameOf(Actor actor) => ReadSurname(actor, out var value) ? value : null;
 
+    internal static string GivenNameOf(Actor actor)
+    {
+        if (actor.data.custom_name || string.IsNullOrWhiteSpace(actor.data.name)) return null;
+        actor.data.get(LayoutKey, out string serialized);
+        if (string.IsNullOrEmpty(serialized)) return null;
+        actor.data.get(SeparatorKey, out string separator);
+        try
+        {
+            var layout = NamingJson.Read<List<KeyValuePair<string, string>>>(serialized);
+            if (layout == null || NameEngine.Join(layout.Select(part => part.Value), separator ?? "") != actor.data.name)
+                return null;
+            string given = NameEngine.Join(layout.Where(part => part.Key != Surname)
+                .Select(part => part.Value), separator ?? "");
+            return string.IsNullOrWhiteSpace(given) ? null : given;
+        }
+        catch (Exception error) when (error is Newtonsoft.Json.JsonException or FormatException)
+        {
+            return null;
+        }
+    }
+
     internal static void ChangeSurname(Actor actor, string value)
     {
         if (!Ids.Text(value, 24) || value != value.Trim())
@@ -178,6 +199,7 @@ internal static class VanillaNames
             }
         }
         actor.data.set(SurnameKey, value);
+        Compatibility.GodTools.NamingCensus.Invalidate();
     }
 
     private static void AtBirth(Actor child, Actor parent1, Actor parent2)

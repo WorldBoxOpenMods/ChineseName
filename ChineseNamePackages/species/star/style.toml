@@ -11,3 +11,6 @@ motto = { label = "星旅格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "站" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "星盟" }]
+
+[heraldry]
+style = "star"

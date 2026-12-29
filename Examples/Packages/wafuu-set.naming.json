@@ -266,5 +266,8 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "mon"
   }
 }

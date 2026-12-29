@@ -2,7 +2,7 @@ namespace Chinese_Name.Naming.Game;
 
 internal static class SubspeciesNaming
 {
-    private const string InitialPackKey = "chinesename.initial-culture-pack.v1";
+    internal const string InitialPackKey = "chinesename.initial-culture-pack.v1";
 
     internal static string InitialPack(Actor actor)
     {

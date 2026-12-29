@@ -180,6 +180,8 @@ class StyleSets:
     def standalone(self, stem, config):
         info = config["set"]
         pack = self.new_set(stem, info["label"], human_default=info.get("humanCultureDefault", False))
+        if "heraldry" in config:
+            pack["heraldry"] = config["heraldry"]
         self.add_profile(pack, self.bind(stem, config["rules"]), separator=info.get("separator"))
         for override in config.get("overrides", []):
             species = override["species"]
@@ -191,6 +193,8 @@ class StyleSets:
         for name, profile in profiles.items():
             pack = self.new_set("world-" + name, profile["label"], "world-styles",
                                 human_default=profile["humanCultureDefault"])
+            if "heraldry" in profile:
+                pack["heraldry"] = profile["heraldry"]
             rules = merge_rules(defaults, profile, "rules", name)
             self.add_profile(pack, self.bind("world-styles", rules, name, profile["shared"]),
                              separator=profile.get("separator"))
@@ -198,7 +202,11 @@ class StyleSets:
 
     def species(self, manifest, profiles, *, defaults=False):
         pack = self.new_set("species", "物种风格")
+        pack["speciesHeraldry"] = {}
         for name, profile in profiles.items():
+            if "heraldry" in profile:
+                for member in [*profile.get("members", []), *(p + "*" for p in profile.get("prefixes", []))]:
+                    pack["speciesHeraldry"][member] = profile["heraldry"]
             if defaults and profile.get("common"):
                 continue
 
@@ -272,12 +280,14 @@ def main():
         print(f"{pack['label']} · {len(pack['pools'])} pools, {len(pack['words'])} words, {len(pack['wordGroups'])} groups")
 
     styles = StyleSets(lexicons, bundled)
+    default_styles = styles.species(species, themes, defaults=True)
     species_defaults = {
         **lexicons["species-lexicon"],
         "label": "内置物种风格",
         "cultureBases": [bundled["id"]],
         "fallbackPools": True,
-        "rules": styles.species(species, themes, defaults=True)["rules"],
+        "rules": default_styles["rules"],
+        "speciesHeraldry": default_styles["speciesHeraldry"],
     }
     write_file(SPECIES_DEFAULTS, species_defaults, args.check)
     sets = [styles.standalone(name, config) for name, config in standalone.items()]

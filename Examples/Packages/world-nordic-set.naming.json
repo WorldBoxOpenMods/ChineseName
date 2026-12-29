@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "roundshield",
+    "palettes": [
+      "ice",
+      "iron",
+      "slate"
+    ]
   }
 }

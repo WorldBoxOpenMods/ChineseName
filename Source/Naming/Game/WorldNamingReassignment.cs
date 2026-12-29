@@ -367,6 +367,7 @@ internal static class WorldNamingReassignment
                 if (item.Before != item.After) item.Subject.setName(item.After);
             });
             foreach (var group in _others) changed += group.Apply();
+            Compatibility.GodTools.NamingCensus.Invalidate();
             return (changed, Failed);
         }
 

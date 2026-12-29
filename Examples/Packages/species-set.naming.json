@@ -14341,5 +14341,669 @@
         }
       }
     ]
+  },
+  "speciesHeraldry": {
+    "human": {
+      "style": "seal"
+    },
+    "bandit": {
+      "style": "seal"
+    },
+    "greg": {
+      "style": "seal"
+    },
+    "elf": {
+      "style": "leaf"
+    },
+    "fairy": {
+      "style": "leaf"
+    },
+    "druid": {
+      "style": "leaf"
+    },
+    "dwarf": {
+      "style": "forge"
+    },
+    "orc": {
+      "style": "tusk"
+    },
+    "cat": {
+      "style": "cat"
+    },
+    "civ_cat": {
+      "style": "cat"
+    },
+    "dog": {
+      "style": "beast",
+      "palettes": [
+        "copper",
+        "amber",
+        "forest"
+      ]
+    },
+    "civ_dog": {
+      "style": "beast",
+      "palettes": [
+        "copper",
+        "amber",
+        "forest"
+      ]
+    },
+    "wolf": {
+      "style": "beast",
+      "palettes": [
+        "iron",
+        "slate",
+        "night"
+      ]
+    },
+    "civ_wolf": {
+      "style": "beast",
+      "palettes": [
+        "iron",
+        "slate",
+        "night"
+      ]
+    },
+    "fox": {
+      "style": "beast",
+      "palettes": [
+        "amber",
+        "ruby",
+        "copper"
+      ]
+    },
+    "civ_fox": {
+      "style": "beast",
+      "palettes": [
+        "amber",
+        "ruby",
+        "copper"
+      ]
+    },
+    "bear": {
+      "style": "beast",
+      "palettes": [
+        "copper",
+        "sable",
+        "gold"
+      ]
+    },
+    "civ_bear": {
+      "style": "beast",
+      "palettes": [
+        "copper",
+        "sable",
+        "gold"
+      ]
+    },
+    "hyena": {
+      "style": "beast",
+      "palettes": [
+        "amber",
+        "wine",
+        "iron"
+      ]
+    },
+    "civ_hyena": {
+      "style": "beast",
+      "palettes": [
+        "amber",
+        "wine",
+        "iron"
+      ]
+    },
+    "buffalo": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_buffalo": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "cow": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_cow": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "goat": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_goat": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "sheep": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_sheep": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "alpaca": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_alpaca": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "rhino": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "civ_rhino": {
+      "style": "steppe",
+      "palettes": [
+        "forest",
+        "copper",
+        "amber"
+      ]
+    },
+    "armadillo": {
+      "style": "burrow"
+    },
+    "civ_armadillo": {
+      "style": "burrow"
+    },
+    "rabbit": {
+      "style": "burrow"
+    },
+    "civ_rabbit": {
+      "style": "burrow"
+    },
+    "rat": {
+      "style": "burrow"
+    },
+    "civ_rat": {
+      "style": "burrow"
+    },
+    "monkey": {
+      "style": "leaf"
+    },
+    "civ_monkey": {
+      "style": "leaf"
+    },
+    "raccoon": {
+      "style": "leaf"
+    },
+    "capybara": {
+      "style": "wave"
+    },
+    "civ_capybara": {
+      "style": "wave"
+    },
+    "frog": {
+      "style": "wave"
+    },
+    "civ_frog": {
+      "style": "wave"
+    },
+    "crocodile": {
+      "style": "wave"
+    },
+    "civ_crocodile": {
+      "style": "wave"
+    },
+    "turtle": {
+      "style": "wave"
+    },
+    "civ_turtle": {
+      "style": "wave"
+    },
+    "piranha": {
+      "style": "wave"
+    },
+    "civ_piranha": {
+      "style": "wave"
+    },
+    "crab": {
+      "style": "wave"
+    },
+    "civ_crab": {
+      "style": "wave"
+    },
+    "crabzilla": {
+      "style": "wave"
+    },
+    "penguin": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "civ_penguin": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "seal": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "civ_seal": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "cold_one": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "snowman": {
+      "style": "crystal",
+      "palettes": [
+        "ice",
+        "slate",
+        "ocean"
+      ]
+    },
+    "chicken": {
+      "style": "wing"
+    },
+    "civ_chicken": {
+      "style": "wing"
+    },
+    "ostrich": {
+      "style": "wing"
+    },
+    "ant_black": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "ant_blue": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "ant_green": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "ant_red": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "bee": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "beetle": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "civ_beetle": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "butterfly": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "fly": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "grasshopper": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "worm": {
+      "style": "wing",
+      "palettes": [
+        "amber",
+        "sable",
+        "emerald"
+      ]
+    },
+    "scorpion": {
+      "style": "tusk",
+      "palettes": [
+        "plum",
+        "emerald",
+        "jade"
+      ]
+    },
+    "civ_scorpion": {
+      "style": "tusk",
+      "palettes": [
+        "plum",
+        "emerald",
+        "jade"
+      ]
+    },
+    "sand_spider": {
+      "style": "tusk",
+      "palettes": [
+        "plum",
+        "emerald",
+        "jade"
+      ]
+    },
+    "snake": {
+      "style": "tusk",
+      "palettes": [
+        "plum",
+        "emerald",
+        "jade"
+      ]
+    },
+    "civ_snake": {
+      "style": "tusk",
+      "palettes": [
+        "plum",
+        "emerald",
+        "jade"
+      ]
+    },
+    "unicorn": {
+      "style": "solar"
+    },
+    "civ_unicorn": {
+      "style": "solar"
+    },
+    "angle": {
+      "style": "solar"
+    },
+    "dragon": {
+      "style": "flame"
+    },
+    "demon": {
+      "style": "flame"
+    },
+    "fire_skull": {
+      "style": "flame"
+    },
+    "fire_elemental": {
+      "style": "flame"
+    },
+    "fire_elemental_*": {
+      "style": "flame"
+    },
+    "ghost": {
+      "style": "bone"
+    },
+    "jumpy_skull": {
+      "style": "bone"
+    },
+    "skeleton": {
+      "style": "bone"
+    },
+    "necromancer": {
+      "style": "bone"
+    },
+    "zombie": {
+      "style": "bone"
+    },
+    "zombie_*": {
+      "style": "bone"
+    },
+    "mush_animal": {
+      "style": "burrow",
+      "palettes": [
+        "plum",
+        "forest",
+        "violet"
+      ]
+    },
+    "mush_unit": {
+      "style": "burrow",
+      "palettes": [
+        "plum",
+        "forest",
+        "violet"
+      ]
+    },
+    "living_plants": {
+      "style": "burrow",
+      "palettes": [
+        "plum",
+        "forest",
+        "violet"
+      ]
+    },
+    "tumor_monster_animal": {
+      "style": "flower"
+    },
+    "tumor_monster_unit": {
+      "style": "flower"
+    },
+    "lil_pumpkin": {
+      "style": "flower"
+    },
+    "assimilator": {
+      "style": "flower"
+    },
+    "bioblob": {
+      "style": "flower"
+    },
+    "acid_blob": {
+      "style": "flower"
+    },
+    "civ_acid_gentleman": {
+      "style": "flower"
+    },
+    "smore": {
+      "style": "flower",
+      "palettes": [
+        "rose",
+        "violet",
+        "azure"
+      ]
+    },
+    "civ_candy_man": {
+      "style": "flower",
+      "palettes": [
+        "rose",
+        "violet",
+        "azure"
+      ]
+    },
+    "garl": {
+      "style": "flower",
+      "palettes": [
+        "emerald",
+        "jade",
+        "slate"
+      ]
+    },
+    "civ_garlic_man": {
+      "style": "flower",
+      "palettes": [
+        "emerald",
+        "jade",
+        "slate"
+      ]
+    },
+    "lemon_snail": {
+      "style": "flower",
+      "palettes": [
+        "amber",
+        "forest",
+        "gold"
+      ]
+    },
+    "civ_lemon_man": {
+      "style": "flower",
+      "palettes": [
+        "amber",
+        "forest",
+        "gold"
+      ]
+    },
+    "flower_bud": {
+      "style": "flower",
+      "palettes": [
+        "rose",
+        "plum",
+        "ruby"
+      ]
+    },
+    "civ_liliar": {
+      "style": "flower",
+      "palettes": [
+        "rose",
+        "plum",
+        "ruby"
+      ]
+    },
+    "crystal_sword": {
+      "style": "crystal"
+    },
+    "civ_crystal_golem": {
+      "style": "crystal"
+    },
+    "alien": {
+      "style": "star"
+    },
+    "UFO": {
+      "style": "star"
+    },
+    "god_finger": {
+      "style": "gear"
+    },
+    "printer": {
+      "style": "gear"
+    },
+    "living_house": {
+      "style": "gear"
+    },
+    "plague_doctor": {
+      "style": "spire",
+      "palettes": [
+        "violet",
+        "plum",
+        "indigo"
+      ]
+    },
+    "white_mage": {
+      "style": "spire",
+      "palettes": [
+        "violet",
+        "plum",
+        "indigo"
+      ]
+    },
+    "evil_mage": {
+      "style": "spire",
+      "palettes": [
+        "violet",
+        "plum",
+        "indigo"
+      ]
+    },
+    "boat_fishing": {
+      "style": "wave"
+    },
+    "boat_trading*": {
+      "style": "wave"
+    },
+    "boat_transport*": {
+      "style": "wave"
+    }
   }
 }

@@ -1,0 +1,164 @@
+// Run with Tools/game.py --godtools in a disposable development world.
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using Chinese_Name.Naming;
+using GodTools.Features.Rankings;
+using GodTools.UI;
+using UnityEngine;
+using UnityEngine.UI;
+
+void Check(bool ok, string why) { if (!ok) throw new Exception(why); }
+Check(!string.IsNullOrEmpty(Environment.GetEnvironmentVariable("CHINESENAME_DEV_RUN")), "Use the isolated runner");
+const BindingFlags all = BindingFlags.Static | BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
+const string prefix = "chinesename:", surname = "chinesename.surname.v1";
+var registry = typeof(RankingRegistry);
+var query = registry.Assembly.GetType("GodTools.Features.Rankings.RankingQuery", true);
+object Get(object obj, string field) => obj.GetType().GetField(field, all).GetValue(obj);
+object Source(string id) => registry.GetMethod("GetSource", all).Invoke(null, new object[]{id});
+RankingValue Read(string source, object row, string field)
+{
+    var definition = ((IDictionary)Get(Source("godtools:" + source), "Fields"))[prefix + field];
+    return ((Func<object,RankingValue>)Get(definition,"Read"))(row);
+}
+RankingValue Value(object row, string key) => (RankingValue)((IDictionary)Get(row, "Values"))[prefix + key];
+object[] Rows(string board, string filter = null, string target = null, string level = null, object reuse = null)
+{
+    string id = prefix + board;
+    var source = Source(id);
+    Check(source != null, "Missing " + id);
+    var fields = ((IDictionary)Get(source,"Fields")).Keys.Cast<string>().ToArray();
+    var data = reuse ?? query.GetMethod("Capture", all).Invoke(null, new object[]{source, fields});
+    var view = new RankingPreset {BoardID = id, Sort = new List<RankingSort>{new RankingSort{Field=prefix+"population"}}};
+    if (filter != null) view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.Value,
+        Condition = new RankingCondition {Field=prefix+filter, Operator=RankingOperator.Equal, Value=target, ChoiceKey=true}});
+    if (level != null)
+    {
+        if (filter != null) view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.And });
+        view.Conditions.Add(new RankingToken { Symbol = RankingSymbol.Value, Condition=new RankingCondition {
+            Field=prefix+"scope", Operator=RankingOperator.Equal, Value=level, ChoiceKey=true }});
+    }
+    object[] values = { data, view, null, null };
+    Check((bool)query.GetMethod("TryEvaluate", all).Invoke(null,values), "Invalid " + filter + " filter");
+    return ((IEnumerable)Get(values[2], "Visible")).Cast<object>().ToArray();
+}
+var world = World.world;
+world.generateNewMap();
+for (int i = 0; i < 1000 && SmoothLoader.isLoading(); i++) await Game.NextFrame();
+Check(!SmoothLoader.isLoading(), "World loading timed out");
+Config.paused = true;
+var tile = world.tiles_list.First(t => t.Type.ground);
+Actor Spawn(string family, string full, Actor parent = null, string asset = "human")
+{
+    var unit = world.units.createNewUnit(asset, parent?.current_tile ?? tile, pAdultAge:true);
+    if (parent != null)
+    {
+        unit.joinCity(parent.city);
+        unit.setCulture(parent.culture);
+    }
+    if (family != null) unit.data.set(surname, family);
+    unit.data.name = full;
+    unit.data.custom_name = !string.IsNullOrEmpty(full);
+    return unit;
+}
+var founder = Spawn("欧阳","欧阳明");
+var spot = world.tiles_list.First(t => t.Type.ground && t.zone.city == null && t.zone.isGoodForNewCity(founder));
+founder.setCurrentTilePosition(spot);
+Check(founder.buildCityAndStartCivilization(), "Cannot found city");
+var relative = Spawn("欧阳","欧阳明", founder);
+var other = Spawn("李","李青", founder);
+var single = Spawn("","明月", founder);
+var second = Spawn("欧阳","欧阳吉");
+var away = Spawn("李","李青");
+var unrecorded = Spawn(null,"");
+var animal = Spawn("欧阳","欧阳明",null,"cat");
+world.units.checkLists();
+world.units.checkContainer();
+world.cities.checkLists();
+world.kingdoms.checkLists();
+world.cultures.checkLists();
+await Game.NextFrame();
+var global = Rows("surnames");
+var first = global.Single(row => (string)Get(row,"Name") == "欧阳");
+Check((int)Get(first,"Rank")==1 && Value(first,"population").Number==3 && Value(first,"share").Number==60,
+    "Global count, rank or denominator mismatch");
+Check(Value(first,"kingdoms").Number==1 && Value(first,"cities").Number==1 &&
+    Value(first,"kings").Number==1 && Value(first,"largest-kingdom").Key==founder.kingdom.id.ToString(),
+    "Country and ruler breakdown mismatch");
+var local = Rows("surnames", "kingdom", founder.kingdom.id.ToString());
+Check(local.Length == 2 && Value(local[0],"population").Number==2 &&
+    Math.Abs(Value(local[0],"share").Number.Value - 200d/3)<0.001 &&
+    Math.Abs(Value(local[0],"global-share").Number.Value - 200d/3)<0.001, "Kingdom shares");
+var culture = Rows("surnames", "surname", "李", "culture");
+Check(culture.Length==1 && Value(culture[0],"culture").Key==founder.culture.id.ToString() &&
+    Value(culture[0],"global-share").Number==50,"Culture scope or surname filter");
+var duplicates = Rows("duplicate-names");
+Check(duplicates.Length==2 && duplicates.All(row => Value(row,"population").Number==2 && (int)Get(row,"Rank")==1),
+    "Duplicate-only results or equal ranks");
+Check(string.IsNullOrEmpty(unrecorded.data.name), "Reading aggregate boards named a previously unnamed unit");
+Check(Read("actors",relative,"surname").Key=="欧阳" && Read("actors",relative,"same-surname").Number==3 &&
+    Read("actors",relative,"same-name").Number==2 && Read("actors",relative,"name-length").Number==3 &&
+    Read("actors",relative,"given")==null && Read("actors",single,"has-surname").Key=="no" &&
+    Read("actors",unrecorded,"has-surname")==null && Read("actors",animal,"surname")==null, "Actor columns");
+foreach (var entry in new (string id, object obj)[] { ("kingdoms",founder.kingdom), ("cities",founder.city), ("cultures",founder.culture) })
+    Check(Read(entry.id,entry.obj,"surname-count").Number==2 && Read(entry.id,entry.obj,"top-surname").Key=="欧阳" &&
+        Read(entry.id,entry.obj,"top-count").Number==2 && Read(entry.id,entry.obj,"duplicate-rate").Number==50,
+        "Meta statistics: "+entry.id);
+
+var vanilla=typeof(NamingApi).Assembly.GetType("Chinese_Name.Naming.Game.VanillaNames",true);
+vanilla.GetMethod("ChangeSurname",all).Invoke(null,new object[]{relative,"李"});
+Check(Read("actors",relative,"same-surname").Number==3 &&
+    Value(Rows("surnames")[0],"surname").Key=="李" && relative.data.name=="欧阳明", "Paused surname edit");
+away.data.set(surname, "叶");
+await Game.NextFrame();
+Check(Read("actors",away,"same-surname").Number==1, "Manual refresh while paused");
+var named=Spawn(null,"");
+var generated=named.getName();
+Check(Read("actors", named, "given")?.Label?.Length > 0, "Given name unavailable: "+generated);
+string output = Path.Combine(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"),"rankings-save");
+Directory.CreateDirectory(output);
+world.units.checkLists();
+world.units.checkContainer();
+SaveManager.saveWorldToDirectory(output);
+File.WriteAllText(Path.Combine(output,"id.txt"),relative.getID().ToString());
+
+// Give an unaffiliated namesake a different kingdom after saving the reload fixture.
+var otherSpot = world.tiles_list.First(t => t.Type.ground && t.zone.city == null &&
+    Toolbox.DistTile(spot,t)>30 && t.zone.isGoodForNewCity(second));
+second.setCurrentTilePosition(otherSpot);
+Check(second.buildCityAndStartCivilization() && second.kingdom!=founder.kingdom, "Second kingdom");
+world.kingdoms.checkLists();
+world.cultures.checkLists();
+await Game.NextFrame();
+var both=Rows("surnames","surname","欧阳","kingdom");
+Check(both.Length==2 && both.Select(r=>Value(r,"kingdom").Key).Distinct().Count()==2 &&
+      both.All(r=>Value(r,"population").Number==1 && Value(r,"global-share").Number==50),
+      "A surname shared across kingdoms must produce two independent rows");
+
+var sourceData=Source("chinesename:surnames");
+var allFields=((IDictionary)Get(sourceData,"Fields")).Keys.Cast<string>().ToArray();
+var captured=query.GetMethod("Capture",all).Invoke(null,new object[]{sourceData,allFields});
+var selected=Rows("surnames","culture",second.culture.id.ToString(),reuse:captured);
+Check(selected.Length==1 && Value(selected[0],"population").Number==1 && Value(selected[0],"kings").Number==1,
+    "Direct culture filter");
+Check(Rows("surnames","surname","欧阳",reuse:captured).Length==1 &&
+    Rows("surnames","surname","欧阳","kingdom",captured).Length==2 &&
+    Rows("surnames","surname","欧阳","culture",captured).Length==2 &&
+    Rows("surnames",reuse:captured).All(r=>Value(r,"scope").Key=="world"),"Scope switching reused filtered rows");
+while (ScrollWindow.isAnimationActive()) await Game.NextFrame();
+ScrollWindow.showWindow("WindowRankings",pSkipAnimation:true);
+for (int i=0;i<12;i++) await Game.NextFrame();
+var window=WindowRankings.Instance;
+var names=new[]{"姓氏榜","天下同名榜"};
+var side=window.GetComponentsInChildren<ScrollRect>().Single(t=>t.name=="RankingNavigation");
+Check(side.GetComponentsInChildren<Button>().Select(t=>t.name).Where(names.Contains).SequenceEqual(names),"Sidebar names or order");
+foreach (string title in names)
+{
+    side.GetComponentsInChildren<Button>().Single(t=>t.name==title).onClick.Invoke();
+    await Game.NextFrame();
+    Check(window.GetComponentsInChildren<Text>().Any(t=>t.name=="RankingEntryRank" && t.text=="#1"),"No rows in "+title);
+}
+return new {names, global=global.Length, local=local.Length, duplicatePairs=duplicates.Length, generated, output};

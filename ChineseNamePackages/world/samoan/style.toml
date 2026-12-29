@@ -13,3 +13,7 @@ kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "群岛�
 language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "萨摩亚语" }]
 family = [{ id = "founder-surname", input = "founder-surname", fallbackPool = "realm" }, { id = "suffix", literal = "家族" }]
 clan = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "氏族" }]
+
+[heraldry]
+style = "spiral"
+palettes = ["copper", "ocean", "forest"]

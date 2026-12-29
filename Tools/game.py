@@ -18,6 +18,9 @@ EXAMPLE = REPO / ".addons/SpellNames"
 EXONYMS = REPO / ".addons/CultureExonyms"
 HISTORY = REPO / ".addons/HistoryEvents"
 SURNAME_BRANCHES = REPO / ".addons/SurnameBranches"
+GODTOOLS = REPO.parent / "GodTools"
+GODTOOLS_ENTRIES = ("Code", "Assemblies", "GameResources", "Locales", "ABPackages",
+                    "mod.json", "icon.png", "default_config.json")
 
 
 def main():
@@ -28,6 +31,7 @@ def main():
     parser.add_argument("--culture-exonyms", action="store_true")
     parser.add_argument("--history-events", action="store_true")
     parser.add_argument("--surname-branches", action="store_true")
+    parser.add_argument("--godtools", action="store_true")
     parser.add_argument("--cultiway", choices=("with-chinesename", "alone"))
     parser.add_argument("--root", type=Path, default=Path.home() / ".local/state/chinesename-dev")
     actions = parser.add_subparsers(dest="action", required=True)
@@ -58,6 +62,8 @@ def main():
 
     def mod_inputs(folder):
         entries = cultiway_entries if folder.name == "Cultiway" or folder == cultiway else ENTRIES
+        if folder.name == "GodTools":
+            entries = GODTOOLS_ENTRIES
         files = []
         for entry in entries:
             path = folder / entry
@@ -107,6 +113,7 @@ def main():
             exonyms = dev.mod_inputs(EXONYMS) if args.culture_exonyms else None
             history = dev.mod_inputs(HISTORY) if args.history_events else None
             branches = dev.mod_inputs(SURNAME_BRANCHES) if args.surname_branches else None
+            godtools = dev.mod_inputs(GODTOOLS) if args.godtools else None
             toolbox = Path(state["toolboxSource"])
             names = [name for name in dev.git(toolbox, "ls-files", "-z").split("\0")
                      if name and (toolbox / name).is_file() and not name.startswith("Client/")]
@@ -116,6 +123,8 @@ def main():
             if (state.get("inputs", {}).get("sha256") == before["sha256"] and
                     state.get("toolboxInputs") == toolbox_inputs and
                     state.get("cultiwayMode") == args.cultiway and
+                    state.get("godtoolsInputs") == godtools and
+                    (not args.godtools or dev.mod_inputs(mods / "GodTools") == godtools) and
                     state.get("cultiwayInputs") == cultiway_inputs and
                     (not args.cultiway or dev.mod_inputs(mods / "Cultiway") == cultiway_inputs) and
                     state.get("spellInputs") == example and
@@ -143,6 +152,12 @@ def main():
                     raise dev.DevError("Cultiway inputs changed while staging the run")
             for name in names:
                 self.copy_path(toolbox / name, mods / "DebugToolbox" / name)
+            if args.godtools:
+                for name in GODTOOLS_ENTRIES:
+                    if (GODTOOLS / name).exists():
+                        self.copy_path(GODTOOLS / name, mods / "GodTools" / name)
+                if dev.mod_inputs(mods / "GodTools") != godtools or dev.mod_inputs(GODTOOLS) != godtools:
+                    raise dev.DevError("GodTools inputs changed while staging the run")
             if args.spell_example:
                 self.copy_path(EXAMPLE, mods / "SpellNamesExample")
                 if dev.mod_inputs(mods / "SpellNamesExample") != example:
@@ -166,6 +181,7 @@ def main():
             for name in ("mod_compile_records.json", "disabled_mods.txt"):
                 (cache / name).unlink(missing_ok=True)
             state["toolboxInputs"] = toolbox_inputs
+            state["godtoolsInputs"] = godtools
             state["spellInputs"] = example
             state["exonymInputs"] = exonyms
             state["historyInputs"] = history
@@ -217,6 +233,8 @@ def main():
                 expected["CHINESENAME_HISTORYEVENTS"] = "HistoryEvents"
             if state.get("surnameBranchInputs"):
                 expected["CHINESENAME_SURNAMEBRANCHES"] = "SurnameBranches"
+            if state.get("godtoolsInputs"):
+                expected["一米_吃鱼_GODTOOLS"] = "GodTools"
             if loaded != set(expected):
                 raise dev.DevError("Unexpected mods in the isolated snapshot: " + ", ".join(sorted(loaded)))
             for uid, folder in expected.items():
@@ -225,6 +243,8 @@ def main():
             return result
 
         def require_current(self, state):
+            if state.get("godtoolsInputs") and state["godtoolsInputs"] != dev.mod_inputs(GODTOOLS):
+                raise dev.DevError("GodTools changed. Stop and restart this environment.")
             if state.get("spellInputs") and state["spellInputs"] != dev.mod_inputs(EXAMPLE):
                 raise dev.DevError("The spell example changed. Stop and restart this environment.")
             if state.get("exonymInputs") and state["exonymInputs"] != dev.mod_inputs(EXONYMS):

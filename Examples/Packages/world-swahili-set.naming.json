@@ -272,5 +272,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "lance",
+    "palettes": [
+      "ocean",
+      "emerald",
+      "copper"
+    ]
   }
 }

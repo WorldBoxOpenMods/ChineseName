@@ -1066,5 +1066,8 @@
         }
       }
     ]
+  },
+  "heraldry": {
+    "style": "shield"
   }
 }

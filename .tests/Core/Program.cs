@@ -4,6 +4,7 @@ using System.Diagnostics;
 using System.IO;
 using System.Linq;
 using Chinese_Name.Naming;
+using Chinese_Name.Heraldry;
 
 static void Check(bool result, string message)
 {
@@ -11,6 +12,83 @@ static void Check(bool result, string message)
 }
 
 static NamingPack Read(string json) => NamingJson.Read<NamingPack>(json);
+
+var heraldryCensus = new NamingStatistics();
+heraldryCensus.Add("欧阳", "欧阳明", 1, "甲国", 4, "河洛", crestStyle: "seal");
+heraldryCensus.Add("欧阳", "欧阳江", 2, "乙国", 5, "英格兰", crestStyle: "shield");
+heraldryCensus.Add("欧阳", "欧阳琴", 2, "乙国", 5, "英格兰", crestStyle: "shield");
+Check(heraldryCensus.Surnames["欧阳"].CrestStyle == "shield" &&
+      heraldryCensus.Kingdoms[1].Population["欧阳"].CrestStyle == "seal" &&
+      heraldryCensus.Cultures[5].Population["欧阳"].CrestStyle == "shield",
+    "Each ranking scope must determine its own dominant style.");
+heraldryCensus.Add("欧阳", "欧阳海", 1, crestStyle: "seal");
+Check(heraldryCensus.Surnames["欧阳"].CrestStyle == "seal", "Style ties must not depend on traversal order.");
+var seal = new HeraldryProfile { Style = "seal", Palettes = new[] { "ruby", "jade", "wine", "copper" } };
+var badge = CrestDesign.Create("欧阳", seal);
+Check(badge.GetHashCode() == 26607712 && badge.Motif == Motif.Sun &&
+      CrestDesign.Create("欧阳", new HeraldryProfile { Style = "shield" }).Motif == badge.Motif,
+    "Published crest recipe or cross-cultural motif changed.");
+var paletteChange = CrestDesign.Create("欧阳", seal, CrestDesign.NextColor(0, badge));
+var motifChange = CrestDesign.Create("欧阳", seal, CrestDesign.NextMotif(0, badge));
+Check(paletteChange.Motif == badge.Motif && paletteChange.Palette != badge.Palette &&
+      motifChange.Motif != badge.Motif && motifChange.Palette == badge.Palette,
+    "Player controls must change only the selected component.");
+Check(Inscription.ShortName("欧阳", false) == "欧阳" && Inscription.ShortName("欧阳", true) == "欧" &&
+      Inscription.ShortName("史密斯", false) == "史密斯" && Inscription.ShortName("爱新觉罗", false) == "爱新觉罗" &&
+      Inscription.ShortName("费尔南德斯", false) == "费" && Inscription.ShortName("van Gogh", false) == "VG" &&
+      Inscription.ShortName("Smith", false) == "S" && Inscription.ShortName("𠮷", false) == "",
+    "Inscription must fit the icon and avoid partial surrogate pairs.");
+int selected = CrestDesign.NextColor(CrestDesign.NextMotif(371, badge), badge);
+foreach (var face in Enum.GetValues<CrestFace>())
+{
+    int faceVariant = Inscription.SetFace(selected, face);
+    Check(Inscription.Face(faceVariant) == face && Inscription.SetFace(faceVariant, CrestFace.Letter) == selected &&
+          CrestDesign.Create("欧阳", seal, selected).Equals(CrestDesign.Create("欧阳", seal, faceVariant)),
+        "Inscription mode must preserve the existing design.");
+}
+var raster = new SealImpression();
+Check(new[] { CrestFace.Letter, CrestFace.Reverse, CrestFace.Outline }
+    .Select(face => string.Join(",", raster.Draw(badge, face, 2))).Distinct().Count() == 3,
+    "Letter styles should have distinct backgrounds.");
+var art = raster.Draw(badge, CrestFace.Letter, 2).ToArray();
+var masks = new PixelCanvas();
+var seenMotifs = new HashSet<string>();
+foreach (var symbol in Enum.GetValues<Motif>())
+{
+    var drawn = masks.Draw(new CrestDesign(Frame.Seal, Palette.Ruby, symbol, 2, 3, 8, false));
+    Check(seenMotifs.Add(string.Join(",", drawn)), "Different symbols rendered identically: " + symbol);
+}
+foreach (var shape in Enum.GetValues<Frame>())
+foreach (var paint in Enum.GetValues<Palette>())
+{
+    var drawn = raster.Draw(new CrestDesign(shape, paint, Motif.Tree, 2, 2, 2, true), CrestFace.Letter, 1);
+    Check(drawn.Length == 58 * 58 && drawn.Count(pixel => pixel != 0) > 2000 && drawn[0] == 0,
+        "Invalid crest footprint: " + shape);
+}
+Check(art.SequenceEqual(raster.Draw(badge, CrestFace.Letter, 2)), "Prior drawing state changed the design.");
+
+var census = new NamingStatistics();
+census.Add("欧阳", "欧阳林", 9, "东国", 4, "甲", 2, 10, 30, 40, 50, king: true);
+census.Add("欧阳", "欧阳林", 3, "西国", 4, "甲", 8, 10, 31, 40, 51, leader: true);
+census.Add("欧阳", "欧阳林");
+census.Add("", "阿明", 9, culture: 4, city: 2);
+census.Add(null, "阿明", 9, culture: 4, city: 2);
+census.Add("李", null, 9, culture: 4, city: 2);
+census.Add("  ", "", 9, culture: 4);
+var ouyang = census.Surnames["欧阳"];
+Check(census.Surnamed == 4 && census.Surnames.Count == 2 && ouyang.People == 3 &&
+    ouyang.LargestKingdom.Id == 3 && ouyang.LargestPopulation == 1 &&
+    ouyang.Kingdoms.Count == 2 && ouyang.Cultures.Count == 1 && ouyang.Cities.Count == 2 &&
+    ouyang.Kings == 1 && ouyang.Leaders == 1 && ouyang.Languages.Count == 1 &&
+    ouyang.Subspecies.Count == 2 && ouyang.Clans.Count == 1 && ouyang.Families.Count == 2,
+    "Global surname counts should include unaffiliated people and deduplicate each affiliation.");
+Check(census.Names.Count == 2 && census.Names["欧阳林"].Kingdoms.Count == 2 &&
+    census.Names["欧阳林"].Cultures.Count == 1 && census.Names["阿明"].People == 2 &&
+    census.Cities[2].Named == 3 && census.Cities[2].Surnamed == 2 && census.Cities[2].Sharing == 2 &&
+    census.Kingdoms[9].Leading == "李" && census.Cultures[4].Sharing == 4,
+    "A local duplicate needs two local names. A missing name and a missing surname are independent.");
+census.Add(null, "阿明", 9, culture: 4, city: 2);
+Check(census.Cities[2].Sharing == 3, "A third occurrence adds only one person to the duplicate count.");
 
 var compactLexicon = Read("""
     {"format":1,"id":"tests:compact","wordGroups":{
@@ -598,6 +676,12 @@ Check(namingSets.Count(pack => pack.Id.StartsWith("chinesename:world-", StringCo
       namingSets.Any(pack => pack.Id == "chinesename:species-set"), "The regional and species catalogs must be generated.");
 foreach (var style in namingSets)
 {
+    var profiles = style.SpeciesHeraldry?.Values.ToArray() ?? new[] { style.Heraldry };
+    Check(profiles.Length > 0 && profiles.All(p => p != null &&
+          Enum.TryParse<Frame>(p.Style, true, out _) &&
+          (p.Palettes ?? Array.Empty<string>()).All(name => Enum.TryParse<Palette>(name, true, out _)) &&
+          (p.Motifs ?? Array.Empty<string>()).All(name => Enum.TryParse<Motif>(name, true, out _))),
+          "Missing or invalid bundled crest style: " + style.Id);
     var expected = societyCategories.Prepend("person");
     if (style.Id == "chinesename:species-set") expected = expected.Concat(new[] { "religion", "subspecies" });
     else if (style.Id.StartsWith("chinesename:world-", StringComparison.Ordinal)) expected = expected.Append("religion");

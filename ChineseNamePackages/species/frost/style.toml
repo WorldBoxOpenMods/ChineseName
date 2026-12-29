@@ -11,3 +11,7 @@ motto = { label = "冰原格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "港" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "领" }]
+
+[heraldry]
+style = "crystal"
+palettes = ["ice", "slate", "ocean"]

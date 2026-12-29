@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "laurel",
+    "palettes": [
+      "azure",
+      "ocean",
+      "royal"
+    ]
   }
 }

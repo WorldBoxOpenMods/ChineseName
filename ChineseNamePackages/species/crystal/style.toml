@@ -11,3 +11,6 @@ motto = { label = "晶铸格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "关" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "晶庭" }]
+
+[heraldry]
+style = "crystal"

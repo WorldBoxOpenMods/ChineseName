@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "lance",
+    "palettes": [
+      "copper",
+      "sable",
+      "amber"
+    ]
   }
 }

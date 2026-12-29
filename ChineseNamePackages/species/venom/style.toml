@@ -11,3 +11,7 @@ motto = { label = "沙针格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "寨" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "领" }]
+
+[heraldry]
+style = "tusk"
+palettes = ["plum", "emerald", "jade"]

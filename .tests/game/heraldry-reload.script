@@ -1,0 +1,32 @@
+// Can run with ChineseName alone after the GodTools test has saved the customized world.
+using System;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using UnityEngine.UI;
+var root = new DirectoryInfo(Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT"));
+var folder = Directory.EnumerateDirectories(root.Parent.Parent.FullName, "crest-save", SearchOption.AllDirectories)
+    .OrderBy(s=>s, StringComparer.Ordinal).Last();
+SaveManager.loadMapFromBytes(File.ReadAllBytes(Path.Combine(folder, "map.wbox")));
+for(int i=0;i<1000 && SmoothLoader.isLoading();i++) await Game.NextFrame();
+if(SmoothLoader.isLoading()) throw new Exception("World did not load");
+Config.paused = true;
+var king = World.world.units.getSimpleList().Where(a=>a.isKing()).OrderBy(a=>a.getID()).First();
+SelectedUnit.select(king);
+ScrollWindow.showWindow("unit");
+for(int i=0;i<45;i++)await Game.NextFrame();
+var portrait = ScrollWindow.getCurrentWindow().GetComponentsInChildren<Button>().Single(b=>b.name=="SurnameCrest")
+    .transform.Find("Icon").GetComponent<Image>();
+World.world.map_stats.custom_data.get("chinesename.crest.v1/欧阳",out int choice);
+var expected = File.ReadAllText(Path.Combine(folder,"expected.txt"));
+if (choice == 0 || portrait.sprite.name != expected) throw new Exception("Reloaded crest mismatch: " + portrait.sprite.name + "/" + expected);
+var text = portrait.sprite.name;
+ScrollWindow.getCurrentWindow().GetComponentsInChildren<Button>().Single(b=>b.name=="SurnameCrest").onClick.Invoke();
+await Game.NextFrame();
+var panel=ScrollWindow.getCurrentWindow().transform.Find("Background/ChineseName.Crest");
+panel.Find("Default").GetComponent<Button>().onClick.Invoke();
+panel.Find("Apply").GetComponent<Button>().onClick.Invoke();
+await Game.NextFrame();
+World.world.map_stats.custom_data.get("chinesename.crest.v1/欧阳",out int reset);
+if (reset!=0 || text==portrait.sprite.name) throw new Exception("Restore did not clear the saved variant");
+return new { text, choice, restored=portrait.sprite.name };

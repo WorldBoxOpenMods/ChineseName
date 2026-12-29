@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "star",
+    "palettes": [
+      "ruby",
+      "jade",
+      "azure"
+    ]
   }
 }

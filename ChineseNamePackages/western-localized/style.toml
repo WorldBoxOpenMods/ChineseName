@@ -239,3 +239,6 @@ writing = "Chinese"
 parts = [{ id = "name", pool = "chinesename:western-motto-alliance" }]
 when = { kind = "alliance" }
 priority = 5
+
+[heraldry]
+style = "shield"

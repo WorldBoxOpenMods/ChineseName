@@ -517,5 +517,8 @@
         "priority": 5
       }
     ]
+  },
+  "heraldry": {
+    "style": "shield"
   }
 }

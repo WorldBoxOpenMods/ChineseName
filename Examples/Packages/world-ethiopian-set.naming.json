@@ -272,5 +272,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "lance",
+    "palettes": [
+      "forest",
+      "amber",
+      "ruby"
+    ]
   }
 }

@@ -1,0 +1,57 @@
+// Export the actual runtime Sprite pixels for inspection. No artwork is imported.
+using System;
+using System.IO;
+using System.Linq;
+using UnityEngine;
+using Chinese_Name.Heraldry;
+
+string output = Environment.GetEnvironmentVariable("CHINESENAME_DEV_OUTPUT");
+if (string.IsNullOrEmpty(output)) throw new Exception("Use the isolated runner.");
+var samples = new (string surname,string style)[] {
+    ("欧阳","chinesename:guofeng-set"), ("梅","chinesename:wafuu-set"), ("山","chinesename:world-korean-set"),
+    ("史密斯","chinesename:world-british-set"), ("雷","chinesename:world-nordic-set"), ("鹰","chinesename:world-latin-set"),
+    ("城","chinesename:world-russian-set"), ("鹿","chinesename:world-mongolian-set"), ("星","chinesename:world-persian-set"),
+    ("莲","chinesename:world-hindustani-set"), ("阳","chinesename:world-egyptian-set"), ("矛","chinesename:world-zulu-set"),
+    ("凤","chinesename:world-nahuatl-set"), ("涛","chinesename:world-maori-set"), ("月","leaf"),
+    ("锤","forge"), ("战斧","tusk"), ("猫","cat"),
+    ("林","beast"), ("司马","burrow"), ("上官","wave"),
+    ("慕容","wing"), ("司徒","flower"), ("爱新觉罗","crystal"),
+    ("费尔南德斯","gear"), ("Smith","bone"), ("van Gogh","flame"),
+    ("欧阳","seal"), ("林","seal"), ("史密斯","shield"),
+    ("欧阳","seal"), ("林","seal"), ("史密斯","shield"),
+    ("欧阳","seal"), ("林","seal"), ("史密斯","shield")
+};
+const int size=58, pitch=72, scale=2, columns=9;
+var image = new Texture2D(columns*pitch*scale, (samples.Length/columns)*pitch*scale, TextureFormat.RGBA32,false);
+var pixels=Enumerable.Repeat(new Color32(46,55,48,255),image.width*image.height).ToArray();
+var keys=new System.Collections.Generic.HashSet<string>();
+for (int i=0;i<samples.Length;i++)
+{
+    var s=samples[i];
+    int variant=i<27?0: (1+(i-27)/3)<<28;
+    var sprite=HeraldryService.GetSurnameCrest(s.surname,s.style,variant);
+    var ink=new System.Collections.Generic.HashSet<Color32>();
+    if (sprite==null || sprite.rect.width!=size || sprite.texture.filterMode!=FilterMode.Bilinear)
+        throw new Exception("Unexpected sprite for "+s.style);
+    keys.Add(sprite.name);
+    int ox=(int)sprite.rect.x, oy=(int)sprite.rect.y;
+    for(int x=0;x<size;x++)for(int y=0;y<size;y++)
+    {
+        Color32 c=sprite.texture.GetPixel(ox+x,oy+y);
+        if(c.a==0)continue;
+        if(c.a<255)c=Color32.Lerp(new Color32(46,55,48,255),new Color32(c.r,c.g,c.b,255),c.a/255f);
+        ink.Add(c);
+        int left=(i%columns*pitch+7+x)*scale;
+        int bottom=image.height-((i/columns+1)*pitch-7-y)*scale;
+        for(int dy=0;dy<scale;dy++)for(int dx=0;dx<scale;dx++)
+            pixels[left+dx+(bottom+dy)*image.width]=c;
+    }
+    if(i<33 && ink.Count<30) throw new Exception("Missing letter strokes for "+s.surname);
+}
+if (keys.Count!=samples.Length) throw new Exception("Duplicate designs in gallery");
+image.SetPixels32(pixels);
+image.Apply(false,false);
+var path=Path.Combine(output,"gallery.png");
+File.WriteAllBytes(path,image.EncodeToPNG());
+UnityEngine.Object.Destroy(image);
+return new {path,count=keys.Count};

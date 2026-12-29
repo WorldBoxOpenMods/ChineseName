@@ -278,5 +278,14 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "shield",
+    "palettes": [
+      "royal",
+      "crimson",
+      "forest",
+      "indigo"
+    ]
   }
 }

@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "shield",
+    "palettes": [
+      "ocean",
+      "forest",
+      "ruby"
+    ]
   }
 }

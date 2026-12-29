@@ -13,3 +13,7 @@ realm = { label = "安纳托利亚土耳其语国号词根" }
 person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
 kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
 language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "土耳其语" }]
+
+[heraldry]
+style = "star"
+palettes = ["ruby", "jade", "azure"]

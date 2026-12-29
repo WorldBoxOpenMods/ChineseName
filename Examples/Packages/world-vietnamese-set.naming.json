@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "seal",
+    "palettes": [
+      "ruby",
+      "jade",
+      "amber"
+    ]
   }
 }

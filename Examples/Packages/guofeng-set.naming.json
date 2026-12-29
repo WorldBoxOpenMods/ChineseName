@@ -266,5 +266,14 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "seal",
+    "palettes": [
+      "ruby",
+      "jade",
+      "wine",
+      "copper"
+    ]
   }
 }

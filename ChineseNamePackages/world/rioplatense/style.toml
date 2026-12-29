@@ -13,3 +13,7 @@ realm = { label = "拉普拉塔西语国号词根" }
 person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
 kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "联邦" }]
 language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "拉普拉塔西班牙语" }]
+
+[heraldry]
+style = "laurel"
+palettes = ["ocean", "ice", "azure"]

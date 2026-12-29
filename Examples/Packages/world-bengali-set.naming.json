@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "lotus",
+    "palettes": [
+      "forest",
+      "crimson",
+      "gold"
+    ]
   }
 }

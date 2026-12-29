@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "terrace",
+    "palettes": [
+      "emerald",
+      "crimson",
+      "amber"
+    ]
   }
 }

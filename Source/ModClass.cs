@@ -1,5 +1,6 @@
 using System;
 using Chinese_Name.Naming.Game;
+using Chinese_Name.Compatibility.GodTools;
 using HarmonyLib;
 using NeoModLoader.api;
 using NeoModLoader.services;
@@ -31,6 +32,7 @@ internal sealed class ModClass : BasicMod<ModClass>
             typeof(NamingLineage.NewLanguage), typeof(NamingLineage.RenameSkeletonSubspecies),
             typeof(LegacyCultureCards.Load), typeof(LegacyCultureCards.Save),
             typeof(NamingLineage.UpliftName), typeof(NativeSurnameEditor.Attach), typeof(OnomasticsEditor.Keyboard),
+            typeof(Heraldry.FamilyCrests),
             typeof(NativeOnomastics.DrawGroup), typeof(NativeOnomastics.BeginArrangementDraw), typeof(NativeNamingTab.ReadDraft), typeof(NativeNamingTab.AttachEditor),
             typeof(NativeNamingTab.DraftPreview), typeof(NativeNamingTab.InvalidatePreview), typeof(NativeNamingTab.CloseWordEditorOnLoad), typeof(NativeNamingTab.WordGroupSelection),
             typeof(NativeNamingTab.BoundGroups), typeof(NativeNamingTab.GlyphPalette), typeof(NativeNamingTab.Categories),
@@ -55,5 +57,6 @@ internal sealed class ModClass : BasicMod<ModClass>
         NamingLineage.ConnectLanguageSplit();
         NativeNamingSettings.Register();
         OnomasticsEditor.RegisterArrangementTooltip();
+        GodToolsRankingApi.WhenReady(GetDeclaration());
     }
 }

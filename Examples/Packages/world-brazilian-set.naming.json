@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "shield",
+    "palettes": [
+      "forest",
+      "jade",
+      "royal"
+    ]
   }
 }

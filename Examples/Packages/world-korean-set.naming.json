@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "knot",
+    "palettes": [
+      "crimson",
+      "royal",
+      "jade"
+    ]
   }
 }

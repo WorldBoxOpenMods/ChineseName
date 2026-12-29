@@ -1,5 +1,7 @@
 using System;
 using HarmonyLib;
+using Chinese_Name.Heraldry;
+using Chinese_Name.Compatibility.GodTools;
 using UnityEngine;
 using UnityEngine.UI;
 using static Chinese_Name.Naming.Game.NativeNamingSettings;
@@ -13,6 +15,7 @@ internal sealed class NativeSurnameEditor : MonoBehaviour
     private Actor _actor;
     private CanvasGroup _nativeName;
     private Button _open;
+    private Button _crest;
     private GameObject _editStrip;
     private NameInput _input;
 
@@ -44,6 +47,12 @@ internal sealed class NativeSurnameEditor : MonoBehaviour
         editor._window = window;
         editor._open = IconButton(rect, "EditSurname", "iconFamilyList", "修改姓氏", "", editor.Begin);
         PlaceAtRight(editor._open, -10);
+        editor._crest = IconButton(rect, "SurnameCrest", "iconFamilyList", "姓氏印章",
+            "查看姓氏人口与印章，或为本世界的同姓者换印", editor.Details);
+        PlaceAtRight(editor._crest, -30);
+        editor._crest.transition = Selectable.Transition.None;
+        editor._crest.GetComponent<Image>().color = Color.clear;
+        ((RectTransform)editor._crest.transform.Find("Icon")).sizeDelta = new Vector2(15, 15);
 
         var strip = new GameObject("SurnameEdit", typeof(RectTransform));
         var stripRect = (RectTransform)strip.transform;
@@ -107,8 +116,26 @@ internal sealed class NativeSurnameEditor : MonoBehaviour
         bool eligible = actor != null && !actor.isRekt() && actor.isSapient();
         var original = (RectTransform)_window.name_input.transform;
         var rightEdge = ((RectTransform)transform).offsetMax;
-        original.offsetMax = eligible ? rightEdge - new Vector2(21, 0) : rightEdge;
+        string surname = eligible ? VanillaNames.SurnameOf(actor) : null;
+        bool hasCrest = !string.IsNullOrWhiteSpace(surname);
+        _crest.gameObject.SetActive(hasCrest && !_editStrip.activeSelf);
+        original.offsetMax = eligible ? rightEdge - new Vector2(hasCrest ? 41 : 21, 0) : rightEdge;
+        if (hasCrest)
+        {
+            var catalog = new CrestCatalog();
+            HeraldryService.BindWorld(_crest.transform.Find("Icon").GetComponent<Image>(), surname,
+                catalog.Profile(catalog.Resolve(actor)));
+        }
         gameObject.SetActive(eligible);
+    }
+
+    private void Details()
+    {
+        if (_actor == null || _actor != _window.actor || _actor.isRekt()) return;
+        var surname = VanillaNames.SurnameOf(_actor);
+        if (surname == null || !NamingCensus.Current.Surnames.TryGetValue(surname, out var row)) return;
+        var catalog = new CrestCatalog();
+        CrestPanel.Open(row, catalog.Profile(catalog.Resolve(_actor)));
     }
 
     private void Begin()
@@ -125,6 +152,8 @@ internal sealed class NativeSurnameEditor : MonoBehaviour
         _nativeName.alpha = editing ? 0 : 1;
         _nativeName.interactable = _nativeName.blocksRaycasts = !editing;
         _open.gameObject.SetActive(!editing);
+        _crest.gameObject.SetActive(!editing && _actor?.data != null &&
+            !string.IsNullOrWhiteSpace(VanillaNames.SurnameOf(_actor)));
         _editStrip.SetActive(editing);
     }
 
@@ -137,6 +166,7 @@ internal sealed class NativeSurnameEditor : MonoBehaviour
             _window._initial_name = _actor.getName().Trim();
             _window.name_input.setText(_window._initial_name);
             SetEditing(false);
+            Refresh();
         }
         catch (Exception issue) when (issue is ArgumentException or InvalidOperationException)
         {

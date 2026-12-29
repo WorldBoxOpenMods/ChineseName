@@ -19,6 +19,8 @@ public sealed class NamingPack
     public bool Supplemental { get; set; }
     [JsonProperty(DefaultValueHandling = DefaultValueHandling.Ignore)]
     public bool HumanCultureDefault { get; set; }
+    public HeraldryProfile Heraldry { get; set; }
+    public Dictionary<string, HeraldryProfile> SpeciesHeraldry { get; set; }
     public bool UseAsLanguageDefault { get; set; }
     public bool FallbackPools { get; set; }
     public Dictionary<string, int> Requires { get; set; } = new();
@@ -326,6 +328,7 @@ public sealed class PoolEdit
 
 internal sealed class EffectiveNames
 {
+    internal NamingPack CultureBase { get; set; }
     internal IReadOnlyList<ConditionalArrangement> Arrangements { get; set; } = Array.Empty<ConditionalArrangement>();
     internal IReadOnlyList<ConditionalArrangement> BaseArrangements { get; set; } = Array.Empty<ConditionalArrangement>();
     internal string ArrangementBasis { get; set; }
@@ -693,6 +696,7 @@ internal static partial class Configuration
         var vocabularyCredits = new Dictionary<string, string[]>(StringComparer.Ordinal);
         return new EffectiveNames
         {
+            CultureBase = culturePack == null ? null : active[culturePack],
             Rules = rules,
             Arrangements = arrangements,
             BaseArrangements = baseArrangements,

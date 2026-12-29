@@ -13,3 +13,7 @@ realm = { label = "孟加拉语风格国号词根" }
 person = [{ id = "given", pool = "given" }, { id = "surname", pool = "surname" }]
 kingdom = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "国" }]
 language = [{ id = "name", pool = "realm" }, { id = "suffix", literal = "孟加拉语" }]
+
+[heraldry]
+style = "lotus"
+palettes = ["forest", "crimson", "gold"]

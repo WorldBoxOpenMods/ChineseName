@@ -278,5 +278,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "spire",
+    "palettes": [
+      "crimson",
+      "royal",
+      "ice"
+    ]
   }
 }

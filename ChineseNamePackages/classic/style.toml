@@ -1855,3 +1855,6 @@ id = "alliance"
 parts = [{ id = "name", pool = "chinesename:motto-alliance" }]
 priority = 5
 when = { kind = "alliance" }
+
+[heraldry]
+style = "seal"

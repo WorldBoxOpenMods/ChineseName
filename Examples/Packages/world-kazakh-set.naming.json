@@ -272,5 +272,13 @@
         ]
       }
     ]
+  },
+  "heraldry": {
+    "style": "steppe",
+    "palettes": [
+      "turquoise",
+      "azure",
+      "copper"
+    ]
   }
 }

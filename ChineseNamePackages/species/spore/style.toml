@@ -11,3 +11,7 @@ motto = { label = "菌丝格言" }
 person = [{ id = "surname", pool = "place" }, { id = "given", pool = "given" }]
 city = [{ id = "name", pool = "place" }, { id = "suffix", literal = "庭" }]
 kingdom = [{ id = "name", pool = "place" }, { id = "suffix", literal = "菌庭" }]
+
+[heraldry]
+style = "burrow"
+palettes = ["plum", "forest", "violet"]
